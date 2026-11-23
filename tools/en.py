@@ -208,6 +208,7 @@ SUBS = {
 }
 
 CONDS = {
+    "主人公が女性の場合": "If the protagonist is female", "主人公が男性の場合": "If the protagonist is male",
     "「いいえ」を選んだか、Ｂボタンでキャンセルした場合": "If 「いいえ」 (No) is chosen or cancelled with the B button",
     "「はい」を選んだ場合": "If 「はい」 (Yes) is chosen",
     "「はい」を選択した場合": "If 「はい」 (Yes) is chosen",

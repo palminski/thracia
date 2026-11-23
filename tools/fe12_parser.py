@@ -37,6 +37,7 @@ import re
 TOKEN = re.compile(r"<[^>]*>|[^<]+")
 TAG = re.compile(r"<\s*(/?)\s*([A-Za-z0-9]+)([^>]*)>")
 CLASS = re.compile(r'class="([^"]*)"')
+ID = re.compile(r'''id=["']?([^"'\s>]+)''')
 PLACE = re.compile(r"^（([^）]+)）\s*")   # leading "（place）"
 KEYWAIT = "▼"                                     # ▼
 
@@ -51,7 +52,8 @@ class Fe12Parser:
         self.capture = None       # (label, [text pieces]) for h2/h3/h4/dt
         self.in_p = False
         self.expect_place = True  # only checked for the first text in a <p>
-        self.skip_depth = 0       # >0 while inside the page TOC <div class="contents">, ignore everything
+        self.skip_depth = 0       # >0 while skipping (page TOC, script chrome, region-plugin labels - see tag())
+        self.skip_tag = None      # which tag name's close decrements skip_depth
         self.in_dagger = False    # inside a heading's <a class="anchor_super">...</a> permalink, ignore its text
         self.run(self._extract_body(text))
         self.flush_window()
@@ -129,13 +131,30 @@ class Fe12Parser:
 
     def tag(self, name, closing, attrs):
         if self.skip_depth:
-            if name == "div":
+            if name == self.skip_tag:
                 self.skip_depth += -1 if closing else 1
             return
 
         cls = (CLASS.search(attrs) or [None, None])[1]
+        tid = (ID.search(attrs) or [None, None])[1]
         if name == "div" and not closing and cls and ("contents" in cls.split() or "jumpmenu" in cls.split()):
-            self.skip_depth = 1
+            self.skip_depth, self.skip_tag = 1, "div"
+            return
+        if name == "script" and not closing:
+            self.skip_depth, self.skip_tag = 1, "script"
+            return
+        # PukiWiki's #region (collapsible branch text) plugin: its toggle
+        # button is pure UI chrome (skip it), but its collapsed-state label
+        # (rgn_summary) is the actual branch condition (e.g. "if the
+        # protagonist is female") - worth keeping as a note, not discarding.
+        # rgn_content* (the nested real dialogue) is NOT matched here, so it
+        # parses normally.
+        if not closing and tid and re.match(r"rgn_(button|bracket)\d*$", tid):
+            self.skip_depth, self.skip_tag = 1, name
+            return
+        if not closing and tid and re.match(r"rgn_summary\d*$", tid):
+            self.flush_window()
+            self.capture = ("td", [])
             return
 
         if self.capture is not None:
@@ -154,6 +173,8 @@ class Fe12Parser:
                 elif label == "dt":
                     name_ = text.strip("[]")
                     self.speaker = None if name_ == "ナレーション" else name_
+                elif label == "td" and text:
+                    self.emit({"t": "note", "kind": "cond", "text": text})
             return
 
         if name in ("h2", "h3", "h4") and not closing:

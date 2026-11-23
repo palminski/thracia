@@ -1,4 +1,412 @@
 #separator:tab
 #html:false
 #columns:Front	Back
-
+単独（たんどく）	alone, single, independent
+汝（なんじ）	thou, you (archaic)
+生まれ出る（うまれでる）	to be born into the world
+英雄（えいゆう）	hero
+世界（せかい）	world
+運命（うんめい）	fate, destiny
+動かす（うごかす）	to move, to set in motion
+名前（なまえ）	name
+入力（にゅうりょく）	input
+決定（けってい）	decision, confirmation
+性別（せいべつ）	gender, sex
+選択（せんたく）	selection, choice
+男性（だんせい）	male
+女性（じょせい）	female
+兵種（へいしゅ）	troop type, class
+分岐（ぶんき）	branch, fork
+傭兵（ようへい）	mercenary
+戦闘（せんとう）	combat, battle
+能力（のうりょく）	ability, capability
+優れる（すぐれる）	to excel, to be superior
+厚い（あつい）	thick
+鎧（よろい）	armor
+固める（かためる）	to harden, to secure
+守備力（しゅびりょく）	defense (stat)
+移動力（いどうりょく）	mobility (stat)
+劣る（おとる）	to be inferior
+馬（うま）	horse
+自在に（じざいに）	freely, at will
+操る（あやつる）	to operate, to control
+戦士（せんし）	warrior, fighter
+斧（おの）	axe
+用いる（もちいる）	to use, to employ
+辺境（へんきょう）	borderland, frontier
+兵（へい）	soldier
+力（ちから）	strength, power
+強い（つよい）	strong
+弓（ゆみ）	bow
+少し（すこし）	a little, a bit
+離れる（はなれる）	to be separated, to be distant
+敵（てき）	enemy
+攻撃（こうげき）	attack
+魔道書（まどうしょ）	tome, grimoire
+魔道使い（まどうつかい）	sorcerer
+守備（しゅび）	defense
+高い（たかい）	high
+発揮する（はっきする）	to display, to exert
+剣士（けんし）	swordsman
+専門（せんもん）	specialty
+扱う（あつかう）	to handle, to deal with
+武人（ぶじん）	warrior, martial person
+技（わざ）	skill, technique
+速さ（はやさ）	speed
+乗る（のる）	to ride, to get on
+駆ける（かける）	to dash, to run, to gallop
+魔法（まほう）	magic
+弱い（よわい）	weak
+物語（ものがたり）	story, tale
+始める（はじめる）	to begin
+大丈夫（だいじょうぶ）	all right, okay
+急ぐ（いそぐ）	to hurry
+目指す（めざす）	to aim for
+城（しろ）	castle
+共に（ともに）	together
+合わせる（あわせる）	to combine, to join
+試験（しけん）	exam, test
+受ける（うける）	to receive, to take (an exam)
+聞く（きく）	to hear, to ask
+来る（くる）	to come
+村（むら）	village
+志願者（しがんしゃ）	applicant, volunteer
+短い（みじかい）	short
+素敵（すてき）	wonderful, lovely
+一緒（いっしょ）	together
+申す（もうす）	to say (humble)
+仕える（つかえる）	to serve
+参る（まいる）	to go, to come (humble)
+方々（かたがた）	people (polite plural)
+大勢（おおぜい）	many people, crowd
+人々（ひとびと）	people
+輝く（かがやく）	to shine, to sparkle
+伝説（でんせつ）	legend
+始まる（はじまる）	to begin
+名騎士（めいきし）	renowned knight
+謳われる（うたわれる）	to be sung of, to be praised
+予定（よてい）	plan, schedule
+第一歩（だいいっぽ）	first step
+先（せん）	ahead, previous
+待つ（まつ）	to wait
+相棒（あいぼう）	partner, buddy
+置いていく（おいていく）	to leave behind
+二人（ににん）	two people
+同じ（おなじ）	same
+彼ら（かれら）	they, them
+話（はなし）	talk, story
+騎士団長（きしだんちょう）	knight captain
+進撃（しんげき）	advance, charge
+諸君（しょくん）	everyone, you all (addressing a group)
+門（もん）	gate
+叩く（たたく）	to knock, to hit
+有能（ゆうのう）	capable, competent
+家柄（いえがら）	family status, lineage
+問う（とう）	to ask, to question
+選ぶ（えらぶ）	to choose, to select
+道（みち）	path, road
+容易（ようい）	easy, simple
+突破する（とっぱする）	to break through, to pass
+数名（すうめい）	several people
+緊張する（きんちょうする）	to be nervous, to be tense
+望む（のぞむ）	to wish for, to hope for
+修練（しゅうれん）	training, discipline
+積む（つむ）	to pile up, to accumulate (experience)
+己（おのれ）	oneself
+鍛える（きたえる）	to train, to forge
+示す（しめす）	to show, to indicate
+見習い（みならい）	apprentice, trainee
+二人一組（ににんひとくみ）	pair of two, team of two
+模擬戦（もぎせん）	mock battle
+相手（あいて）	opponent, partner
+正騎士（せいきし）	proper knight, full knight
+いきなり	suddenly, abruptly
+困る（こまる）	to be troubled, to be at a loss
+願う（ねがう）	to wish, to request
+組む（くむ）	to team up, to pair up
+軍師（ぐんし）	tactician, strategist
+志望（しぼう）	aspiration, desire
+助言（じょげん）	advice
+できる	to be able to
+戦う（たたかう）	to fight
+全く（まったく）	entirely, completely
+番（ばん）	turn
+武器（ぶき）	weapon
+構える（かまえる）	to ready, to take a stance
+位置（いち）	position
+行く（いく）	to go
+移動する（いどうする）	to move
+見事（みごと）	splendid, magnificent
+倒す（たおす）	to defeat, to knock down
+しっかりする	to pull oneself together, to be firm
+見せる（みせる）	to show
+勝つ（かつ）	to win
+期待（きたい）	expectation, anticipation
+勝利（しょうり）	victory
+おかげ	thanks to, owing to
+集合する（しゅうごうする）	to assemble, to gather
+言葉（ことば）	word, language
+威厳（いげん）	dignity, majesty
+戦争（せんそう）	war
+活躍（かつやく）	active role, achievement
+大好き（だいすき）	to really like, favorite
+知る（しる）	to know
+終わらせる（おわらせる）	to bring to an end, to finish
+暗黒竜（あんこくりゅう）	Dark Dragon
+魔王（まおう）	demon king, dark pontifex
+打ち倒す（うちたおす）	to strike down, to defeat
+平和（へいわ）	peace
+私語（しご）	private talk, whispering
+慎む（つつしむ）	to refrain, to be discreet
+御前（おんまえ）	presence (of someone revered)
+担う（になう）	to carry, to bear (a responsibility)
+集まる（あつまる）	to gather, to assemble
+嬉しい（うれしい）	happy, glad
+終わる（おわる）	to end
+時代（じだい）	era, period
+享受（きょうじゅ）	enjoyment, receiving the benefits of
+治める（おさめる）	to govern, to rule
+命（いのち）	life
+懸ける（かける）	to risk, to stake
+守る（まもる）	to protect
+一人（ひとり）	one person, alone
+つける	to attach, to build (e.g. strength)
+助ける（たすける）	to help
+聴く（きく）	to listen
+良い（よい）	good
+頑張る（がんばる）	to do one's best, to try hard
+容姿（ようし）	appearance, looks
+髪型（かみがた）	hairstyle
+種類（しゅるい）	type, kind
+髪（かみ）	hair
+色（いろ）	color
+目元（めもと）	eyes, area around the eyes
+過去（かこ）	past
+現在（げんざい）	present
+未来（みらい）	future
+占う（うらなう）	to tell fortune, to divine
+生まれる（うまれる）	to be born
+商人（しょうにん）	merchant
+子（こ）	child
+聖職（せいしょく）	clergy, holy office
+孤児（こじ）	orphan
+農村（のうそん）	farm village
+貴族（きぞく）	noble
+才能（さいのう）	talent
+美しい（うつくしい）	beautiful
+賢い（かしこい）	clever, wise
+異質（いしつ）	strange, heterogeneous
+優しい（やさしい）	kind, gentle
+将来（しょうらい）	future
+向かう（むかう）	to head toward
+博愛者（はくあいしゃ）	philanthropist
+栄誉者（えいよしゃ）	one who seeks glory
+求道者（きゅうどうしゃ）	seeker of truth, seeker of the way
+富裕者（ふゆうしゃ）	wealthy person
+隠匿者（いんとくしゃ）	recluse, one who hides away
+かつて	once, formerly
+暗黒戦争（あんこくせんそう）	War of Shadows (Dark War)
+呼ぶ（よぶ）	to call
+恐るべき（おそるべき）	fearsome, dreadful
+突如（とつじょ）	suddenly
+侵略（しんりゃく）	invasion
+開始（かいし）	start, commencement
+大陸（たいりく）	continent
+盟主（めいしゅ）	leader (of an alliance), lord
+王国（おうこく）	kingdom
+軍勢（ぐんぜい）	army, military force
+圧倒的（あっとうてき）	overwhelming
+滅亡（めつぼう）	downfall, ruin
+王女（おうじょ）	princess
+隣国（りんごく）	neighboring country
+逃げ延びる（のびのびる）	to flee to safety, to escape
+同盟国（どうめいこく）	allied nation
+立ち上がる（たちあがる）	to rise up, to stand up
+敗北（はいぼく）	defeat
+国王（こくおう）	king
+戦死（せんし）	death in battle
+幼い（おさない）	young, childish
+王子（おうじ）	prince
+祖国（そこく）	homeland
+復興（ふっこう）	restoration, revival
+誓う（ちかう）	to vow, to swear
+亡命（ぼうめい）	exile, defection
+忘れる（わすれる）	to forget
+数年（すうねん）	several years
+後（のち）	later, afterward
+島（しま）	island
+挙げる（あげる）	to raise (e.g. an army)
+はじめとし>始める（はじめる）	to begin, starting with
+多く（おおく）	many
+仲間（なかま）	comrade, companion
+姫（ひめ）	princess
+公（こう）	duke
+同士（どうし）	fellow, comrade
+秘法（ひほう）	secret art, sacred treasure
+託す（たくす）	to entrust
+同盟軍（どうめいぐん）	allied army
+率いる（ひきいる）	to lead, to command
+指揮官（しきかん）	commander
+奪還（だっかん）	recapture
+長く（ながく）	long (duration)
+激しい（はげしい）	fierce, intense
+末（すえ）	end, culmination
+滅ぼす（ほろぼす）	to destroy, to ruin
+再び（ふたたび）	again, once more
+戻る（もどる）	to return
+一年前（いちねんまえ）	one year ago
+出来事（できごと）	event, occurrence
+小隊（しょうたい）	platoon, squad
+暁（あかつき）	dawn
+聖騎士（せいきし）	paladin, holy knight
+頼む（たのむ）	to ask, to request
+全員（ぜんいん）	everyone, all members
+弓兵（きゅうへい）	archer (soldier)
+任務（にんむ）	duty, mission
+命令（めいれい）	order, command
+隊長（たいちょう）	captain, squad leader
+皆（みんな）	everyone
+誰（だれ）	who
+推薦（すいせん）	recommendation
+方（かた）	person (polite)
+足手まとい（あしでまとい）	burden, hindrance
+見捨てる（みすてる）	to abandon, to forsake
+勝負（しょうぶ）	match, contest
+認める（みとめる）	to acknowledge, to admit
+男（おとこ）	man
+怖い（こわい）	scary, frightening
+女（おんな）	woman
+馬鹿（ばか）	fool, idiot
+負ける（まける）	to lose
+試合（しあい）	match, game
+適応（てきおう）	aptitude, suitability
+部隊（ぶたい）	unit, squad
+暗転（あんてん）	fade to black, scene change
+勝手（かって）	one's own way, selfishness
+悔しい（くやしい）	frustrating, regrettable
+構う（かまう）	to mind, to care about
+祖父（そふ）	grandfather
+昔（むかし）	long ago, in the past
+わかりあう	to understand each other
+殴り合い（なぐりあい）	exchange of blows, brawl
+一番（いちばん）	the most, number one
+豪快（ごうかい）	bold, hearty
+敵側（てきがわ）	the enemy side
+隊（たい）	unit, squad
+加わる（くわわる）	to join
+作戦（さくせん）	strategy, operation
+後方（こうほう）	the rear
+待機（たいき）	standby, waiting
+子供（こども）	child
+十分（じゅうぶん）	enough, sufficient
+見せつける（みせつける）	to show off
+甘い（あまい）	lenient, soft (on someone)
+痛い目（いたいめ）	a painful experience
+うわさ	rumor
+目を見張る（めをみはる）	to be wide-eyed (with surprise)
+素質（そしつ）	talent, aptitude
+新入り（しんいり）	newcomer, rookie
+かすむ	to be eclipsed, to blur
+目立つ（めだつ）	to stand out
+覚悟（かくご）	resolve, readiness
+手加減（てかげん）	going easy on someone
+惚れる（ほれる）	to fall for, to be smitten
+後ろ（うしろ）	behind
+休む（やすむ）	to rest
+明日（あす）	tomorrow
+君（きみ）	you
+実力（じつりょく）	true ability
+確かめる（たしかめる）	to confirm, to make sure
+従騎士（じゅうきし）	knight-in-training, squire
+一手（いって）	one move, one bout
+所望（しょもう）	request, desire
+接近（せっきん）	approach, closing in
+なるほど	I see, indeed
+想像（そうぞう）	imagination
+信じる（しんじる）	to believe
+約束（やくそく）	promise
+おかしい	strange, odd
+腕（うで）	arm, skill
+自身（じしん）	oneself, one's own
+一人ずつ（ひとりずつ）	one person at a time
+一人一人（ひとりひとり）	each individual person
+兄さん（にいさん）	older brother
+人間（にんげん）	human, person
+協力（きょうりょく）	cooperation
+強くなる（つよくなる）	to become strong
+戦い方（たたかいかた）	way of fighting
+違う（ちがう）	to be different, to be wrong
+大事（だいじ）	important
+意外（いがい）	unexpected
+任せる（まかせる）	to entrust, to leave (something) to
+指揮（しき）	command, direction
+本当（ほんとう）	true, real
+格好良い（かっこいい）	cool, good-looking
+異名（いめい）	nickname, alias
+目（め）	eye
+ふつう	ordinary, normal
+決める（きめる）	to decide
+悪い（わるい）	bad
+仕方ない（しかたない）	it can't be helped
+以下（いか）	and below, the following
+そろう	to be all present, to be complete
+本日（ほんじつ）	today
+単位（たんい）	unit
+本格的（ほんかくてき）	full-scale, proper
+訓練（くんれん）	training
+前半（ぜんはん）	first half
+実技（じつぎ）	practical skill, hands-on practice
+主（おも）	mainly, primarily
+教官（きょうかん）	instructor
+紹介（しょうかい）	introduction
+実戦（じっせん）	actual combat
+形式（けいしき）	format, style
+気（き）	attention, guard
+抜く（ぬく）	to let (one's guard) down
+怪我（けが）	injury
+屈指（くっし）	leading, one of the best
+勇士（ゆうし）	brave warrior
+力量（りきりょう）	ability, caliber
+応じる（おうじる）	to respond to, according to
+お手柔らかに（おてやわらかに）	please go easy (on me)
+綺麗（きれい）	pretty, beautiful
+どきどき	pounding (of one's heart)
+傭兵隊（ようへいたい）	mercenary squad
+心得る（こころえる）	to understand, to know how
+気遣い（きづかい）	concern, consideration
+無用（むよう）	unnecessary, no need
+実践（じっせん）	practice, putting into practice
+つもり	intention
+かかる	to come at, to attack
+頼もしい（たのもしい）	reliable, dependable
+守り（もり）	defense
+堅い（かたい）	solid, firm
+不利（ふり）	disadvantage
+簡単（かんたん）	easy, simple
+槍（やり）	lance, spear
+有利（ゆうり）	advantage
+天敵（てんてき）	natural enemy
+親近感（しんきんかん）	sense of closeness
+戦い（たたかい）	battle, fight
+負かす（まかす）	to defeat
+初めて（はじめて）	for the first time
+立派（りっぱ）	fine, admirable
+ありがたい	grateful, welcome
+伺う（うかがう）	to ask, to inquire (humble)
+助力（じょりょく）	help, assistance
+借りる（かりる）	to borrow
+心強い（こころづよい）	reassuring, encouraging
+詳しい（くわしい）	detailed
+成し遂げる（なしとげる）	to accomplish
+立場（たちば）	position, standpoint
+身分（みぶん）	status, rank
+越える（こえる）	to cross, to transcend
+加入（かにゅう）	joining, enrollment
+一体（いったい）	as one, unified
+必要（ひつよう）	necessary
+了解（りょうかい）	understanding, acknowledged
+存じる（ぞんじる）	to know (humble)
+国（くに）	country
+敵味方（てきみかた）	friend and foe
+超える（こえる）	to exceed, to go beyond
+連合軍（れんごうぐん）	allied army

@@ -32,35 +32,30 @@
 32	That was a good fight. You're the first knight apprentices to ever defeat me.
 33	Hurry and become fine knights, and help Lord Marth, won't you.
 34	Yes, Lady Caeda.
-35	(If the protagonist is female)
-36	Yes, Lady Caeda.
-37	If you ever need help during your practical training from now on, call on me. I'll fight as one of your comrades.
+35	Yes, Lady Caeda.
+36	If you ever need help during your practical training from now on, call on me. I'll fight as one of your comrades.
+37	Eh? That's a grateful offer, but is that really all right?
 38	Eh? That's a grateful offer, but is that really all right?
-39	(If the protagonist is female)
-40	Eh? That's a grateful offer, but is that really all right?
-41	I wonder... I'll go ask Lord Jagen.
-42	That's fine by me. If you can gain her help as a comrade, you may borrow that strength.
-43	Thank goodness. It seems we'll have such a reassuring person join us as a comrade.
-44	But, is that really all right? Wouldn't that defeat the purpose of our training...?
-45	(If the protagonist is female)
-46	But, is that really all right? Wouldn't that defeat the purpose of our training...?
-47	Hm. In the last war, do you not yet know how Lord Marth and the rest of us fought together?
-48	(Branch: chose "Yes")
-49	Yes, I don't know the details.
-50	Very well, let me tell you then.
-51	The victory in the last war was, in truth, not something we Altean knights accomplished alone.
-52	Transcending position and status, all manner of comrades gathered together to fight as one... that is Lord Marth's way of fighting.
-53	No matter what kind of comrade joins, at any time, we can fight as one unified force. That too is something a Knight of Altea must be able to do.
-54	I see... so that's the training of an Altean knight. Understood.
-55	(If the protagonist is female)
-56	I see... understood.
-57	(Branch: chose "No")
-58	No, I do know. Lord Marth, not limited to just Altea, formed an allied army transcending nations and even friend and foe alike...
-59	Indeed. That victory was not something we Altean knights accomplished by ourselves alone.
-60	Transcending position and status, all manner of comrades can gather together and fight as one... that is Lord Marth's way of fighting.
-61	No matter what kind of comrade joins, at any time, we can fight as one unified force. That too is something a Knight of Altea must be able to do.
-62	I see... so that's the training of an Altean knight. Understood.
-63	If it's about combining our strength to fight, I'm sure we can do it. Isn't that right, Kris.
-64	Yeah, that's right.
-65	(If the protagonist is female)
-66	Yeah, that's right.
+39	I wonder... I'll go ask Lord Jagen.
+40	That's fine by me. If you can gain her help as a comrade, you may borrow that strength.
+41	Thank goodness. It seems we'll have such a reassuring person join us as a comrade.
+42	But, is that really all right? Wouldn't that defeat the purpose of our training...?
+43	But, is that really all right? Wouldn't that defeat the purpose of our training...?
+44	Hm. In the last war, do you not yet know how Lord Marth and the rest of us fought together?
+45	(Branch: chose "Yes")
+46	Yes, I don't know the details.
+47	Very well, let me tell you then.
+48	The victory in the last war was, in truth, not something we Altean knights accomplished alone.
+49	Transcending position and status, all manner of comrades gathered together to fight as one... that is Lord Marth's way of fighting.
+50	No matter what kind of comrade joins, at any time, we can fight as one unified force. That too is something a Knight of Altea must be able to do.
+51	I see... so that's the training of an Altean knight. Understood.
+52	I see... understood.
+53	(Branch: chose "No")
+54	No, I do know. Lord Marth, not limited to just Altea, formed an allied army transcending nations and even friend and foe alike...
+55	Indeed. That victory was not something we Altean knights accomplished by ourselves alone.
+56	Transcending position and status, all manner of comrades can gather together and fight as one... that is Lord Marth's way of fighting.
+57	No matter what kind of comrade joins, at any time, we can fight as one unified force. That too is something a Knight of Altea must be able to do.
+58	I see... so that's the training of an Altean knight. Understood.
+59	If it's about combining our strength to fight, I'm sure we can do it. Isn't that right, Kris.
+60	Yeah, that's right.
+61	Yeah, that's right.

@@ -15,78 +15,70 @@
 15	Now then, let us begin your story...
 16	Ah!
 17	Are you all right?
-18	(If the protagonist is female)
-19	Are you okay?
-20	S-sorry, I was in a hurry...
-21	Oh, could it be that you've also come to this Castle Altea aiming to become a Knight of Altea?
-22	(BGM 075: "Together, Joining Our Strength")
-23	Yeah. I heard I could take the knight exam here, so I came.
-24	I'm Kris. A would-be knight from the village of Thera.
-25	(If the protagonist is female)
-26	Yeah. I heard I could take the knight exam here, so I came.
-27	I'm Kris. A would-be knight from the village of Thera.
-28	Kris, what a short, lovely name. Well then, we're alike, aren't we.
-29	My name is Katarina. I also came here because I wished to serve Lord Marth.
-30	But my, there really are a lot of applicants, aren't there. Those people over there too, and over there as well...
-31	Kuh, this is it. The start of my glorious legend as a knight!
-32	I'm the one who'll one day be hailed as Altea's finest knight, and right now I'm about to take my very first step as a knight!
-33	...Going on ahead, Luke.
-34	Whoa, wait, wait, Rody! Don't leave your partner behind!
-35	Those two are also knight applicants just like us, huh.
-36	(If the protagonist is female)
-37	Looks like they're knight applicants too, just like us.
-38	Let's get going too, Kris. I hear Captain Jagen has something to tell us.
-39	(BGM 045: "Onward, Nothing But the Charge")
-40	You have all come and knocked on this gate today, seeking to become Knights of Altea.
-41	A Knight of Altea is chosen for ability, regardless of birth. But the path there is not an easy one.
-42	Of the hundred-odd of you gathered here today, only a handful will pass the exam and become knights.
-43	I-I'm getting nervous.
-44	Bring it on. I've trained hard in my village for this very day.
-45	(If the protagonist is female)
-46	That's right. I've trained hard in my village for this very day too.
-47	Well then, let us see just how much you have honed yourselves for today.
-48	Knight apprentices, form pairs of two! We will hold a mock battle. Your opponents will be us, the proper Knights of Altea!
-49	Eh!? A battle, just like that? T-this is a problem...
-50	Kris, please. Would you team up with me? I'm hoping to become a tactician.
-51	A tactician?
-52	Y-yes. I can offer advice in battle, but I have no fighting strength at all...
-53	You two there!
-54	You're up next. Ready your weapons and take your positions. Hurry!
-55	Got it, let's go, Katarina. We'll be in battle soon.
-56	(If the protagonist is female)
-57	Got it, let's go, Katarina. We'll be in battle soon.
-58	Y-yes! Thank you for having me.
-59	Kris, let's move to that position first.
-60	So you've taken your positions. Then I'll be your opponent. Come at me from wherever you like!
-61	...Hoh. Well then, I'll be your next opponent. Try and strike me down!
-62	......Ngh......
-63	Kris!? No way... Hold on! Kris!
-64	Now then, show me your strength!
-65	Hmph... what!?
-66	(BGM 045: "Onward, Nothing But the Charge")
-67	Somehow, I managed to win.
-68	(If the protagonist is female)
-69	Somehow, I managed to win, huh.
-70	Hm... impressive! This year's apprentices seem promising.
-71	We did it, that's a victory, Kris!
-72	...Although, I didn't really do anything... it's all thanks to you, Kris.
-73	Those who won their mock battle, assemble. Lord Marth has words for you. Lord Marth, if you please...
-74	Everyone, thank you for coming.
-75	Ah, that's Lord Marth. He has such dignity. After all, he's the hero of the last war.
-76	I love hearing stories about Lord Marth's achievements. You know of them too, don't you, Kris?
-77	Of course. Lord Marth is the very hero who ended the last war, after all.
-78	(If the protagonist is female)
-79	Of course. After all, Lord Marth is the hero who ended the last war.
-80	Yes. Lord Marth defeated the Dark Dragon Medeus and the Dark Pontifex Gharnef, bringing peace to the world...
-81	You there, hold your tongue! You are in Lord Marth's presence!
-82	Ah, I'm sorry...
-83	Everyone. It makes me happy that so many who will carry Altea's future have gathered like this.
-84	The war has ended, and this is now an age of peace. But that peace is not something you can simply enjoy by living.
-85	Peace is something that we who govern this country must protect at the cost of our lives.
-86	I alone can do nothing. So I want all of you to build your strength as knights from here on, and help me.
-87	Yes, Lord Marth!
-88	It's good that we got to hear Lord Marth's words, isn't it, Kris.
-89	That's right. We need to work hard too, so we can be of help to Lord Marth.
-90	(If the protagonist is female)
-91	Yeah. We need to work hard too, so we can be of help to Lord Marth.
-92	Yes. Let's work hard together.
+18	Are you okay?
+19	S-sorry, I was in a hurry...
+20	Oh, could it be that you've also come to this Castle Altea aiming to become a Knight of Altea?
+21	(BGM 075: "Together, Joining Our Strength")
+22	Yeah. I heard I could take the knight exam here, so I came.
+23	I'm Kris. A would-be knight from the village of Thera.
+24	Yeah. I heard I could take the knight exam here, so I came.
+25	I'm Kris. A would-be knight from the village of Thera.
+26	Kris, what a short, lovely name. Well then, we're alike, aren't we.
+27	My name is Katarina. I also came here because I wished to serve Lord Marth.
+28	But my, there really are a lot of applicants, aren't there. Those people over there too, and over there as well...
+29	Kuh, this is it. The start of my glorious legend as a knight!
+30	I'm the one who'll one day be hailed as Altea's finest knight, and right now I'm about to take my very first step as a knight!
+31	...Going on ahead, Luke.
+32	Whoa, wait, wait, Rody! Don't leave your partner behind!
+33	Those two are also knight applicants just like us, huh.
+34	Looks like they're knight applicants too, just like us.
+35	Let's get going too, Kris. I hear Captain Jagen has something to tell us.
+36	(BGM 045: "Onward, Nothing But the Charge")
+37	You have all come and knocked on this gate today, seeking to become Knights of Altea.
+38	A Knight of Altea is chosen for ability, regardless of birth. But the path there is not an easy one.
+39	Of the hundred-odd of you gathered here today, only a handful will pass the exam and become knights.
+40	I-I'm getting nervous.
+41	Bring it on. I've trained hard in my village for this very day.
+42	That's right. I've trained hard in my village for this very day too.
+43	Well then, let us see just how much you have honed yourselves for today.
+44	Knight apprentices, form pairs of two! We will hold a mock battle. Your opponents will be us, the proper Knights of Altea!
+45	Eh!? A battle, just like that? T-this is a problem...
+46	Kris, please. Would you team up with me? I'm hoping to become a tactician.
+47	A tactician?
+48	Y-yes. I can offer advice in battle, but I have no fighting strength at all...
+49	You two there!
+50	You're up next. Ready your weapons and take your positions. Hurry!
+51	Got it, let's go, Katarina. We'll be in battle soon.
+52	Got it, let's go, Katarina. We'll be in battle soon.
+53	Y-yes! Thank you for having me.
+54	Kris, let's move to that position first.
+55	So you've taken your positions. Then I'll be your opponent. Come at me from wherever you like!
+56	...Hoh. Well then, I'll be your next opponent. Try and strike me down!
+57	......Ngh......
+58	Kris!? No way... Hold on! Kris!
+59	Now then, show me your strength!
+60	Hmph... what!?
+61	(BGM 045: "Onward, Nothing But the Charge")
+62	Somehow, I managed to win.
+63	Somehow, I managed to win, huh.
+64	Hm... impressive! This year's apprentices seem promising.
+65	We did it, that's a victory, Kris!
+66	...Although, I didn't really do anything... it's all thanks to you, Kris.
+67	Those who won their mock battle, assemble. Lord Marth has words for you. Lord Marth, if you please...
+68	Everyone, thank you for coming.
+69	Ah, that's Lord Marth. He has such dignity. After all, he's the hero of the last war.
+70	I love hearing stories about Lord Marth's achievements. You know of them too, don't you, Kris?
+71	Of course. Lord Marth is the very hero who ended the last war, after all.
+72	Of course. After all, Lord Marth is the hero who ended the last war.
+73	Yes. Lord Marth defeated the Dark Dragon Medeus and the Dark Pontifex Gharnef, bringing peace to the world...
+74	You there, hold your tongue! You are in Lord Marth's presence!
+75	Ah, I'm sorry...
+76	Everyone. It makes me happy that so many who will carry Altea's future have gathered like this.
+77	The war has ended, and this is now an age of peace. But that peace is not something you can simply enjoy by living.
+78	Peace is something that we who govern this country must protect at the cost of our lives.
+79	I alone can do nothing. So I want all of you to build your strength as knights from here on, and help me.
+80	Yes, Lord Marth!
+81	It's good that we got to hear Lord Marth's words, isn't it, Kris.
+82	That's right. We need to work hard too, so we can be of help to Lord Marth.
+83	Yeah. We need to work hard too, so we can be of help to Lord Marth.
+84	Yes. Let's work hard together.
