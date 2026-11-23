@@ -1,0 +1,96 @@
+1	Long ago, there was a war known as the War of Shadows.
+2	The dreadful Dark Dragon Medeus suddenly began his invasion.
+3	The Kingdom of Akaneia, lord of the continent and protector of its people, fought against Medeus's forces, but...
+4	...was utterly helpless before his overwhelming power. The Kingdom of Akaneia fell.
+5	Princess Nyna of Akaneia had no choice but to flee to a neighboring land.
+6	The allied Kingdom of Altea rose up to try to save Akaneia, but...
+7	...was likewise defeated before Medeus. The king died in battle, and the Kingdom of Altea too fell...
+8	But the young Prince Marth of Altea swore to restore his homeland, and fled into exile in a remote land.
+9	Never forgetting his vow, Prince Marth, some years later, raised an army against the Dark Dragon from the island of Talys.
+10	Starting with Princess Caeda of Talys, many companions gathered to Marth's side.
+11	He also became comrades-in-arms with Duke Hardin, who protected Princess Nyna,
+12	and was entrusted by Princess Nyna with Akaneia's sacred treasure, the "Fire Emblem."
+13	Marth became the commander leading the allied army.
+14	Then, having reclaimed Nyna's homeland of Akaneia and Marth's homeland of Altea,
+15	after a long and fierce struggle against the Dark Dragon Medeus's forces...
+16	Marth destroyed the Dark Dragon... and peace returned to the world once more.
+17	That was the event of one year ago.
+18	Kris, it seems we're the Seventh Platoon. I'm glad I got to be with you.
+19	Ah, me too. What about the other members?
+20	(If the protagonist is female)
+21	Yeah, I'm happy too. What about the other members?
+22	I'm Luke! You can call me Luke, the Paladin of Dawn!
+23	I'm Rody. Looking forward to working with you. Is this everyone?
+24	Ah, um... I'm here too. My name is Rian. I'm an archer...
+25	So these five are everyone, huh. So, what's today's mission?
+26	(If the protagonist is female)
+27	So these five are everyone. So, I wonder what we're doing today?
+28	Lord Jagen gave us an order. Today's mission is to decide this platoon's captain.
+29	Captain? Got it! If everyone insists that much, I'll be the captain!
+30	Nobody said anything like that...
+31	Please wait. I'd like to recommend Kris.
+32	Katarina...?
+33	Because Kris is incredibly strong, and didn't abandon me even when I was just dead weight - we fought together.
+34	All right, then let's settle it with a fight! Kris, if you beat me, I'll admit you as the leader.
+35	Eh? W-why does it come to that?
+36	A fight between men is just how it's done! Kris, you're not gonna say you're scared to fight me, are you?
+37	(If the protagonist is female)
+38	A fight between men is just how it's done!
+39	Um, I'm a woman, though...
+40	A fight between a man and a woman is just how it's done too! Kris, you're not gonna say you're scared to fight me, right?
+41	D-don't make fun of her. Kris won't lose to someone like you.
+42	Well then, shall we settle it with a match? If we're testing fitness for captain, it'd be better to fight unit against unit.
+43	(Fade to black)
+44	I'm sorry, Kris. I said something so selfish... but it made me so frustrated, seeing you made fun of...
+45	It's fine. My grandfather, who trained me, used to say something like this too. That for men to understand each other, trading blows is the best way.
+46	Oh my, what a rough-and-tumble grandfather...
+47	The enemy side is Luke and Rody. Rian has agreed to join our unit.
+48	(If the protagonist is female)
+49	That's fine. My grandfather, who trained me, used to say something like this too. That for men to understand each other, trading blows is the best way.
+50	Well, I am a woman, though...
+51	The enemy side is Luke and Rody. Rian has agreed to join our unit.
+52	Y-yes. I'll do my best.
+53	Rody, what's the plan?
+54	Rody, just hang back and wait. I'll fight alone!
+55	Over there it's just a kid and Kris, right? Then I'm plenty on my own. I'll show off my strength.
+56	There he goes again... Do as you like. But underestimate your opponent, and you'll regret it, I'd say.
+57	Kris, I've heard rumors about you! They say there's a rookie so outstandingly talented that even Lord Jagen's eyes went wide!
+58	...Is that so?
+59	That's exactly so! Talented enough to put my own achievements to shame!
+60	I'll beat you right here, and become the man who stands out the most! Prepare yourself!
+61	Kris, sorry, but I won't go easy on you just because you're a woman!
+62	Yeah, I prefer it that way too.
+63	I'll show you my strength! Kris, don't go falling for me!
+64	A kid like you should be resting in the back! My opponent is Kris, and Kris alone!
+65	Guh...!? N-no way... I, the Paladin of Dawn...
+66	Guess Luke alone can't win after all. Can't help it, I'll fight too.
+67	Kris, I've heard rumors about you too.
+68	I want to confirm your true strength. All the more so, if you're to become our captain.
+69	I, Rody, a knight-in-training of Altea, request a bout.
+70	My opponent is an archer... I should close the distance and fight.
+71	!It can't be... more strength than I imagined...
+72	Thank goodness... Kris wins. I believed in you.
+73	Fine, I'm a man too. I'll keep my promise. Kris is captain.
+74	Still, it's strange. I was confident in my own skill too... why did I lose?
+75	It's because you weren't able to fight together with your comrades.
+76	Even if Luke and I fight one at a time, that's still only the strength of one person each. That alone can't beat people like Kris.
+77	My big brother used to say it too... even a weak person can become strong by cooperating with comrades...
+78	Yeah. Fighting together with comrades - that's the Altean knight's way of fighting.
+79	(If the protagonist is female)
+80	Yeah. Fighting together with comrades - that's the Altean knight's way of fighting.
+81	...I see.
+82	I used to think that it was fine as long as I alone was strong.
+83	But I was wrong, wasn't I. What matters most is that all of us combine our strength and fight together...
+84	Luke... I'm so glad. You understand now.
+85	Yeah, I get it! Being a leader is surprisingly troublesome, huh. I'll leave that kind of thing to Kris!
+86	I'll go shine under Kris's command. Nice to work with you, Kris!
+87	...I wonder if he really understood...
+88	All right, Kris! Since you're becoming captain, I'll give you a cool nickname!
+89	A nickname?
+90	Yeah. Every legendary hero has some amazing nickname, you know.
+91	Let's see, how about this. Taking it from your eyes...
+92	[Ordinary Kris]!
+93	I don't really get it, but... I'm not too happy about it.
+94	(If the protagonist is female)
+95	I don't really get it, but... I'm not too happy about it.
+96	Nice to work with you! [Ordinary Kris]!
