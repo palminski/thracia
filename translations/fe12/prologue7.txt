@@ -1,0 +1,174 @@
+1|The Seventh Platoon, led by Kris! You've fought well right up to today. As an instructor, I'm glad too!
+2|Frey, Cain, I've heard from both of you. They're an unconventional bunch, but there's no doubt about their skill.
+3|Today's practical training will serve as your final exam. Keep that in mind and get started on your preparations.
+4|Today's lecture continues from last time, on the Akaneian royal family.
+5|Today, as a special occasion, Lord Marth will be speaking. Please, Lord Marth.
+6|It's about Akaneia, right?
+7|The Kingdom of Akaneia is the country that stands as liege to us in Altea.
+8|Its only remaining royal is Lady Nyna, and there's been discussion over who should govern the country, but
+9|I hear that Hardin will soon be crowned as Emperor of Akaneia.
+10|...... What sort of person is Lord Hardin?
+11|A wonderful person. In the last war, Hardin was a reassuring ally to us.
+12|He's the younger brother of the king of Aurelis, the land of grasslands, and he fought to protect Princess Nyna when she fled there.
+13|There's no way Lady Nyna would be pleased to see you and me competing for glory.
+14|Let's join our strength together for Lady Nyna's sake.
+15|Sir Hardin...... I'm honored.
+16|Meeting you like this, Sir Hardin, I understood something too.
+17|You and I feel the same way. That we are comrades.
+18|Hardin has the makings of a king. If he's the one to unite Akaneia, I'm sure it'll go well.
+19|......
+20|Let me introduce myself properly. I'm Cecil, formerly a cadet knight of the Ninth Platoon.
+21|I'll say this clearly up front — if you underestimate me just because I'm a woman, I won't forgive you!
+22|Haah. When it comes to lady knights, I kind of prefer the mature, alluring older-sister type, you know?
+23|Here we finally get another woman, and of all people it has to be Cecil, famous as the violent woman of the Ninth Platoon...
+24|Why you... who's a violent woman?! Take this! Take that!
+25|Bgh, w-wait! Don't hit me the second you say that! C'mon, go easy on me...
+26|Sorry about that. I apologize on Luke's behalf for his rudeness.
+27|Honestly. Well, never mind, Captain Kris. I'm going to be your subordinate, after all.
+28|Now that I've joined this platoon, I'll fight under you. I'm entrusting my life to you.
+29|I'm sorry. I apologize on Luke's behalf for his rudeness. He really is a troublesome man...
+30|Captain Kris. I think you and I are going to get along.
+31|Now that I've joined this platoon, I'll fight under you. I'm entrusting my life to you.
+32|...... ......
+33|Catria, what are you doing out here?
+34|Catria, what are you doing out here?
+35|Ah, Kris...!
+36|I was looking for you. Let's go. The final trial is coming up soon...
+37|! Catria, are you... crying?
+38|I was looking for you. Let's go. The final trial is coming up soon...
+39|! Catria, are you... crying?
+40|A... um... this is... it's nothing...
+41|What happened? Tell me. Did someone do something to you?
+42|We're comrades. Whoever made you cry, I won't forgive them.
+43|What happened? Tell me. Did someone do something to you?
+44|We're comrades. Whoever made you cry, I won't forgive them.
+45|Kris... um, it's not that. This is... I'm just sad, that's all...
+46|I'll properly tell you the reason later... so for now, let's hurry to the exam. I'm fine, really.
+47|Are you really all right?
+48|Are you really all right?
+49|Yes... just that thought alone makes me happy. Thank you, Kris...
+50|Hey, Kris. It's rare to meet you out here.
+51|Yes, Lord Marth. Are you headed somewhere?
+52|Yeah. Up ahead there's... a graveyard where the soldiers who died in the last war are laid to rest.
+53|I see...
+54|Including my father... Altea suffered a great many losses in the last war.
+55|I couldn't save them... it's something I must never forget.
+56|Lord Marth...
+57|Ever since I set my sights on becoming a knight, I've been prepared even to die in battle.
+58|Surely those who fought in the last war too... were prepared to risk their lives for their country.
+59|I know it's painful, but there's no need for you alone, Lord Marth, to agonize over it...
+60|Lord Marth...
+61|But I too, ever since I set my sights on becoming a knight, have been prepared even to die in battle.
+62|Surely those who fought in the last war too... were prepared to risk their lives for their country.
+63|I know it's painful, but there's no need for you alone, Lord Marth, to agonize over it...
+64|......
+65|Thank you. I'm glad you'd say that.
+66|But I... find it hard. Watching comrades get hurt and fall is unbearably painful...
+67|Even if it's an unrealistic pipe dream... I don't want to let even one comrade die.
+68|Lord Marth...
+69|...Jeigan often tells me so too. "One who leads others must see the bigger picture," he says.
+70|If sacrificing the few can save the many, making that decision is the right thing to do. I understand that much myself.
+71|But... I hate it. The idea of sacrificing anyone...
+72|Maybe I don't have the makings of a king... maybe it's just a naive way of thinking...
+73|But this is my true feeling. I can't lie about it, not even to myself.
+74|Lord Marth...
+75|Ah, I'm sorry... bringing up something like this all of a sudden. I must have confused you.
+76|......
+77|No, I understand.
+78|I understand too, Lord Marth. How you feel...
+79|......
+80|No, I understand.
+81|I understand too, Lord Marth. How you feel...
+82|Kris...?
+83|I don't want any of our comrades to fall,
+84|I want everyone to come through safely... I feel the same way too.
+85|Lord Marth... that's why I want to be a source of strength for you.
+86|I don't want any of our comrades to fall,
+87|I want everyone to come through safely... I feel the same way too.
+88|Lord Marth... that's why I want to be a source of strength for you.
+89|Kris...
+90|Thank you, Kris.
+91|You're all ready, I take it. Then let's begin! Your opponent for the final exam is...
+92|Est, formerly a Macedonian pegasus knight. I won't go easy on you!
+93|You're all ready, I take it. Then let's begin! Your opponent for the final exam is...
+94|Me — Cain, knight of Altea! Show me a heated battle worthy of a knight!
+95|You all look raring to go. But you'd better not assume the enemies you can see are all there is.
+96|Now! Reinforcements, sortie!
+97|Here I come. Can you keep up with this?
+98|Tch... strong...
+99|Good resolve. But the enemies you can see aren't all there is.
+100|Now! Reinforcements, sortie!
+101|Here I come! Steel yourselves!
+102|Splendid...!
+103|Impressive... I hate to admit it, but you were strong. You all aren't trainees anymore.
+104|《Note: the continuation picks up from Jeigan's line directly below》
+105|You win! There's nothing more for us to teach you.
+106|《From here on, both paths are the same》
+107|Hmph. Now then, Seventh Platoon led by Kris — I'll tell you your results for the latter half of training.
+108|The fewer who were injured and withdrew, the better the evaluation. Listen carefully.
+109|Your results are...
+110|Splendid! Among all the Altean squires of the past, no platoon has ever earned such a high evaluation.
+111|Therefore...
+112|Hmph, quite impressive. Even compared to those who became full knights in the past, this is an excellent evaluation. Therefore...
+113|Hmm... this is a tricky one. There were many injuries, but... fighting your way through every single battle up to this point is worthy of recognition.
+114|Therefore
+115|The Seventh Platoon, led by Kris — I declare your final exam result a pass!
+116|A pass
+117|Then, we...
+118|Oh, we did it! We get to become Altean knights!
+119|We did it. Now all that's left is to buy a sword and lance, and
+120|Heh heh heh heh heh.
+121|...Cecil, you're scary. Anyway, I'm happy too. My long-held hope has finally come true.
+122|Everyone looks so happy. I suppose it's because we're becoming Altean knights. We did it, Kris.
+123|Yeah. Becoming an Altean knight was my grandfather's and my long-cherished wish.
+124|Being able to work for Altea, for Lord Marth's sake — that's what makes me happy.
+125|Yeah. Because becoming an Altean knight was my grandfather's and my long-cherished wish.
+126|Being able to work for Altea, for Lord Marth's sake — that's what makes me happy.
+127|Yes. I'm happy too...
+128|......
+129|Ah, Kris. What are you doing up this late at night?
+130|I couldn't sleep somehow. What about you, Catria, what's wrong?
+131|I couldn't sleep somehow. What about you, Catria, what's wrong?
+132|I was just... thinking about various things.
+133|...Kris. Have I ever told you about the town where I was born?
+134|No, now that you mention it, I've never heard about your hometown. Isn't it Altea?
+135|No, now that you mention it, I've never heard about your hometown.
+136|I was born in Norda. Do you know about that town? I... know it very well.
+137|In that town, I was treated like livestock and mistreated. Whenever anything happened, I'd be hit for the fun of it.
+138|Since I hate the pain, at times like that I'd close my eyes, stop thinking about anything, and retreat... deep into my own heart.
+139|Catria...
+140|...But there was someone who saved me, even like that.
+141|That person gave me a reason to live. I thought I'd do anything for their sake.
+142|Kris, is there someone like that for you?
+143|Yeah. To hold fast to loyalty for my liege — that's the knight I aim to become.
+144|Yeah. To hold fast to loyalty for my liege — that's the knight I aim to become.
+145|That's right, isn't it. You too, Kris, for someone's sake...
+146|It's almost time, isn't it... soon we'll become Altean knights. Once that happens...
+147|Good night, Kris.
+148|(Inside the castle, by a door)
+149|Well, I suppose it's about time to sleep...
+150|Well, I really should get to sleep soon...
+151|Ah, um, Kris! Sorry, I forgot one thing...
+152|Here, if you don't mind, please take this.
+153|What's this? A headband?
+154|Cecil asked me to hold onto it for the new platoon leader.
+155|Apparently wearing this headband gets you fired up. She said she really wants you to try it.
+156|So if I put this on, I'd end up with a hairstyle like Cecil's, huh.
+157|But I'm a guy. Would copying Cecil's look actually suit me?
+158|So if I put this on, I'd end up with a hairstyle like Cecil's, huh.
+159|But would copying Cecil's look actually suit me?
+160|I'm sure it'll suit you. Say, why not try it out once?
+161|If it looks strange after trying it, you can just go back to your old hairstyle.
+162|I suppose so...
+163|I suppose so...
+164|What will you do? Will you try changing your hairstyle?
+165|《Branch - if "Yes" is selected》
+166|Yeah, let's give it a try. Maybe I'll follow Cecil's example and change my hairstyle.
+167|Yeah, let's give it a try. Looking like Cecil sounds fun too.
+168|I'm glad. Cecil will be pleased too. I'm looking forward to seeing your new look, Kris.
+169|Well then, Kris, see you tomorrow.
+170|《Branch - if "No" is selected》
+171|No, I'll pass. I'm fine as I am.
+172|No, I'll pass. I'm fine as I am.
+173|I see. That's a little disappointing. I was looking forward to your new look, but...
+174|Ah, I'll go ahead and return the headband for you. Well then, Kris, see you tomorrow.
