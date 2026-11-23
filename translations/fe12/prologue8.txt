@@ -1,174 +1,174 @@
-1|Good morning, Kris. Oh, you changed your hairstyle? The new one looks good too.
-2|R-really?
-3|R-really?
-4|Ah, Kris! Your hairstyle looks really good! You look fired up!
-5|Are you going to keep it like that from now on?
-6|Ah, no, I was just trying it out. I might go back to the old one.
-7|Well, let's leave the hairstyle talk at that and assemble. Today's an important day, after all.
-8|Let me think about that a bit more... I might go back to the old one.
-9|Well, let's leave the hairstyle talk at that and assemble. Today's an important day, after all.
-10|Hey, normal-Kris, today's finally the long-awaited day we're knighted!
-11|Making it this far is thanks to you, normal-Kris. I'm glad I handed off the captaincy!
-12|Noisy right up to the end, honestly. But Luke's right, actually. Kris, it's because you were there that...
-13|It's not just me. It's all of our strength together.
-14|It's not just me. It's all of our strength together.
-15|But it's precisely because you were here, Captain Kris, that we were able to do this. I'm grateful.
-16|Y-yes. I too... Kris, thank you so much...
-17|...Ah, being praised like that makes me a bit uneasy...
-18|...Um, I'm not very good at being praised...
-19|What, are you blushing? You've got a surprisingly cute side, huh. Right, Catria?
-20|Yes. Kris... the time since you and I met has flown by in an instant, hasn't it.
-21|I won't forget. Being able to be with you all this time...
-22|What's wrong? You're suddenly being so formal.
-23|What's wrong? You're suddenly being so formal.
-24|Ah, true... I'm being strange, aren't I. I'm sorry.
-25|It's almost time. Everyone, let's head to the ceremonial hall. The knighting ceremony is said to be held there.
-26|Kris, step forward.
-27|Yes, sir.
-28|In the name of Anri, the forebear of Altea, and in the name of Marth...
-29|Kris, I hereby appoint thee a knight.
-30|...With this, you're all full knights of Altea. You've worked hard to get here.
-31|A knight, huh... it's been a long road.
-32|Yeah... a lot of things happened.
-33|I-I'm so happy... I'm starting to tear up...
-34|I-I'm not crying or anything, okay!
-35|......
-36|L-Lord Marth! Sir Jeigan!
-37|What is the meaning of this, in the middle of a sacred knighting ceremony?
-38|I-it's an attack! Someone has infiltrated Altea Castle!
-39|What?! ...How many intruders are there?!
-40|W-we don't know. Before we knew it, they were already inside the castle...
-41|I'll take command. The rest of you, protect Lord Marth here!
-42|Yes, sir!
-43|...Hey, isn't this bad? Shouldn't we go too?
-44|No need to worry. The castle is guarded by a great many soldiers. If it comes to it...
-45|...The soldiers can't move. They've been drugged.
-46|Their lives are safe, but they won't be able to move properly for several days...
-47|Catria...?
-48|If there's an informant who can move freely inside the castle, drugging the soldiers and guiding allies in both become easy.
-49|So the order was to spend day after day until I was trusted, waiting for the right opportunity.
-50|!
-51|Catria! W-wait, where are you going! You can't just go outside on your own...
-52|I am not Catria.
-53|Eh?
-54|I'm sorry, everyone...
-55|My real name is Aine. I came here to kill Lord Marth.
-56|H-hey! What's going on? Why would Catria...!
-57|I don't understand it either.
-58|But, thinking back on it now... there were things that didn't add up. I thought "surely not," but...
-59|I don't understand it either.
-60|But, thinking back on it now... there were things that didn't add up. I thought "surely not," but...
-61|Um, Kris... what are we going to do?
-62|Are we... going to fight Catria?
-63|......
-64|We're knights. Protecting Lord Marth is our duty.
-65|......
-66|We're knights. Protecting Lord Marth is our duty.
-67|......Kris, it seems we've been caught in the enemy's trap. Fighting head-on like this is too dangerous.
-68|Besides, you were all in the middle of your knighting ceremony... I don't want to lose people with a future ahead of them in a place like this.
-69|Leave this to me. I'll attempt to escape alone. Don't push yourselves...
-70|Please don't say any more than that, Lord Marth.
-71|I'll fight alongside you too.
-72|Please don't say any more than that, Lord Marth.
-73|I'll fight alongside you too.
-74|But...
-75|Lord Marth, you once told me — that you didn't want to let your comrades die.
-76|I feel the same way. Just as you wish to protect us, Lord Marth,
-77|I too want to protect you, Lord Marth. That's how I feel.
-78|Lord Marth, you once told me — that you didn't want to let your comrades die.
-79|I feel the same way. Just as you wish to protect us, Lord Marth...
-80|I too want to protect you, Lord Marth. That's how I feel.
-81|Kris...
-82|Wait up, Kris! I'm not letting you hog all the glory!
-83|Luke...
-84|I agree with Luke on this. We're knights — protecting our liege is a knight's duty.
-85|Yes, I too... want to protect... Lord Marth.
-86|That's right. We're the Seventh Platoon — we've won against any opponent so far. Let's do this!
-87|Everyone...
-88|Understood. All right, everyone, are you ready?
-89|Everyone...
-90|Understood. All right, everyone, are you ready?
-91|Oh yeah!
-92|The Seventh Platoon fights alongside Lord Marth! Not a single one of us falls — we all survive together!
-93|The Seventh Platoon fights alongside Lord Marth! Not a single one of us falls — we all survive together!
-94|Ukiki, Marth's here. So far, everything's going exactly according to plan.
-95|Risking your life to fight bandits for the sake of poor villagers... of course Marth would trust you for that.
-96|Aine, I brought the underlings. Marth's all yours. I'll be watching, so make sure you kill him properly, 'kay?
-97|......
-98|...Kris...
-99|That's right, it was all a lie. I was deceiving you. I'm sorry...
-100|......
-101|Ngh...!
-102|Rollo... I'm withdrawing. With this much strength, I can't beat Kris...
-103|Huh? Really? Well then, let's try to kill him some other time. Run, run!
-104|I see, so you let her get away... but still, what a thing. To think Catria was in league with the assassin.
-105|Lord Marth. All the blame rests with me, Jeigan. I'm prepared to accept any punishment.
-106|No, it's not your fault, Jeigan. Besides, no matter how I look at it, I couldn't see her as a bad person.
-107|Kris, the way Catria looked at you was always so kind.
-108|She may have had some unavoidable circumstances...
-109|......
-110|Lord Marth... what can I say... that you'd even show concern for the very villain who targeted you...
-111|And yet, even as the Dark Dragon has fallen and the world is beginning to walk toward peace...
-112|Just who in the world would try to assassinate Lord Marth...
-113|At this rate, Lord Marth will likely be stalked by assassins again and again.
-114|We must arrange someone to specially guard Lord Marth...
-115|I'd like to entrust that role to Kris. As I mentioned before, if you'd stay by my side as my royal guard, I'd feel reassured.
-116|Yes, my lord.
-117|Kris, Catria... she'll likely come again someday.
-118|I want you to guard me. And if you can... I want you to save her.
-119|That's surely something only you can do......
-120|Kris, I still can't believe it... that Catria would become our enemy...
-121|Even this morning... the three of us were all laughing together with Kris...
-122|......
-123|...Sorry. No use moping about it, huh. We're knights, we've got to switch gears
-124|Oh, by the way, Kris, what are you going to do about that headband? Are you going back to your old hairstyle after all?
-125|《Branch - if "Yes" is selected》
-126|Yeah, that's true. Even if I keep doing it, it doesn't seem like it'll suit me the way it does Cecil.
-127|Yeah, that's true. Even if I copy it, it doesn't seem like it'll suit me the way it does Cecil.
-128|I see. Well, it's a little disappointing, but I'll forgive you for it.
-129|《Branch - if "No" is selected》
-130|No, I'll stick with this. I've grown to like this hairstyle.
-131|No, I'll stick with this. I've grown to like this hairstyle.
-132|Really? I'm glad to hear you say that.
-133|《End of branch》
-134|Kris, we're all comrades of the Seventh Platoon. That won't change going forward either.
-135|Let's bring our comrade back together... let's get Catria back. Someday, without fail...
-136|Kris, I'm going to head home. Abel seems worried about me too.
-137|Sir Abel...?
-138|Oh, you didn't know about Abel? Abel's a former Altean knight — he used to be Cain's partner, back in the day.
-139|These days he's left the order of knights and lives together with me.
-140|Oh, if you'd like, come visit us sometime — you're welcome anytime.
-141|Kris! Well done protecting Lord Marth. A splendid first job as a full knight!
-142|Yes, sir. Thank you very much!
-143|Thank you very much.
-144|Kris, this is where we part ways.
-145|The King of Talys — Lady Caeda's father — has given me a new request. I have to go to Grust.
-146|That's unfortunate. I wanted you to teach me more about fighting, Sir Ogma.
-147|I'm sure we'll meet again before long. Until then, don't go dying on me.
-148|Still, to think there'd be an assassin... we'll need to tighten the castle's defenses even further from now on.
-149|Kris, I'd really like to consult with you about it later too.
-150|Yes, Sir Dolph.
-151|Kris, I'm heading back to the city of magic, Khadein.
-152|I want to ask you to look after Lord Marth too. He's an important person to me as well...
-153|Yes! I will protect him without fail.
-154|Yes. I will protect him.
-155|We've got to do our best to protect Lord Marth too. Kris, let's keep working together from here on.
-156|Yes! It's an honor!
-157|Yes, likewise.
-158|Athena will set out on a journey too. I'll search for the enemy who targeted Marth. But Kris, we'll meet again.
-159|Lady Athena... please take care. I want to see you again too.
-160|Lady Athena... please take care. I'd be happy if we could meet again too.
-161|Sir Kris, I'll be setting out on a journey for a while. Thank you for everything up to now.
-162|No, likewise! You've helped me a great deal, Sir Leif.
-163|No, it's we who should say that! You've helped us a great deal, Sir Leif.
-164|If fate wills it, we'll meet somewhere again eventually. Please take care...
-165|Kris, thank you. For protecting Lord Marth.
-166|But, I... still feel a sense of unease.
-167|Lord Marth is going to face even greater danger from here on... I can't shake that feeling...
-168|I want to protect Lord Marth, but I'm not able to be of help — that's unbearably hard for me...
-169|It'll be all right, Lady Caeda.
-170|Lord Marth is safe. I'll protect him even at the cost of my own life.
-171|Please be at ease, Lady Caeda. I'm sure Lord Marth is safe. I'll protect him in your place.
-172|Thank you, Kris. That's right, if you're there... I'm sorry, Kris. Both Lord Marth and I keep asking things of you.
-173|But if it's you, I'm sure... both Lord Marth and I can believe that.
-174|Kris, please stay by Lord Marth's side from now on, always... and help him...
+1	Good morning, Kris. Oh, you changed your hairstyle? The new one looks good too.
+2	R-really?
+3	R-really?
+4	Ah, Kris! Your hairstyle looks really good! You look fired up!
+5	Are you going to keep it like that from now on?
+6	Ah, no, I was just trying it out. I might go back to the old one.
+7	Well, let's leave the hairstyle talk at that and assemble. Today's an important day, after all.
+8	Let me think about that a bit more... I might go back to the old one.
+9	Well, let's leave the hairstyle talk at that and assemble. Today's an important day, after all.
+10	Hey, normal-Kris, today's finally the long-awaited day we're knighted!
+11	Making it this far is thanks to you, normal-Kris. I'm glad I handed off the captaincy!
+12	Noisy right up to the end, honestly. But Luke's right, actually. Kris, it's because you were there that...
+13	It's not just me. It's all of our strength together.
+14	It's not just me. It's all of our strength together.
+15	But it's precisely because you were here, Captain Kris, that we were able to do this. I'm grateful.
+16	Y-yes. I too... Kris, thank you so much...
+17	...Ah, being praised like that makes me a bit uneasy...
+18	...Um, I'm not very good at being praised...
+19	What, are you blushing? You've got a surprisingly cute side, huh. Right, Catria?
+20	Yes. Kris... the time since you and I met has flown by in an instant, hasn't it.
+21	I won't forget. Being able to be with you all this time...
+22	What's wrong? You're suddenly being so formal.
+23	What's wrong? You're suddenly being so formal.
+24	Ah, true... I'm being strange, aren't I. I'm sorry.
+25	It's almost time. Everyone, let's head to the ceremonial hall. The knighting ceremony is said to be held there.
+26	Kris, step forward.
+27	Yes, sir.
+28	In the name of Anri, the forebear of Altea, and in the name of Marth...
+29	Kris, I hereby appoint thee a knight.
+30	...With this, you're all full knights of Altea. You've worked hard to get here.
+31	A knight, huh... it's been a long road.
+32	Yeah... a lot of things happened.
+33	I-I'm so happy... I'm starting to tear up...
+34	I-I'm not crying or anything, okay!
+35	......
+36	L-Lord Marth! Sir Jeigan!
+37	What is the meaning of this, in the middle of a sacred knighting ceremony?
+38	I-it's an attack! Someone has infiltrated Altea Castle!
+39	What?! ...How many intruders are there?!
+40	W-we don't know. Before we knew it, they were already inside the castle...
+41	I'll take command. The rest of you, protect Lord Marth here!
+42	Yes, sir!
+43	...Hey, isn't this bad? Shouldn't we go too?
+44	No need to worry. The castle is guarded by a great many soldiers. If it comes to it...
+45	...The soldiers can't move. They've been drugged.
+46	Their lives are safe, but they won't be able to move properly for several days...
+47	Catria...?
+48	If there's an informant who can move freely inside the castle, drugging the soldiers and guiding allies in both become easy.
+49	So the order was to spend day after day until I was trusted, waiting for the right opportunity.
+50	!
+51	Catria! W-wait, where are you going! You can't just go outside on your own...
+52	I am not Catria.
+53	Eh?
+54	I'm sorry, everyone...
+55	My real name is Aine. I came here to kill Lord Marth.
+56	H-hey! What's going on? Why would Catria...!
+57	I don't understand it either.
+58	But, thinking back on it now... there were things that didn't add up. I thought "surely not," but...
+59	I don't understand it either.
+60	But, thinking back on it now... there were things that didn't add up. I thought "surely not," but...
+61	Um, Kris... what are we going to do?
+62	Are we... going to fight Catria?
+63	......
+64	We're knights. Protecting Lord Marth is our duty.
+65	......
+66	We're knights. Protecting Lord Marth is our duty.
+67	......Kris, it seems we've been caught in the enemy's trap. Fighting head-on like this is too dangerous.
+68	Besides, you were all in the middle of your knighting ceremony... I don't want to lose people with a future ahead of them in a place like this.
+69	Leave this to me. I'll attempt to escape alone. Don't push yourselves...
+70	Please don't say any more than that, Lord Marth.
+71	I'll fight alongside you too.
+72	Please don't say any more than that, Lord Marth.
+73	I'll fight alongside you too.
+74	But...
+75	Lord Marth, you once told me — that you didn't want to let your comrades die.
+76	I feel the same way. Just as you wish to protect us, Lord Marth,
+77	I too want to protect you, Lord Marth. That's how I feel.
+78	Lord Marth, you once told me — that you didn't want to let your comrades die.
+79	I feel the same way. Just as you wish to protect us, Lord Marth...
+80	I too want to protect you, Lord Marth. That's how I feel.
+81	Kris...
+82	Wait up, Kris! I'm not letting you hog all the glory!
+83	Luke...
+84	I agree with Luke on this. We're knights — protecting our liege is a knight's duty.
+85	Yes, I too... want to protect... Lord Marth.
+86	That's right. We're the Seventh Platoon — we've won against any opponent so far. Let's do this!
+87	Everyone...
+88	Understood. All right, everyone, are you ready?
+89	Everyone...
+90	Understood. All right, everyone, are you ready?
+91	Oh yeah!
+92	The Seventh Platoon fights alongside Lord Marth! Not a single one of us falls — we all survive together!
+93	The Seventh Platoon fights alongside Lord Marth! Not a single one of us falls — we all survive together!
+94	Ukiki, Marth's here. So far, everything's going exactly according to plan.
+95	Risking your life to fight bandits for the sake of poor villagers... of course Marth would trust you for that.
+96	Aine, I brought the underlings. Marth's all yours. I'll be watching, so make sure you kill him properly, 'kay?
+97	......
+98	...Kris...
+99	That's right, it was all a lie. I was deceiving you. I'm sorry...
+100	......
+101	Ngh...!
+102	Rollo... I'm withdrawing. With this much strength, I can't beat Kris...
+103	Huh? Really? Well then, let's try to kill him some other time. Run, run!
+104	I see, so you let her get away... but still, what a thing. To think Catria was in league with the assassin.
+105	Lord Marth. All the blame rests with me, Jeigan. I'm prepared to accept any punishment.
+106	No, it's not your fault, Jeigan. Besides, no matter how I look at it, I couldn't see her as a bad person.
+107	Kris, the way Catria looked at you was always so kind.
+108	She may have had some unavoidable circumstances...
+109	......
+110	Lord Marth... what can I say... that you'd even show concern for the very villain who targeted you...
+111	And yet, even as the Dark Dragon has fallen and the world is beginning to walk toward peace...
+112	Just who in the world would try to assassinate Lord Marth...
+113	At this rate, Lord Marth will likely be stalked by assassins again and again.
+114	We must arrange someone to specially guard Lord Marth...
+115	I'd like to entrust that role to Kris. As I mentioned before, if you'd stay by my side as my royal guard, I'd feel reassured.
+116	Yes, my lord.
+117	Kris, Catria... she'll likely come again someday.
+118	I want you to guard me. And if you can... I want you to save her.
+119	That's surely something only you can do......
+120	Kris, I still can't believe it... that Catria would become our enemy...
+121	Even this morning... the three of us were all laughing together with Kris...
+122	......
+123	...Sorry. No use moping about it, huh. We're knights, we've got to switch gears
+124	Oh, by the way, Kris, what are you going to do about that headband? Are you going back to your old hairstyle after all?
+125	《Branch - if "Yes" is selected》
+126	Yeah, that's true. Even if I keep doing it, it doesn't seem like it'll suit me the way it does Cecil.
+127	Yeah, that's true. Even if I copy it, it doesn't seem like it'll suit me the way it does Cecil.
+128	I see. Well, it's a little disappointing, but I'll forgive you for it.
+129	《Branch - if "No" is selected》
+130	No, I'll stick with this. I've grown to like this hairstyle.
+131	No, I'll stick with this. I've grown to like this hairstyle.
+132	Really? I'm glad to hear you say that.
+133	《End of branch》
+134	Kris, we're all comrades of the Seventh Platoon. That won't change going forward either.
+135	Let's bring our comrade back together... let's get Catria back. Someday, without fail...
+136	Kris, I'm going to head home. Abel seems worried about me too.
+137	Sir Abel...?
+138	Oh, you didn't know about Abel? Abel's a former Altean knight — he used to be Cain's partner, back in the day.
+139	These days he's left the order of knights and lives together with me.
+140	Oh, if you'd like, come visit us sometime — you're welcome anytime.
+141	Kris! Well done protecting Lord Marth. A splendid first job as a full knight!
+142	Yes, sir. Thank you very much!
+143	Thank you very much.
+144	Kris, this is where we part ways.
+145	The King of Talys — Lady Caeda's father — has given me a new request. I have to go to Grust.
+146	That's unfortunate. I wanted you to teach me more about fighting, Sir Ogma.
+147	I'm sure we'll meet again before long. Until then, don't go dying on me.
+148	Still, to think there'd be an assassin... we'll need to tighten the castle's defenses even further from now on.
+149	Kris, I'd really like to consult with you about it later too.
+150	Yes, Sir Dolph.
+151	Kris, I'm heading back to the city of magic, Khadein.
+152	I want to ask you to look after Lord Marth too. He's an important person to me as well...
+153	Yes! I will protect him without fail.
+154	Yes. I will protect him.
+155	We've got to do our best to protect Lord Marth too. Kris, let's keep working together from here on.
+156	Yes! It's an honor!
+157	Yes, likewise.
+158	Athena will set out on a journey too. I'll search for the enemy who targeted Marth. But Kris, we'll meet again.
+159	Lady Athena... please take care. I want to see you again too.
+160	Lady Athena... please take care. I'd be happy if we could meet again too.
+161	Sir Kris, I'll be setting out on a journey for a while. Thank you for everything up to now.
+162	No, likewise! You've helped me a great deal, Sir Leif.
+163	No, it's we who should say that! You've helped us a great deal, Sir Leif.
+164	If fate wills it, we'll meet somewhere again eventually. Please take care...
+165	Kris, thank you. For protecting Lord Marth.
+166	But, I... still feel a sense of unease.
+167	Lord Marth is going to face even greater danger from here on... I can't shake that feeling...
+168	I want to protect Lord Marth, but I'm not able to be of help — that's unbearably hard for me...
+169	It'll be all right, Lady Caeda.
+170	Lord Marth is safe. I'll protect him even at the cost of my own life.
+171	Please be at ease, Lady Caeda. I'm sure Lord Marth is safe. I'll protect him in your place.
+172	Thank you, Kris. That's right, if you're there... I'm sorry, Kris. Both Lord Marth and I keep asking things of you.
+173	But if it's you, I'm sure... both Lord Marth and I can believe that.
+174	Kris, please stay by Lord Marth's side from now on, always... and help him...
