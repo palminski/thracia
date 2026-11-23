@@ -24,9 +24,13 @@ NAMES = {
     "ロディ": "roderick", "ロティ": "roderick",   # ロティ: a one-off wiki typo for ロディ
     "ジェイガン": "jagen", "マルス": "marth", "ライアン": "ryan",
     "カイン": "cain", "シーダ": "caeda",
-    # 主人公/クリス: the player-named, player-gendered avatar - no single
-    # canonical portrait exists; default to the male sprite.
+    # 主人公/クリス: the player-named, player-gendered avatar. Default (no
+    # branch marker) is the male sprite; build_fe12.py switches to the "_f"
+    # keys below for any dialogue inside a "if the protagonist is female"
+    # branch (tracked via the cond notes tools/fe12_parser.py emits for
+    # PukiWiki's #region plugin - see its render_scene()).
     "主人公": "kris_m", "クリス": "kris_m",
+    "主人公_f": "kris_f", "クリス_f": "kris_f",
 }
 
 

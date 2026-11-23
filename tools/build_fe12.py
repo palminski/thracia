@@ -221,13 +221,22 @@ def box_html(b):
             f'<span class="jp">{render_lines(b["lines"])}</span>{en_html}</p>')
 
 
+FEMALE_PROTAG = {"主人公", "クリス"}
+
+
 def render_scene(scene, portraits):
     out, i, items = [], 0, scene["items"]
     sides, last_side = {}, "r"
+    female_branch = False   # set/cleared by "if the protagonist is female/male" cond notes
     while i < len(items):
         it = items[i]
         if it["t"] == "note":
             fn = {"cond": en.cond}.get(it["kind"], en.direction)
+            if it["kind"] == "cond":
+                if "女性" in it["text"]:
+                    female_branch = True
+                elif "男性" in it["text"]:
+                    female_branch = False
             out.append(f'<p class="note note-{it["kind"]}">{esc(tr(fn, it["text"]))}</p>')
             i += 1
             continue
@@ -243,7 +252,10 @@ def render_scene(scene, portraits):
             if side is None or side == last_side:
                 side = "l" if last_side == "r" else "r"
             sides[sp] = last_side = side
-            key = portrait_key(sp)
+            # the player-gendered avatar: show the female sprite for any
+            # dialogue inside a "protagonist is female" branch (see the
+            # cond-note handling above), the male one otherwise.
+            key = portrait_key(sp) + ("_f" if female_branch and sp in FEMALE_PROTAG else "")
             portraits[key] = portraits.get(key, 0) + 1
             out.append(
                 f'<div class="turn {side}" data-speaker="{esc(sp)}">'
