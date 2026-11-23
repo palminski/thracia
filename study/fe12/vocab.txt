@@ -409,3 +409,149 @@
 敵味方|てきみかた|friend and foe
 超える|こえる|to exceed, to go beyond
 連合軍|れんごうぐん|allied army
+若い|わかい|young
+可愛い|かわいい|cute, adorable
+騎士|きし|knight
+傷つく|きずつく|to be wounded, to be hurt
+癒す|いやす|to heal
+盛り上がる|もりあがる|to get exciting, to build up
+治す|なおす|to cure, to heal
+癒し手|いやして|healer
+中|なか|inside, among
+誰か|だれか|someone
+皆さん|みなさん|everyone (polite)
+知らせ|しらせ|news, notification
+見つかる|みつかる|to be found
+早く|はやく|quickly
+会わせる|あわせる|to let meet, to introduce
+僧侶|そうりょ|priest, monk
+治療|ちりょう|medical treatment
+杖|つえ|staff, cane
+使う|つかう|to use
+殿|どの|Lord, Sir (honorific suffix)
+よろしい|よろしい|fine, all right (polite)
+貸す|かす|to lend
+おや|おや|oh!, huh! (expresses mild surprise)
+顔色|かおいろ|complexion, one's look
+準備|じゅんび|preparation
+今日|きょう|today
+珍しい|めずらしい|rare, unusual
+務める|つとめる|to serve as, to hold (a position)
+わが国|わがくに|our country
+来訪|らいほう|visit
+将軍|しょうぐん|general
+教える|おしえる|to teach
+面白い|おもしろい|interesting
+思う|おもう|to think
+無理|むり|unreasonable, impossible
+言う|いう|to say
+参加|さんか|participation
+弓使い|ゆみつかい|archer, bow user
+達人|たつじん|master, expert
+前|まえ|before, previous
+我々|われわれ|we, us
+異国|いこく|foreign country
+世話|せわ|care, help
+恩|おん|debt of gratitude, kindness
+返す|かえす|to return, to repay
+人|ひと|person
+当たり前|あたりまえ|natural, obvious, matter of course
+苦手|にがて|poor at, weak point
+剣|けん|sword
+用心|ようじん|caution, care
+弓騎士|きゅうきし|bow knight
+一戦|いっせん|one battle, one bout
+教授|きょうじゅ|instruction, teaching
+いざ|いざ|now then, here goes (used before taking action)
+参る#giveup|まいる|to give up, "you got me" (idiom: 参った)
+大した|たいした|considerable, impressive
+お前|おまえ|you (informal, rough)
+名|な|name
+覚える|おぼえる|to remember
+手助け|てだすけ|help, assistance
+代わり|かわり|substitute, replacement
+ぼく|ぼく|I, me (informal, used by males)
+いつか|いつか|someday
+会う|あう|to meet
+日|ひ|day
+楽しみ|たのしみ|looking forward to, enjoyment
+特に|とくに|especially, particularly
+友|とも|friend
+終了|しゅうりょう|end, completion
+中間|ちゅうかん|interim, middle
+成績|せいせき|results, grades
+発表|はっぴょう|announcement
+最初|さいしょ|first, beginning
+今|いま|now
+戦いぶり|たたかいぶり|manner of fighting
+評価|ひょうか|evaluation
+離脱|りだつ|withdrawal, departure
+多い|おおい|many
+一位|いちい|first place
+素晴らしい|すばらしい|wonderful, splendid
+最も|もっとも|most, extremely
+優秀|ゆうしゅう|excellent, outstanding
+すごい|すごい|amazing, incredible
+やる|やる|to do
+途中|とちゅう|midway, on the way
+落とす|おとす|to drop, to lower
+三位|さんい|third place
+かなり|かなり|considerably, quite
+上位|じょうい|high rank
+さらに|さらに|further, moreover
+高み|たかみ|higher level, heights
+十位|じゅうい|tenth place
+ちょうど|ちょうど|exactly, just
+真ん中|まんなか|middle, center
+あきらめる|あきらめる|to give up
+努力|どりょく|effort
+最下位|さいかい|last place
+ひどい|ひどい|terrible, awful
+以上|いじょう|that's all, the above
+帰還|きかん|return
+広い|ひろい|spacious, wide
+故郷|こきょう|hometown
+家|いえ|house, home
+大違い|おおちがい|big difference
+部屋|へや|room
+あら|あら|oh my (feminine exclamation)
+あなた|あなた|you
+姉|あね|older sister
+様|さま|honorific title (Mr./Ms./Lord)
+姉君|あねぎみ|elder sister (honorific)
+失礼|しつれい|rudeness, impoliteness
+王|おう|king
+光栄|こうえい|honor, privilege
+民|たみ|the people
+間|あいだ|between, among
+確かに|たしかに|certainly, indeed
+理想|りそう|ideal
+持ち続ける|もちつづける|to keep holding
+意思|いし|will, intention
+持つ|もつ|to hold, to have
+現実|げんじつ|reality
+通り|とおり|as, the way that
+救う|すくう|to save
+失う|うしなう|to lose
+万能|ばんのう|all-powerful, almighty
+神|かみ|god
+限り|かぎり|limit
+たいてい|たいてい|usually, mostly
+折り合い|おりあい|compromise
+全て|すべて|all, everything
+本心|ほんしん|true feelings, true heart
+倒れる|たおれる|to fall, to collapse
+耐え難い|たえがたい|hard to bear, unbearable
+意志|いし|will, willpower
+押さえ込む|おさえこむ|to suppress, to hold down
+心|こころ|heart, mind
+血|ち|blood
+流す|ながす|to shed, to let flow
+厳しい|きびしい|harsh, strict
+抱き続ける|いだきつづける|to keep holding, to keep embracing
+困難|こんなん|difficulty
+なる|なる|to become
+どうか|どうか|please (earnest request)
+あげる|あげる|to do for (someone), to give
+私|わたし|I, me
+致す|いたす|to do (humble)

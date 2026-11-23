@@ -1,0 +1,98 @@
+1	Haah.
+2	What's wrong, Luke?
+3	Isn't there a young, pretty, kind, cute sister somewhere?
+4	Wh-what's gotten into you, Luke...?
+5	A knight needs some romance, right? Someone who'd gently heal me after I'm wounded in battle...
+6	Right, Ordinary Kris? If we had a sister like that, the fighting would be a lot more exciting!
+7	I don't really get romance, but... it'd be great to have a healer who could treat our wounds.
+8	That said, none of us can heal. It'd be good if we could ask someone for help.
+9	I don't know about romance, but... it'd be great to have a healer who could treat our wounds.
+10	That said, none of us can heal. I wish we could ask someone for help.
+11	Kris, everyone, listen up, I have good news.
+12	We've found someone willing to help our platoon! I hear they'll be our healer.
+13	She's here! My sister! Hurry, introduce us!
+14	I am the priest Wrys. I cannot fight, but I can use healing staves.
+15	.....
+16	I heard about this from Lord Jagen. If it's all right with you, I'll lend my strength as your healer.
+17	...Oh? What's wrong? You don't look well...
+18	Ah, no, it's...
+19	Ah, it's nothing...
+20	Don't worry about Luke. We look forward to working with you, Wrys.
+21	Now then, let's begin practical training. Everyone ready, I trust!
+22	For today's practical, we've arranged for a rather unusual guest to serve as instructor.
+23	General Jeorge, visiting our country from the Kingdom of Akaneia.
+24	I came to teach Gordin archery, but when I heard about this I thought it sounded interesting, so I twisted some arms to let myself join in.
+25	Sir Jeorge... he's a master archer known as the greatest bowman on the continent.
+26	Let's do our best, Kris!
+27	Now then, let's begin practical training. Everyone ready, I trust!
+28	For today's practical, we've arranged for a rather unusual guest to serve as instructor.
+29	A swordswoman from a foreign land who helped us in the last battle, Lady Athena.
+30	Athena owes this country a debt. A debt received must be repaid. This, a matter of course for any person.
+31	Athena not good at teaching. But with a sword, Athena does not lose.
+32	Lady Athena is a swordswoman of excellent speed - an opponent we must be careful of.
+33	Let's do our best, Kris!
+34	I am Jeorge, bow knight of Akaneia. Shall we have a lesson, then?
+35	...Splendid...
+36	Now then, let's fight!
+37	...You got me.
+38	Quite impressive. A splendid way of fighting. What's your name?
+39	Kris. I am Kris, a cadet knight of Altea.
+40	Kris. I'll remember that name.
+41	I can't lend a hand myself, but... Gordin, can I leave this to you instead?
+42	Yes. I'll be of help to them in your stead.
+43	Kris, I'd like to fight alongside you all someday. I look forward to the day we meet again.
+44	You all, strong.
+45	Especially you. What's your name?
+46	Kris. Kris, cadet knight of Altea.
+47	Kris, Athena remembers. You, Athena's friend.
+48	Athena will lend you all her strength.
+49	That's all for today's training. Now, I'll announce your interim results up to this point.
+50	Interim results...?
+51	From the first exam until now, I've evaluated how you've fought.
+52	The more comrades who were wounded and had to withdraw, the worse your evaluation. Brace yourselves and listen!
+53	Yes, sir.
+54	Kris's Seventh Platoon! Among the twenty cadet-knight platoons, your result is...
+55	(The results branch from here)
+56	First place! Splendid, Kris! Yours is the finest platoon!
+57	A-amazing! We did it, we really did it, Kris! It's all thanks to you, Kris.
+58	But don't let your guard down. Training is only halfway through - don't let your results slip.
+59	Third place. Well done, Kris! That counts as quite a high result.
+60	We did it, we really did it, Kris! It's all thanks to you, Kris.
+61	But don't let your guard down. Training is only halfway through - aim even higher from here.
+62	Tenth place. Right in the middle, Kris. We can't call this good as it stands.
+63	I'm sorry, Kris, it's because I couldn't do anything...
+64	But don't give up. Training is only halfway through - just put in more effort from here.
+65	Last place. Kris... no one's results are as bad as yours...
+66	I-I-I'm sorry, Kris, it's because I couldn't do anything...
+67	...But don't give up. Training is only halfway through - just put in more effort from here.
+68	That's all! Now, let's return to the castle!
+69	...Still, this castle is huge. Nothing like my home back home...
+70	Now then, where was the Seventh Platoon's room again...?
+71	...Still, this castle is huge. Nothing like my home back home...
+72	Now then, where was the Seventh Platoon's room again...?
+73	Oh my... you must be one of the cadet knights.
+74	Ah, yes. I am Kris, a cadet knight. I came here aiming to become a knight of Altea.
+75	And you are...?
+76	I am Elice. Marth's older sister.
+77	! Lord Marth's elder sister... forgive my rudeness.
+78	It's quite all right. Kris... I find it reassuring that you've come here for Marth's sake.
+79	It's an honor to be able to help the Hero-King Marth.
+80	The Hero-King... is it? That does seem to be what the people call him.
+81	But the real Marth... is a very weak, easily-hurt child...
+82	Lord Marth, weak...?
+83	Yes. It's true that he won his fight against Medeus in the last war.
+84	That child holds high ideals, and the strong will to keep holding onto them.
+85	But the real world, as you know... cannot be saved by ideals alone.
+86	Yes...
+87	Even now, as we speak, somewhere we don't know of, a commoner's life may be being lost...
+88	Marth cannot save that person.
+89	But that's... however excellent a king may be, he is not an all-powerful god.
+90	As long as a king is human, there are limits to what he can do.
+91	Yes, that's exactly right. Most people come to know reality, and find a compromise between reality and their ideals.
+92	But that child cannot do that... he wishes, from the bottom of his heart, to save all his people.
+93	Even a single person falling in war is unbearable to him...
+94	Even when he suppresses it with sheer force of will, inside his heart is wounded and bleeding...
+95	.....
+96	For that child to keep holding onto his ideals in this harsh world is terribly difficult...
+97	Kris, if you become a knight...
+98	Please, protect him. Protect his ideals...
