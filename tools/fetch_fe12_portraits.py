@@ -27,6 +27,11 @@ NAMES = {
     "リフ": "wrys", "ジョルジュ": "jeorge", "アテナ": "athena", "ゴードン": "gordin", "エリス": "elice",
     "マリク": "merric", "フレイ": "frey", "ニーナ": "nyna", "オグマ": "ogma", "ドーガ": "dolph",
     "セシル": "cecil", "ル－ク": "luke",   # ル－ク: a one-off wiki typo for ルーク (different dash char)
+    "エスト": "est", "ハーディン": "hardin 01",
+    "アラン": "arran", "ユベロ": "jubelo", "ユミナ": "yuliya", "ラング": "lang",
+    "ロレンス": "lorenz", "マリーシア": "marisha", "ウォレン": "warren", "カチュア": "catria",
+    "マジ": "macellan", "リンダ": "linde", "ルーメル": "roger", "サジ": "sedgar",
+    "ジュリアン": "julian", "マチス": "matthis", "リュッケ": "rickard", "レナ": "lena",
     # 主人公/クリス: the player-named, player-gendered avatar. Default (no
     # branch marker) is the male sprite; build_fe12.py switches to the "_f"
     # keys below for any dialogue inside a "if the protagonist is female"
