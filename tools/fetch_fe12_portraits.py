@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Download FE12 portraits (PNG) into public/fe12/img/portraits/.
+
+Source: Fire Emblem Wiki (https://fireemblemwiki.org), files named
+"Portrait_<name>_fe12.png". Each is saved under the Japanese speaker name
+build_fe12.py looks for. Run tools/build_fe12.py afterwards.
+
+    python3 tools/fetch_fe12_portraits.py
+"""
+import json
+import time
+import urllib.parse
+import urllib.request
+from pathlib import Path
+
+DEST = Path(__file__).resolve().parent.parent / "public" / "fe12" / "img" / "portraits"
+API = "https://fireemblemwiki.org/w/api.php"
+UA = {"User-Agent": "thracia-fansite-build/0.1 (personal fan project)"}
+
+# Japanese speaker name (as it appears in the transcript) -> wiki file-name slug.
+# Grows chapter by chapter as more named characters show up.
+NAMES = {
+    "アンナ": "anna", "カタリナ": "katarina", "ルーク": "luke",
+    "ロディ": "roderick", "ロティ": "roderick",   # ロティ: a one-off wiki typo for ロディ
+    "ジェイガン": "jagen", "マルス": "marth", "ライアン": "ryan",
+    "カイン": "cain", "シーダ": "caeda",
+    # 主人公/クリス: the player-named, player-gendered avatar - no single
+    # canonical portrait exists; default to the male sprite.
+    "主人公": "kris_m", "クリス": "kris_m",
+}
+
+
+def api(**params):
+    url = API + "?" + urllib.parse.urlencode({"format": "json", **params})
+    return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=UA)))
+
+
+def main():
+    by_file = {}
+    for jp, w in NAMES.items():
+        by_file.setdefault(f"File:Portrait {w} fe12.png", []).append(jp)
+
+    urls, titles = {}, list(by_file)
+    for i in range(0, len(titles), 40):
+        d = api(action="query", titles="|".join(titles[i:i + 40]), prop="imageinfo", iiprop="url")
+        norm = {n["to"]: n["from"] for n in d["query"].get("normalized", [])}
+        for page in d["query"]["pages"].values():
+            if "imageinfo" in page:
+                urls[norm.get(page["title"], page["title"])] = page["imageinfo"][0]["url"]
+        time.sleep(0.3)
+
+    DEST.mkdir(parents=True, exist_ok=True)
+    got, missing = 0, []
+    for title, jps in by_file.items():
+        if title not in urls:
+            missing += jps
+            continue
+        data = urllib.request.urlopen(urllib.request.Request(urls[title], headers=UA)).read()
+        for jp in jps:
+            (DEST / f"{jp}.png").write_bytes(data)
+            got += 1
+        time.sleep(0.2)
+    print(f"saved {got} portraits")
+    if missing:
+        print("not on the wiki:", " ".join(sorted(missing)))
+
+
+if __name__ == "__main__":
+    main()

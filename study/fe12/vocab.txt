@@ -1,2 +1,205 @@
 # Central word list: key | reading | meaning.   Key = dictionary form as normally written.
 # A key may carry "#tag" to separate different senses of the same word; the tag is not shown.
+単独|たんどく|alone, single, independent
+汝|なんじ|thou, you (archaic)
+生まれ出る|うまれでる|to be born into the world
+英雄|えいゆう|hero
+世界|せかい|world
+運命|うんめい|fate, destiny
+動かす|うごかす|to move, to set in motion
+名前|なまえ|name
+入力|にゅうりょく|input
+決定|けってい|decision, confirmation
+性別|せいべつ|gender, sex
+選択|せんたく|selection, choice
+男性|だんせい|male
+女性|じょせい|female
+兵種|へいしゅ|troop type, class
+分岐|ぶんき|branch, fork
+傭兵|ようへい|mercenary
+戦闘|せんとう|combat, battle
+能力|のうりょく|ability, capability
+優れる|すぐれる|to excel, to be superior
+厚い|あつい|thick
+鎧|よろい|armor
+固める|かためる|to harden, to secure
+守備力|しゅびりょく|defense (stat)
+移動力|いどうりょく|mobility (stat)
+劣る|おとる|to be inferior
+馬|うま|horse
+自在に|じざいに|freely, at will
+操る|あやつる|to operate, to control
+戦士|せんし|warrior, fighter
+斧|おの|axe
+用いる|もちいる|to use, to employ
+辺境|へんきょう|borderland, frontier
+兵|へい|soldier
+力|ちから|strength, power
+強い|つよい|strong
+弓|ゆみ|bow
+少し|すこし|a little, a bit
+離れる|はなれる|to be separated, to be distant
+敵|てき|enemy
+攻撃|こうげき|attack
+魔道書|まどうしょ|tome, grimoire
+魔道使い|まどうつかい|sorcerer
+守備|しゅび|defense
+高い|たかい|high
+発揮する|はっきする|to display, to exert
+剣士|けんし|swordsman
+専門|せんもん|specialty
+扱う|あつかう|to handle, to deal with
+武人|ぶじん|warrior, martial person
+技|わざ|skill, technique
+速さ|はやさ|speed
+乗る|のる|to ride, to get on
+駆ける|かける|to dash, to run, to gallop
+魔法|まほう|magic
+弱い|よわい|weak
+物語|ものがたり|story, tale
+始める|はじめる|to begin
+大丈夫|だいじょうぶ|all right, okay
+急ぐ|いそぐ|to hurry
+目指す|めざす|to aim for
+城|しろ|castle
+共に|ともに|together
+合わせる|あわせる|to combine, to join
+試験|しけん|exam, test
+受ける|うける|to receive, to take (an exam)
+聞く|きく|to hear, to ask
+来る|くる|to come
+村|むら|village
+志願者|しがんしゃ|applicant, volunteer
+短い|みじかい|short
+素敵|すてき|wonderful, lovely
+一緒|いっしょ|together
+申す|もうす|to say (humble)
+仕える|つかえる|to serve
+参る|まいる|to go, to come (humble)
+方々|かたがた|people (polite plural)
+大勢|おおぜい|many people, crowd
+人々|ひとびと|people
+輝く|かがやく|to shine, to sparkle
+伝説|でんせつ|legend
+始まる|はじまる|to begin
+名騎士|めいきし|renowned knight
+謳われる|うたわれる|to be sung of, to be praised
+予定|よてい|plan, schedule
+第一歩|だいいっぽ|first step
+先|せん|ahead, previous
+待つ|まつ|to wait
+相棒|あいぼう|partner, buddy
+置いていく|おいていく|to leave behind
+二人|ににん|two people
+同じ|おなじ|same
+彼ら|かれら|they, them
+話|はなし|talk, story
+騎士団長|きしだんちょう|knight captain
+進撃|しんげき|advance, charge
+諸君|しょくん|everyone, you all (addressing a group)
+門|もん|gate
+叩く|たたく|to knock, to hit
+有能|ゆうのう|capable, competent
+家柄|いえがら|family status, lineage
+問う|とう|to ask, to question
+選ぶ|えらぶ|to choose, to select
+道|みち|path, road
+容易|ようい|easy, simple
+突破する|とっぱする|to break through, to pass
+数名|すうめい|several people
+緊張する|きんちょうする|to be nervous, to be tense
+望む|のぞむ|to wish for, to hope for
+修練|しゅうれん|training, discipline
+積む|つむ|to pile up, to accumulate (experience)
+己|おのれ|oneself
+鍛える|きたえる|to train, to forge
+示す|しめす|to show, to indicate
+見習い|みならい|apprentice, trainee
+二人一組|ににんひとくみ|pair of two, team of two
+模擬戦|もぎせん|mock battle
+相手|あいて|opponent, partner
+正騎士|せいきし|proper knight, full knight
+いきなり|いきなり|suddenly, abruptly
+困る|こまる|to be troubled, to be at a loss
+願う|ねがう|to wish, to request
+組む|くむ|to team up, to pair up
+軍師|ぐんし|tactician, strategist
+志望|しぼう|aspiration, desire
+助言|じょげん|advice
+できる|できる|to be able to
+戦う|たたかう|to fight
+全く|まったく|entirely, completely
+番|ばん|turn
+武器|ぶき|weapon
+構える|かまえる|to ready, to take a stance
+位置|いち|position
+行く|いく|to go
+移動する|いどうする|to move
+見事|みごと|splendid, magnificent
+倒す|たおす|to defeat, to knock down
+しっかりする|しっかりする|to pull oneself together, to be firm
+見せる|みせる|to show
+勝つ|かつ|to win
+期待|きたい|expectation, anticipation
+勝利|しょうり|victory
+おかげ|おかげ|thanks to, owing to
+集合する|しゅうごうする|to assemble, to gather
+言葉|ことば|word, language
+威厳|いげん|dignity, majesty
+戦争|せんそう|war
+活躍|かつやく|active role, achievement
+大好き|だいすき|to really like, favorite
+知る|しる|to know
+終わらせる|おわらせる|to bring to an end, to finish
+暗黒竜|あんこくりゅう|Dark Dragon
+魔王|まおう|demon king, dark pontifex
+打ち倒す|うちたおす|to strike down, to defeat
+平和|へいわ|peace
+私語|しご|private talk, whispering
+慎む|つつしむ|to refrain, to be discreet
+御前|おんまえ|presence (of someone revered)
+担う|になう|to carry, to bear (a responsibility)
+集まる|あつまる|to gather, to assemble
+嬉しい|うれしい|happy, glad
+終わる|おわる|to end
+時代|じだい|era, period
+享受|きょうじゅ|enjoyment, receiving the benefits of
+治める|おさめる|to govern, to rule
+命|いのち|life
+懸ける|かける|to risk, to stake
+守る|まもる|to protect
+一人|ひとり|one person, alone
+つける|つける|to attach, to build (e.g. strength)
+助ける|たすける|to help
+聴く|きく|to listen
+良い|よい|good
+頑張る|がんばる|to do one's best, to try hard
+容姿|ようし|appearance, looks
+髪型|かみがた|hairstyle
+種類|しゅるい|type, kind
+髪|かみ|hair
+色|いろ|color
+目元|めもと|eyes, area around the eyes
+過去|かこ|past
+現在|げんざい|present
+未来|みらい|future
+占う|うらなう|to tell fortune, to divine
+生まれる|うまれる|to be born
+商人|しょうにん|merchant
+子|こ|child
+聖職|せいしょく|clergy, holy office
+孤児|こじ|orphan
+農村|のうそん|farm village
+貴族|きぞく|noble
+才能|さいのう|talent
+美しい|うつくしい|beautiful
+賢い|かしこい|clever, wise
+異質|いしつ|strange, heterogeneous
+優しい|やさしい|kind, gentle
+将来|しょうらい|future
+向かう|むかう|to head toward
+博愛者|はくあいしゃ|philanthropist
+栄誉者|えいよしゃ|one who seeks glory
+求道者|きゅうどうしゃ|seeker of truth, seeker of the way
+富裕者|ふゆうしゃ|wealthy person
+隠匿者|いんとくしゃ|recluse, one who hides away

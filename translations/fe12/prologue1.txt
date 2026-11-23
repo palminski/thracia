@@ -1,0 +1,92 @@
+1	(Does this really need its own page?)
+2	(BGM 085: "Thou, That Name Art")
+3	Welcome. You who are about to be born as yet another hero, one who will shape the fate of the world...
+4	What is your name? (Name entry) Confirm? Yes　No
+5	What is your gender? (Gender select) [Male] [Female]
+6	What is your class? (Class select)
+7	(Branch: if male) Mercenary: A combat professional who fights with a sword. Well-balanced in every stat. Armor Knight: A knight clad in heavy armor. Excellent defense, but poor mobility. Cavalier: A knight who freely commands a horse, with excellent mobility. Fighter: A borderland soldier who fights with an axe. Strong, but lacking in defense. Archer: Wears armor and fights with a bow. Can attack enemies from a short distance away. Mage: A spellcaster who fights with tomes. Especially effective against enemies with high defense.
+8	(Branch: if female) Myrmidon: A warrior who specializes in the sword. Excellent in skill and speed. Pegasus Knight: A knight who soars the skies astride a pegasus. Strong against magic, but weak to bows. Cavalier: A knight who freely commands a horse, with excellent mobility. Archer: Wears armor and fights with a bow. Can attack enemies from a short distance away. Mage: A spellcaster who fights with tomes. Especially effective against enemies with high defense.
+9	(End of branch)
+10	What do you look like? (Appearance select) 13 hairstyles, 10 hair colors, 10 eye colors.
+11	Now then, let's try reading your past, present, and future.
+12	What is your past? How were you born? (Origin select) [Merchant's child] [Clergyman's child] [Orphan] [Farm village child] [Noble's child]
+13	What is your present? What talent do you have? (Talent select) [Beauty] [Wisdom] [Strangeness] [Kindness] [Strength]
+14	What is your future? What path will you head toward? (Future select) [Philanthropist] [Seeker of glory] [Seeker of truth] [Wealthy one] [Recluse]
+15	Now then, let us begin your story...
+16	Ah!
+17	Are you all right?
+18	(If the protagonist is female)
+19	Are you okay?
+20	S-sorry, I was in a hurry...
+21	Oh, could it be that you've also come to this Castle Altea aiming to become a Knight of Altea?
+22	(BGM 075: "Together, Joining Our Strength")
+23	Yeah. I heard I could take the knight exam here, so I came.
+24	I'm Kris. A would-be knight from the village of Thera.
+25	(If the protagonist is female)
+26	Yeah. I heard I could take the knight exam here, so I came.
+27	I'm Kris. A would-be knight from the village of Thera.
+28	Kris, what a short, lovely name. Well then, we're alike, aren't we.
+29	My name is Katarina. I also came here because I wished to serve Lord Marth.
+30	But my, there really are a lot of applicants, aren't there. Those people over there too, and over there as well...
+31	Kuh, this is it. The start of my glorious legend as a knight!
+32	I'm the one who'll one day be hailed as Altea's finest knight, and right now I'm about to take my very first step as a knight!
+33	...Going on ahead, Luke.
+34	Whoa, wait, wait, Rody! Don't leave your partner behind!
+35	Those two are also knight applicants just like us, huh.
+36	(If the protagonist is female)
+37	Looks like they're knight applicants too, just like us.
+38	Let's get going too, Kris. I hear Captain Jagen has something to tell us.
+39	(BGM 045: "Onward, Nothing But the Charge")
+40	You have all come and knocked on this gate today, seeking to become Knights of Altea.
+41	A Knight of Altea is chosen for ability, regardless of birth. But the path there is not an easy one.
+42	Of the hundred-odd of you gathered here today, only a handful will pass the exam and become knights.
+43	I-I'm getting nervous.
+44	Bring it on. I've trained hard in my village for this very day.
+45	(If the protagonist is female)
+46	That's right. I've trained hard in my village for this very day too.
+47	Well then, let us see just how much you have honed yourselves for today.
+48	Knight apprentices, form pairs of two! We will hold a mock battle. Your opponents will be us, the proper Knights of Altea!
+49	Eh!? A battle, just like that? T-this is a problem...
+50	Kris, please. Would you team up with me? I'm hoping to become a tactician.
+51	A tactician?
+52	Y-yes. I can offer advice in battle, but I have no fighting strength at all...
+53	You two there!
+54	You're up next. Ready your weapons and take your positions. Hurry!
+55	Got it, let's go, Katarina. We'll be in battle soon.
+56	(If the protagonist is female)
+57	Got it, let's go, Katarina. We'll be in battle soon.
+58	Y-yes! Thank you for having me.
+59	Kris, let's move to that position first.
+60	So you've taken your positions. Then I'll be your opponent. Come at me from wherever you like!
+61	...Hoh. Well then, I'll be your next opponent. Try and strike me down!
+62	......Ngh......
+63	Kris!? No way... Hold on! Kris!
+64	Now then, show me your strength!
+65	Hmph... what!?
+66	(BGM 045: "Onward, Nothing But the Charge")
+67	Somehow, I managed to win.
+68	(If the protagonist is female)
+69	Somehow, I managed to win, huh.
+70	Hm... impressive! This year's apprentices seem promising.
+71	We did it, that's a victory, Kris!
+72	...Although, I didn't really do anything... it's all thanks to you, Kris.
+73	Those who won their mock battle, assemble. Lord Marth has words for you. Lord Marth, if you please...
+74	Everyone, thank you for coming.
+75	Ah, that's Lord Marth. He has such dignity. After all, he's the hero of the last war.
+76	I love hearing stories about Lord Marth's achievements. You know of them too, don't you, Kris?
+77	Of course. Lord Marth is the very hero who ended the last war, after all.
+78	(If the protagonist is female)
+79	Of course. After all, Lord Marth is the hero who ended the last war.
+80	Yes. Lord Marth defeated the Dark Dragon Medeus and the Dark Pontifex Gharnef, bringing peace to the world...
+81	You there, hold your tongue! You are in Lord Marth's presence!
+82	Ah, I'm sorry...
+83	Everyone. It makes me happy that so many who will carry Altea's future have gathered like this.
+84	The war has ended, and this is now an age of peace. But that peace is not something you can simply enjoy by living.
+85	Peace is something that we who govern this country must protect at the cost of our lives.
+86	I alone can do nothing. So I want all of you to build your strength as knights from here on, and help me.
+87	Yes, Lord Marth!
+88	It's good that we got to hear Lord Marth's words, isn't it, Kris.
+89	That's right. We need to work hard too, so we can be of help to Lord Marth.
+90	(If the protagonist is female)
+91	Yeah. We need to work hard too, so we can be of help to Lord Marth.
+92	Yes. Let's work hard together.
