@@ -24,6 +24,9 @@ NAMES = {
     "ロディ": "roderick", "ロティ": "roderick",   # ロティ: a one-off wiki typo for ロディ
     "ジェイガン": "jagen", "マルス": "marth", "ライアン": "ryan",
     "カイン": "cain", "シーダ": "caeda",
+    "リフ": "wrys", "ジョルジュ": "jeorge", "アテナ": "athena", "ゴードン": "gordin", "エリス": "elice",
+    "マリク": "merric", "フレイ": "frey", "ニーナ": "nyna", "オグマ": "ogma", "ドーガ": "dolph",
+    "セシル": "cecil", "ル－ク": "luke",   # ル－ク: a one-off wiki typo for ルーク (different dash char)
     # 主人公/クリス: the player-named, player-gendered avatar. Default (no
     # branch marker) is the male sprite; build_fe12.py switches to the "_f"
     # keys below for any dialogue inside a "if the protagonist is female"
