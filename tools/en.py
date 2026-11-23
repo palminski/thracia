@@ -209,6 +209,13 @@ SUBS = {
 
 CONDS = {
     "主人公が女性の場合": "If the protagonist is female", "主人公が男性の場合": "If the protagonist is male",
+    "主人公が男性の場合別パターン": "If the protagonist is male (alternate pattern)",
+    "主人公が女性の場合その１": "If the protagonist is female (pattern 1)",
+    "主人公が女性の場合その２": "If the protagonist is female (pattern 2)",
+    "主人公のキャラメイクで過去→農村の子を選んだ場合": "If \"farm village child\" was chosen for the protagonist's background at character creation",
+    "主人公のキャラメイクで過去→孤児を選んだ場合": "If \"orphan\" was chosen for the protagonist's background at character creation",
+    "主人公のキャラメイクで過去→貴族の子を選んだ場合": "If \"noble's child\" was chosen for the protagonist's background at character creation",
+    "主人公のキャラメイクで過去→聖職の子を選んだ場合": "If \"clergy's child\" was chosen for the protagonist's background at character creation",
     "「いいえ」を選んだか、Ｂボタンでキャンセルした場合": "If 「いいえ」 (No) is chosen or cancelled with the B button",
     "「はい」を選んだ場合": "If 「はい」 (Yes) is chosen",
     "「はい」を選択した場合": "If 「はい」 (Yes) is chosen",

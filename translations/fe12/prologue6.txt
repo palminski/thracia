@@ -1,0 +1,160 @@
+1	Hmm...
+2	What is it this time, Luke?
+3	Hey, everyone, what do you think of my hairstyle?
+4	Hairstyle?
+5	I've been chatting up girls from other platoons for the sake of romance, but I'm just not that popular.
+6	True, among the girls, it does seem like Luke's thought of as kind of a flirt.
+7	There are people who say Rian is cute, or that Roderick is cool, though.
+8	Also, it seems Kris is secretly popular too.
+9	Right, exactly! It just doesn't add up. What's wrong with me?
+10	So I thought about it. What I'm missing is the hairstyle.
+11	I don't really follow your conclusion, but...
+12	For example, I'll get a hairstyle like Kris's. Then...
+13	Then people will think I'm quiet and nice like Kris too, right?
+14	I... I wonder about that...
+15	Then people will think I'm manly and nice like Kris too, right?
+16	I don't think that'll happen, but...
+17	Then people will think I'm dashing and nice like Kris too, right?
+18	No... you're a guy, so would copying Kris really make you dashing...?
+19	Then people will think I'm feminine and nice like Kris too, right?
+20	I feel like being thought of as feminine would backfire, though...
+21	I think you'd become more popular with girls if you changed your everyday behavior, Luke.
+22	Ah, it's about time. I hear Lord Jagen has something to tell us before training today.
+23	Hmm...
+24	What is it this time, Luke?
+25	Hey, everyone, what do you think of my hairstyle?
+26	Hairstyle?
+27	I've been chatting up girls from other platoons for the sake of romance, but I'm just not that popular.
+28	True, among the girls, it does seem like Luke's thought of as kind of a flirt.
+29	There are people who say Rian is cute, or that Roderick is cool, though.
+30	Also, it seems Kris is secretly popular too.
+31	Right, exactly! It just doesn't add up. What's wrong with me?
+32	So I thought about it. What I'm missing is the hairstyle.
+33	N-no, never mind. With Kris's hairstyle the girls would probably run away, huh...
+34	...How rude. What's wrong with this hairstyle?
+35	(In the main game, this line is apparently spoken by Catria instead - possibly a transcription bug?)
+36	...How rude. What's wrong with this hairstyle?
+37	I-I think it's nice, Kris's hairstyle...
+38	Ah, it's about time. I hear Lord Jagen has something to tell us before training today.
+39	Three months have passed since the day you all first came here.
+40	Platoons that couldn't endure the training and deserted, platoons that failed due to poor results... those who remain number a mere twenty.
+41	I-I knew it, this really is strict...
+42	Yeah. But we're still here. If we keep giving it our all from now on...
+43	That's right. But we're still here. From now on too, surely...
+44	The practical training from here will become even stricter. And new lectures will also be held.
+45	Lectures?
+46	I am Frey, the knight in charge of lectures. In them, you'll learn the knowledge a knight needs.
+47	From here on is the real training. Brace yourselves and take it seriously.
+48	First, let's talk about the preparations made before a battle.
+49	On an actual battlefield, sufficient preparation is necessary before fighting the enemy.
+50	Choosing who goes onto the battlefield, organizing weapons and items...
+51	Kris, as captain, that's your job.
+52	Understood. I'll see to the preparations for battle.
+53	There's one more important thing. Conversations with your comrades.
+54	By talking with your comrades, you may be able to get clues for battle.
+55	The more stars marked, the more important the conversation. When you arrive at a new battlefield, it's good to check conversations first.
+56	Today's lecture is about Akaneia's treasure, [Fire Emblem].
+57	[Fire Emblem]... Lord Marth fought the last war holding that, didn't he.
+58	That's right. The previous War of Shadows began when the accursed Dark Dragon Medeus invaded Akaneia.
+59	Akaneia was defeated by the army Medeus led, and the only surviving royal was Princess Nyna.
+60	And so Lady Nyna entrusted Lord Marth with the proof of the Akaneian royal line, [Fire Emblem].
+61	Then, I entrust this emblem to you.
+62	This emblem...... the "Fire Emblem," the Crest of Flame, is
+63	the mark of a champion, given in place of the Akaneian royal family to the one who saves the world.
+64	As you can see, the ties between our Altea and Akaneia run very deep. Keep that in mind.
+65	Ah, Kris! I'm going to pop out for a bit.
+66	Catria? What's wrong, why the hurry?
+67	Catria? What's wrong, why the hurry?
+68	I found someone in another platoon who might join us. I'm going to go talk to her now.
+69	Her name is Cecil, and her skill is sound. All her comrades deserted, and she's apparently in trouble all alone now.
+70	I see. In that case it'd be great if she'd join us.
+71	Lord Jagen's told us the fighting ahead will only get harder. We want as much strength as we can get, even one more person.
+72	I see. In that case I'd be happy if she joined us.
+73	Lord Jagen's told us the fighting ahead will only get harder. We want as much strength as we can get, even one more person.
+74	Right, I'll do my best. Also, if possible I'd like to procure some strong weapons too.
+75	Weapons? Can you really get your hands on something like that?
+76	Weapons? Can you really get your hands on something like that?
+77	Um, well, actually... I have a secret connection. I can't get it ready right away, but,
+78	I'll do my best to somehow have it ready in time for your next battle, Kris.
+79	I don't really understand the situation, but... don't push yourself into anything dangerous.
+80	I don't really understand the situation, but... you're not doing anything dangerous, are you? You don't have to push yourself.
+81	It's fine. Leave it to me. I want to be of help to you, Kris, even just a little.
+82	Well then, I'm off.
+83	Kris, reporting. Lord Jagen, you called for me?
+84	It's nothing, not an important matter.
+85	Kris, was it. Where did you train your martial skill?
+86	I was originally the child of a traveling merchant, but my parents separated... and I grew up in a small village called Sera.
+87	I originally came from a farming village, and I grew up ever since I was born in a small village called Sera.
+88	I was originally an orphan. I was taken in as a baby, and grew up in a small village called Sera.
+89	I was originally a noble, but due to family circumstances I left the castle... and grew up in a small village called Sera.
+90	I was originally the child of a priest, and after my parents passed away... I grew up in a small village called Sera.
+91	The one I lived with in that village was my grandfather. I was trained by him.
+92	My grandfather was a very strict man, and he drilled me day after day. I nearly died for real a few times, but...
+93	The one I lived with in that village was my grandfather. I was trained by him.
+94	My grandfather was a very strict man, and he drilled me day after day. I nearly died for real a few times, but...
+95	What was your grandfather's name?
+96	His name was Macully. I've heard he was once a knight of Altea.
+97	Macully? I see, that Macully, is it...
+98	You knew my grandfather?
+99	Indeed. Kris, your grandfather was a longtime friend of mine.
+100	He retired from the front lines due to a battle wound, but he was a man whose loyalty to the Altean royal family was stronger than anyone's.
+101	I see, so you were forged by Sir Macully to become an Altean knight.
+102	"Kris, become the sword of Altea. Make your own a strength that never breaks, and loyalty."
+103	Those were my grandfather's words, who passed away not long ago. I've always grown up carrying that wish with me.
+104	"Kris, become the sword of Altea. Make your own a strength that never breaks, and loyalty."
+105	Those were my grandfather's words, who passed away not long ago. I've always grown up carrying that wish with me.
+106	I see. That explains your true ability.
+107	Your ability is surprisingly high. A young person who only just decided to fight yesterday or today couldn't acquire that much strength.
+108	It must be because you've single-mindedly piled up training since you were young.
+109	Kris, I ask this of you too. Keep devoting yourself to training from here on. That strength of yours will surely become strength for Lord Marth.
+110	Now then, let's begin today's practical! Your opponent from here is even tougher, so steel yourselves!
+111	The Seventh Platoon's opponent is...
+112	I'll be the one.
+113	Eh? S-Sir Ogma...!?
+114	Kris, Sir Ogma is one of the heroes of the last war... he's a formidable opponent.
+115	First, the soldiers here will be your opponents. If you can defeat all of them, I'll fight you myself.
+116	Now then, let's hold today's mock battle. From here, we'll provide instructors suited to your results and aptitude so far.
+117	The Seventh Platoon's opponent is...
+118	Altean general knight Dolph. I'll be your opponent.
+119	Sir Dolph is a general knight with solid defense. Kris, he's a formidable opponent.
+120	First, my subordinates here will be your opponents. If you want to fight me, show me you can defeat all of them.
+121	Huff, puff... m-made it in time. Hey, where's this Kris person, the captain?
+122	I'm Kris. And you?
+123	I'm Kris. And you?
+124	I'm Cecil, a cadet knight! It's sudden, but Catria invited me, so I'm joining your platoon.
+125	...It is quite sudden, indeed. But having more comrades is welcome. We'll go over the details after the battle.
+126	...It is quite sudden, indeed. But I'm glad to have more comrades. Is it all right if the details wait till after the battle?
+127	Yeah, I appreciate you being quick on the uptake.
+128	Ah, also, I brought along the strong weapons Catria had ready! I can hand them out to you all in turn.
+129	Not bad. Now then, as promised, I'm your opponent.
+130	Don't think of this as training. Come at me ready to kill.
+131	...Not bad. Good skill.
+132	Quite some strength. But I won't be so easy to defeat.
+133	I've heard about your skill. Let me confirm for myself whether it's the real thing.
+134	Y-you pierced through this armor...
+135	Impressive strength. It seems Altea is blessed with fine knights,
+136	Kris, if you ever need my strength, call on me anytime.
+137	We did it, Kris.
+138	What...? That was a tremendous assault, one that overcame my defense.
+139	Captain Kris, if you ever need a general knight's strength, you should call on me.
+140	We did it, Kris.
+141	Um, Kris, do you have a moment?
+142	? Ah, what is it?
+143	? Yeah, what is it?
+144	That talk about becoming royal guards, that Lord Marth brought up. What do you think about it?
+145	I... if it's with you, Kris, I'd like to become a royal guard.
+146	The two of us combining our strength, helping Lord Marth together...
+147	Imagining a future like that makes me feel happy.
+148	...Um, what about you, Kris? Do you, too, with me...
+149	《Branch - if "Yes" is selected》
+150	Yeah, I want that too.
+151	Yes, of course.
+152	R-really? I'm so happy...
+153	I-I feel kind of embarrassed... I'm going to bed now.
+154	Good night, Kris. Let's do our best again tomorrow.
+155	《Branch - if "No" is selected》
+156	No, I haven't really thought about it that clearly yet, but...
+157	Um, sorry. I hadn't really thought about it clearly yet, but...
+158	...I-I see.
+159	Of course. I... got carried away all on my own.
+160	I'm sorry. Good night, Kris.

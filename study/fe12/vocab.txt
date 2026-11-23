@@ -671,3 +671,155 @@
 推す|おす|to recommend, to push for
 返事|へんじ|reply, answer
 考える|かんがえる|to think, to consider
+女の子|おんなのこ|girl
+声|こえ|voice
+軽い|かるい|light, frivolous
+ひそかに|ひそかに|secretly
+人気|にんき|popularity
+納得|なっとく|understanding, agreement (納得いかない = doesn't add up)
+足りる|たりる|to be sufficient, to be enough
+結論|けつろん|conclusion
+たとえば|たとえば|for example
+物静か|ものしずか|quiet, calm
+男らしい|おとこらしい|manly
+りりしい|りりしい|dashing, gallant
+真似|まね|imitation, mimicry
+逆効果|ぎゃくこうか|counterproductive, backfiring
+ふだん|ふだん|usual, everyday
+言動|げんどう|words and actions
+変える|かえる|to change
+そろそろ|そろそろ|soon, shortly
+時間|じかん|time
+奴|やつ|guy, fellow
+三ヶ月|さんかげつ|three months
+過ぎる|すぎる|to pass (of time)
+耐える|たえる|to endure
+脱走|だっそう|desertion
+不良|ふりょう|poor, bad
+落第|らくだい|failing, flunking
+残る|のこる|to remain
+やっぱり|やっぱり|as expected, after all
+全力|ぜんりょく|full strength, all one's might
+尽くす|つくす|to exhaust, to give one's all
+新たに|あらたに|newly
+講義|こうぎ|lecture
+行う|おこなう|to carry out, to conduct
+担当|たんとう|being in charge of
+知識|ちしき|knowledge
+学ぶ|まなぶ|to learn
+本番|ほんばん|the real thing, the main event
+初めに|はじめに|first, at the beginning
+話す|はなす|to speak, to talk
+実際|じっさい|actual, real
+出る|でる|to go out, to appear
+整理|せいり|organizing, sorting out
+役目|やくめ|role, duty
+会話|かいわ|conversation
+手がかり|てがかり|clue, lead
+得る|える|to obtain, to gain
+星印|ほしじるし|star mark
+新しい|あたらしい|new
+確認|かくにん|confirmation, checking
+至宝|しほう|treasure, prized possession
+手|て|hand
+忌まわしい|いまわしい|detestable, accursed
+敗れる|やぶれる|to be defeated
+王族|おうぞく|royal family, royalty
+生き残り|いきのこり|survivor
+証|しょう|proof, symbol
+炎|ほのお|flame
+紋章|もんしょう|crest, emblem
+王家|おうけ|royal family
+覇者|はしゃ|champion, hegemon
+わが|わが|my, our (formal prefix)
+関係|かんけい|relationship
+深い|ふかい|deep
+ちょっと|ちょっと|a little, a bit
+出かける|でかける|to go out
+慌てる|あわてる|to panic, to be flustered
+確か|たしか|certain, sure
+彼女|かのじょ|she, her
+戦力|せんりょく|military strength
+調達|ちょうたつ|procurement
+内緒|ないしょ|secret
+ツテ|ツテ|connections, contacts
+用意|ようい|preparation
+なんとか|なんとか|somehow
+次|つぎ|next
+間に合わせる|まにあわせる|to make it in time
+事情|じじょう|circumstances
+危ない|あぶない|dangerous
+助け|たすけ|help
+何|なに|what
+用|よう|matter, business
+そなた|そなた|you (archaic, respectful)
+武|ぶ|martial arts, military skill
+おれ|おれ|I, me (male, informal)
+もともと|もともと|originally
+旅|たび|journey, travel
+両親|りょうしん|parents
+離縁|りえん|divorce, separation
+小さな|ちいさな|small
+育つ|そだつ|to grow up
+赤子|あかご|baby
+頃|ころ|time, around (a certain time)
+拾う|ひろう|to pick up
+司祭|しさい|priest
+亡くなる|なくなる|to pass away, to die
+暮らす|くらす|to live
+しごく|しごく|to drill harshly, to put through rigorous training
+何度か|なんどか|several times
+死ぬ|しぬ|to die
+わし|わし|I, me (old man's speech)
+長年|ながねん|many years
+戦傷|せんしょう|battle wound
+一線|いっせん|front line
+退く|しりぞく|to retreat, to retire
+忠誠|ちゅうせい|loyalty
+鍛え上げる|きたえあげる|to forge thoroughly, to train rigorously
+折れる|おれる|to break, to snap
+忠義|ちゅうぎ|loyalty, fidelity
+身につける|みにつける|to acquire, to make one's own
+先日|せんじつ|the other day
+ずっと|ずっと|all along, the whole time
+願い|ねがい|wish, request
+合点|がてん|understanding, agreement (合点がいく = to make sense)
+驚く|おどろく|to be surprised
+昨日|きのう|yesterday
+志す|こころざす|to aspire to
+若者|わかもの|young person
+一心|いっしん|single-mindedness
+鍛錬|たんれん|training, discipline
+励む|はげむ|to strive, to work hard at
+必ず|かならず|surely, without fail
+気合|きあい|fighting spirit, vigor
+強敵|きょうてき|formidable opponent
+まず|まず|first, first of all
+適正|てきせい|suitability, aptitude
+重騎士|じゅうきし|general knight, heavy knight
+部下|ぶか|subordinate
+間に合う|まにあう|to make it in time, to be in time
+急|きゅう|sudden
+誘う|さそう|to invite
+増える|ふえる|to increase
+早い|はやい|fast, quick
+助かる|たすかる|to be saved, to be helped
+担ぐ|かつぐ|to carry (on one's shoulder)
+交替|こうたい|taking turns, alternation
+渡す|わたす|to hand over
+なかなか|なかなか|quite, considerably
+本物|ほんもの|the real thing, genuine article
+貫く|つらぬく|to pierce, to run through
+恵まれる|めぐまれる|to be blessed, to be fortunate
+いつでも|いつでも|anytime
+すさまじい|すさまじい|tremendous, terrific
+攻め|せめ|attack, offense
+幸せ|しあわせ|happy, happiness
+気持ち|きもち|feeling
+もちろん|もちろん|of course
+照れる|てれる|to feel embarrassed, to blush
+寝る|ねる|to sleep, to go to bed
+おやすみ|おやすみ|good night
+はっきり|はっきり|clearly
+舞い上がる|まいあがる|to get carried away, to soar
+決して|けっして|never, by no means
