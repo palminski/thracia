@@ -347,3 +347,65 @@
 決める|きめる|to decide
 悪い|わるい|bad
 仕方ない|しかたない|it can't be helped
+以下|いか|and below, the following
+そろう|そろう|to be all present, to be complete
+本日|ほんじつ|today
+単位|たんい|unit
+本格的|ほんかくてき|full-scale, proper
+訓練|くんれん|training
+前半|ぜんはん|first half
+実技|じつぎ|practical skill, hands-on practice
+主|おも|mainly, primarily
+教官|きょうかん|instructor
+紹介|しょうかい|introduction
+実戦|じっせん|actual combat
+形式|けいしき|format, style
+気|き|attention, guard
+抜く|ぬく|to let (one's guard) down
+怪我|けが|injury
+屈指|くっし|leading, one of the best
+勇士|ゆうし|brave warrior
+力量|りきりょう|ability, caliber
+応じる|おうじる|to respond to, according to
+お手柔らかに|おてやわらかに|please go easy (on me)
+綺麗|きれい|pretty, beautiful
+どきどき|どきどき|pounding (of one's heart)
+傭兵隊|ようへいたい|mercenary squad
+心得る|こころえる|to understand, to know how
+気遣い|きづかい|concern, consideration
+無用|むよう|unnecessary, no need
+実践|じっせん|practice, putting into practice
+つもり|つもり|intention
+かかる|かかる|to come at, to attack
+頼もしい|たのもしい|reliable, dependable
+守り|もり|defense
+堅い|かたい|solid, firm
+不利|ふり|disadvantage
+簡単|かんたん|easy, simple
+槍|やり|lance, spear
+有利|ゆうり|advantage
+天敵|てんてき|natural enemy
+親近感|しんきんかん|sense of closeness
+戦い|たたかい|battle, fight
+負かす|まかす|to defeat
+初めて|はじめて|for the first time
+立派|りっぱ|fine, admirable
+ありがたい|ありがたい|grateful, welcome
+伺う|うかがう|to ask, to inquire (humble)
+助力|じょりょく|help, assistance
+借りる|かりる|to borrow
+心強い|こころづよい|reassuring, encouraging
+詳しい|くわしい|detailed
+成し遂げる|なしとげる|to accomplish
+立場|たちば|position, standpoint
+身分|みぶん|status, rank
+越える|こえる|to cross, to transcend
+加入|かにゅう|joining, enrollment
+一体|いったい|as one, unified
+必要|ひつよう|necessary
+了解|りょうかい|understanding, acknowledged
+存じる|ぞんじる|to know (humble)
+国|くに|country
+敵味方|てきみかた|friend and foe
+超える|こえる|to exceed, to go beyond
+連合軍|れんごうぐん|allied army
