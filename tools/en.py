@@ -85,6 +85,7 @@ def N(name):
 
 TITLES = {
     "オープニング": "Opening", "ナレーション": "Narration", "民家": "House", "教会": "Church",
+    "出撃準備": "Deployment Prep", "戦闘開始": "Battle Start", "クリア後": "After Clearing", "マップ": "Map",
     "僧院": "Monastery", "闘技場": "Arena", "武器屋・道具屋": "Armory / Item shop",
     "制圧後": "After seizing", "制圧時": "On seizing", "スタッフロール": "Staff roll",
     "門に隣接": "Next to the gate", "リーフ離脱後": "After Leif escapes", "リーフ離脱時": "When Leif escapes",

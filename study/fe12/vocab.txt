@@ -1,0 +1,2 @@
+# Central word list: key | reading | meaning.   Key = dictionary form as normally written.
+# A key may carry "#tag" to separate different senses of the same word; the tag is not shown.

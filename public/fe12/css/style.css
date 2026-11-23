@@ -1,0 +1,155 @@
+/* New Mystery of the Emblem script site.
+   Deep midnight-blue palette (darker and more saturated than FE4's pale icy
+   blue, per request), kept to the same dark, bordered-parchment look
+   otherwise.
+
+   Everything structural lives in ../../css/base.css (shared by every game) -
+   this file is just the knobs: retune the look by changing values below,
+   not by editing base.css. */
+@import url("../../css/base.css");
+
+:root {
+  /* core palette */
+  --bg: #060d15;
+  --bg-2: #0b1726;
+  --column: #050a11;       /* near-black navy behind the script column */
+  --ink: #0b1724;
+  --paper: #e4ecf5;
+  --paper-edge: #2a4566;
+  --gold: #4a8fd1;          /* accent - a deeper, more saturated blue than FE4's pale #7ec8e3 */
+  --gold-rgb: 74, 143, 209;
+  --text: #cfdcea;
+  --muted: #5d7693;
+  --line: #1c2e42;
+
+  /* character portraits */
+  --portrait-w: 96px;
+  --portrait-w-mobile: 60px;
+  --portrait-ratio: 3 / 4;
+  --portrait-bg: #0b1726;
+  --portrait-filter: contrast(1.1) saturate(1.05) brightness(0.95);
+
+  /* dialogue box accents */
+  --box-inset: #f2f6fb;
+  --box-hover-border: #1d3d5c;
+  --box-on-bg: #c7ddf4;
+  --box-on-border: #2a5c8c;
+  --narration-bg: #080f18;
+  --narration-border: #2a4566;
+  --narration-inset: #11202f;
+  --narration-hover-border: #3a6690;
+  --narration-on-bg: #0f2234;
+
+  /* header + translation panel */
+  --header-bg: rgba(6, 13, 21, 0.95);
+  --knob-on: #1a3350;
+  --note-cond: #6fa8dd;
+  --backdrop: rgba(2, 5, 9, 0.75);
+  --panel-bg: #0a1420;
+  --panel-text-soft: #b9cbdd;
+  --ref-text: #c7d6e4;
+}
+
+/* ---------- pixel borders + splotchy fill after the game's own dark blue ----------
+   Procedurally generated for now (tools/make_fe12_borders.py) - no hand-drawn
+   frame.png yet, unlike FE4/FE6. Same layout as those games' style.css
+   (keep them in step) so swapping in a hand-drawn frame later is a drop-in. */
+:root {
+  --frame: 14px;
+  --tex: 192px;
+  --page-bg: #020408;
+  --page-bg-top: #0c1826;
+}
+
+header.site {
+  border-bottom: 0; padding-bottom: var(--frame);
+  background:
+    url("../img/border/edge-bottom.png") repeat-x left bottom / 2px var(--frame),
+    var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
+  image-rendering: pixelated;
+}
+header.site > * { image-rendering: auto; }
+
+body {
+  position: relative;
+  background: var(--page-bg) linear-gradient(180deg, var(--page-bg-top), var(--page-bg)) fixed;
+}
+body::before {
+  content: ""; position: absolute; z-index: -1; top: 0; bottom: 0;
+  left: max(0px, calc(50% - 404px)); right: max(0px, calc(50% - 404px));
+  background: var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
+  image-rendering: pixelated;
+}
+@media (min-width: 840px) {
+  body {
+    background:
+      url("../img/border/edge-left.png") calc(50% - 411px) 0 / var(--frame) 2px repeat-y,
+      url("../img/border/edge-right.png") calc(50% + 411px) 0 / var(--frame) 2px repeat-y,
+      var(--page-bg) linear-gradient(180deg, var(--page-bg-top), var(--page-bg)) fixed;
+    image-rendering: pixelated;
+  }
+  body > * { image-rendering: auto; }
+}
+
+.gloss {
+  border: var(--frame) solid transparent; border-radius: 0;
+  background: var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
+  border-image: url("../img/border/frame.png") 8 / 16px / 2px repeat;
+  image-rendering: pixelated;
+}
+.gloss > * { image-rendering: auto; }
+@media (min-width: 1300px) {
+  .gloss { border-radius: 0; left: calc(50% + 418px + 20px); width: min(340px, calc(50vw - 418px - 44px)); }
+}
+
+/* chapter sidebar: hidden for now, matching the other games - the markup is
+   still generated (tools/sidebar.py) and styled in base.css. */
+.side-nav { display: none; }
+
+footer.site {
+  width: auto; margin: 64px 0 0; padding: calc(var(--frame) + 14px) 24px 24px;
+  border-top: 0; text-align: center;
+  position: relative; z-index: 2;
+  background:
+    url("../img/border/edge-top.png") repeat-x left top / 2px var(--frame),
+    var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
+  image-rendering: pixelated;
+}
+footer.site > * { image-rendering: auto; }
+footer.site p { max-width: 760px; margin: 0.3em auto; text-align: center; }
+
+/* header: no hand-drawn logo yet, so the text title (base.css's
+   .title-group) stays - just give it room to match the other games'
+   banner-style header height. */
+header.site .bar { align-items: start; min-height: 110px; }
+.title-group { margin-top: 30px; }
+.all-games, nav.tools { margin-top: 16px; }
+@media (max-width: 640px) {
+  header.site .bar { gap: 8px; padding-inline: 12px; min-height: 80px; }
+  .title-group { margin-top: 20px; font-size: 1.05rem; }
+  .all-games, nav.tools { margin-top: 10px; }
+  .all-games { font-size: 0.75rem; letter-spacing: 0.02em; }
+  nav.tools { flex-direction: column; align-items: flex-end; gap: 6px; }
+  .furi-toggle, .en-toggle { font-size: 0.68rem; padding: 3px 9px 3px 5px; gap: 6px; }
+  .furi-toggle .knob, .en-toggle .knob { width: 22px; height: 12px; }
+  .furi-toggle .knob::after, .en-toggle .knob::after { width: 8px; height: 8px; }
+  .furi .furi-toggle .knob::after, .eng .en-toggle .knob::after { transform: translateX(10px); }
+}
+
+/* random character art in the bottom-left corner (js/art.js, images from
+   img/art/) - same as the other games, empty img/art/ for now so it just
+   shows nothing until art is dropped in. */
+.art-track { display: none; }
+@media (min-width: 1300px) {
+  .art-track {
+    display: flex; flex-direction: column; justify-content: flex-end;
+    position: absolute; z-index: 1; top: 0; left: 0; bottom: 0; pointer-events: none;
+  }
+  .corner-art {
+    display: block; position: sticky; bottom: 0;
+    width: auto; height: auto; max-height: min(55vh, 460px);
+    max-width: min(300px, calc(50vw - 418px - 16px));
+    object-fit: contain; object-position: left bottom;
+    opacity: 0.55;
+  }
+}

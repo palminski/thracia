@@ -1,0 +1,2 @@
+# Central grammar list: id | pattern | explanation | bunpro.jp grammar_points URL (blank if the
+# point isn't in Bunpro's catalog, e.g. dialect, classical, or very colloquial patterns).
