@@ -555,3 +555,119 @@
 あげる|あげる|to do for (someone), to give
 私|わたし|I, me
 致す|いたす|to do (humble)
+森|もり|forest
+のどか|のどか|peaceful, idyllic
+歩く|あるく|to walk
+迷う|まよう|to get lost
+近道|ちかみち|shortcut
+黙る|だまる|to be silent, to keep quiet
+実は|じつは|actually, in fact
+もしかしたら|もしかしたら|maybe, perhaps
+喧嘩|けんか|fight, quarrel
+時|とき|time
+助け合う|たすけあう|to help each other
+言い争う|いいあらそう|to argue, to quarrel
+帰り道|かえりみち|way home
+探す|さがす|to search, to look for
+今回|こんかい|this time
+行軍|こうぐん|march
+目的|もくてき|purpose, objective
+他|ほか|other, others
+先行|せんこう|going ahead
+迷子|まいご|a lost person
+殺す|ころす|to kill
+夜通し|よどおし|all through the night
+遅れ|おくれ|delay
+取り戻す|とりもどす|to recover, to make up for
+向こう|むこう|over there, the other side
+襲う|おそう|to attack
+奪う|うばう|to steal, to take by force
+逃げる|にげる|to flee, to run away
+奴ら|やつら|those guys, them (rough)
+身包み|みぐるみ|everything one is wearing/carrying
+ウキキ|ウキキ|"ukiki" (a chuckling sound, this character's verbal tic)
+暴れる|あばれる|to rampage, to run wild
+計画|けいかく|plan
+賊|ぞく|bandit, thief
+放っておく|ほうっておく|to leave alone, to neglect
+山賊|さんぞく|mountain bandit
+悲しむ|かなしむ|to be sad, to grieve
+あいつら|あいつら|those guys (rough)
+青色|あおいろ|blue color
+指示|しじ|instruction, directions
+与える|あたえる|to give
+魔道士|まどうし|mage, sorcerer
+くたばる|くたばる|to die, to kick the bucket (vulgar)
+無事|むじ|safe, unharmed
+もしかして|もしかして|by any chance, perhaps
+友人|ゆうじん|friend
+きっと|きっと|surely, certainly
+風|かぜ|wind
+騎士団|きしだん|order of knights
+手伝う|てつだう|to help, to assist
+道案内|みちあんない|guiding the way, giving directions
+まずまず|まずまず|so-so, reasonably (well)
+別|べつ|different, separate
+仕事|しごと|work, job
+うるさい|うるさい|noisy, annoying
+あたし|あたし|I, me (feminine, informal)
+グズ|グズ|slowpoke, good-for-nothing
+さっさと|さっさと|quickly, promptly
+きちんと|きちんと|properly, neatly
+ようやく|ようやく|finally, at last
+帰る|かえる|to return, to go home
+ならず者|ならずもの|ruffian, scoundrel
+妙|みょう|strange, odd
+仮面|かめん|mask
+混ざる|まざる|to be mixed in
+何者|なにもの|who, what sort of person
+気付く|きづく|to notice
+変|へん|strange, odd
+安心|あんしん|relief, peace of mind
+お腹|おなか|stomach
+空く|すく|to become empty, (of stomach) to get hungry
+ただ|ただ|just, merely
+腹|はら|stomach, belly
+減る|へる|to decrease, to diminish
+眠い|ねむい|sleepy
+どうぞ|どうぞ|please (go ahead)
+入る|はいる|to enter
+楽|らく|comfortable, relaxed, easy
+呼び出す|よびだす|to summon, to call out
+討伐|とうばつ|suppression, subjugation
+一件|いっけん|a matter, a case
+規則|きそく|rule, regulation
+違反|いはん|violation
+罰|ばつ|punishment
+逆|ぎゃく|opposite, reverse
+者|もの|person
+感謝|かんしゃ|gratitude, thanks
+非常に|ひじょうに|extremely, exceedingly
+毎日|まいにち|every day
+叱る|しかる|to scold
+感じる|かんじる|to feel
+軍|ぐん|army, military
+適する|てきする|to be suited to
+戦術|せんじゅつ|tactics
+才|さい|talent
+近衛騎士|こんえきし|royal guard
+祭り上げる|まつりあげる|to put on a pedestal, to idolize
+事実|じじつ|fact, truth
+わずか|わずか|a little, slight
+わかる|わかる|to understand
+志|こころざし|aspiration, ambition
+平時|へいじ|peacetime
+戦場|せんじょう|battlefield
+支える|ささえる|to support
+正す|ただす|to correct
+近衛|こんえ|royal guard (short form)
+欲しい|ほしい|to want
+常に|つねに|always
+身|み|body, one's person
+重要|じゅうよう|important
+役職|やくしょく|post, position
+大役|たいやく|great task, important role
+務まる|つとまる|to be fulfilled (of a duty/role)
+推す|おす|to recommend, to push for
+返事|へんじ|reply, answer
+考える|かんがえる|to think, to consider

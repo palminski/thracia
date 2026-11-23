@@ -1,0 +1,95 @@
+1	Hey... forests are nice and peaceful, huh.
+2	Yeah.
+3	Yeah.
+4	Walking through a place like this is so relaxing.
+5	Yeah.
+6	It really is.
+7	Hey, by the way. We're lost right now, aren't we?
+8	.....
+9	Hey, Ordinary Kris! You said this way was a shortcut, right!? You said it, right!?
+10	Sorry. I've been keeping quiet about it, but... we're actually lost.
+11	Sorry. I had a feeling, but... I think we're lost.
+12	Whaaat!? Don't you start doing that too! If it were me, fine, but!
+13	Everyone, no fighting. It's exactly at times like this that we need to help each other...
+14	That's right. Arguing won't help. Let's focus on finding the way back instead.
+15	The objective of this march is to return to Altea Castle. We can't stay lost forever.
+16	The others are probably ahead of us. An Altean knight getting lost in Altea - Lord Jagen's going to kill us for this...
+17	S-sorry...
+18	I-I'm sorry...
+19	It's fine. If we march through the night from here, we can still make up the lost time...
+20	Ah...! Wait, please! That...
+21	Wh-what's wrong?
+22	Over there! A village is under attack!
+23	Gyahahaha! Take everything that's worth taking!
+24	Strip anyone who tries to run, then kill 'em! Gyahahaha!
+25	That's right, that's right, go on then. Ukiki.
+26	...The more chaos you cause, the better our plan goes. Ukiki.
+27	The village, attacked by bandits...! We can't just leave it. Let's go!
+28	The village, attacked by bandits...! We can't just leave it. Let's go!
+29	Mountain bandits, huh... Lord Marth would be saddened if he knew.
+30	! Who are you? You don't seem to be one of their lot, but...
+31	! Who are you? You don't seem to be one of their lot, but...
+32	Blue hair... the same color as Lord Marth's... are you the captain?
+33	I'd like to help you too. Please, give me orders.
+34	I am Merric. A mage of Khadein.
+35	Gyahahaha, drop dead!
+36	Gyaaaaah...
+37	I'm glad you're safe. Are you Altean knights?
+38	Um, Kris, could Sir Merric by chance be Lord Marth's friend...
+39	It must be him, the wind mage Merric. The one who fought alongside Lord Marth in the last war.
+40	I-I'm so nervous...
+41	I was on my way to Altea Castle to help with the knights' training, and I ended up getting lost.
+42	If it's all right, could you guide me to Altea Castle?
+43	G-guide you...?
+44	Ukiki. That's more or less going to plan.
+45	Lolo.
+46	Huh? Cline's here. Weren't you supposed to have a different job?
+47	Oh, quiet. I finished that ages ago.
+48	I'm not like you useless slobs.
+49	You and Aine had better finish up quickly too. It's an easy job, isn't it?
+50	Aye aye. We'll do our job properly. Properly, according to plan...
+51	We kill Marth.
+52	We made it... Altea Castle. We finally made it back.
+53	.....
+54	? Is something wrong, Kris? Something on your mind?
+55	《Branch - if "Yes" is selected》
+56	Among those ruffians... there was a strange masked man mixed in.
+57	He wasn't among the ruffians we defeated. Who could he be?
+58	Didn't you notice, Catria? Among those ruffians... there was a strange masked man.
+59	He wasn't among the ruffians we defeated. So it's been bothering me...
+60	...A masked man? I'm sorry. I didn't notice anything at all...
+61	But since we defeated the ruffians, I'm sure it's fine now.
+62	Now that I feel relieved, I'm hungry... Let's go, Kris.
+63	《Branch - if "No" is selected》
+64	No, I was just thinking I'm hungry.
+65	Ah, in that case it's fine. I'm hungry too... Let's go, Kris.
+66	No, I was just thinking I'm sleepy.
+67	Ah, in that case it's fine. I'm hungry... Let's go, Kris.
+68	Please, come in.
+69	Seventh Cadet-Knight Platoon, Captain Kris and Catria, reporting. You called for us, Lord Marth?
+70	Ah, you don't need to be so nervous, just relax.
+71	But to be summoned by Lord Marth... could it be about the bandit suppression?
+72	Could it be that we're going to be punished for breaking the rules?
+73	No, it's the opposite. You fought the bandits for the sake of the people.
+74	As someone who should protect the people, I'm grateful to you.
+75	Then we can keep receiving training as before. Phew...
+76	Kris, and Catria too...
+77	I've heard from Jagen that your abilities are quite exceptional.
+78	Is that so? But Lord Jagen scolds us every single day...
+79	I've watched you fight too, and felt the same way.
+80	The two of you have a talent for tactics suited to the Altean army.
+81	If you pass the exam and become knights,
+82	I'd like the two of you to become my royal guards.
+83	Royal guards?
+84	The people have put me up on a pedestal as a hero, but that's not the truth.
+85	There's very little I can do alone. I know that myself.
+86	Our victory in the last war was only possible because I had comrades who shared my aspirations.
+87	So I've wanted young royal guards who would support me and set me right, both in peacetime and on the battlefield.
+88	But a royal guard is always with the king, an important role protecting his person...
+89	Could we really fulfill such a great role?
+90	But a royal guard is always with the king, an important role protecting his person...
+91	Could we really fulfill such a great role?
+92	Yes, I want you both to be exactly that. I've recommended you to Jagen as well.
+93	And besides... this may sound naive, but I don't think either of you is a bad person.
+94	That's why I'm asking you.
+95	You don't need to answer right away. Won't you think it over?
