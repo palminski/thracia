@@ -30,7 +30,7 @@ NAMES = {
     "エスト": "est", "ハーディン": "hardin 01",
     "アラン": "arran", "ユベロ": "jubelo", "ユミナ": "yuliya", "ラング": "lang",
     "ロレンス": "lorenz", "マリーシア": "marisha", "ウォレン": "warren", "カチュア": "catria",
-    "マジ": "macellan", "リンダ": "linde", "ルーメル": "roger", "サジ": "sedgar",
+    "マジ": "macellan", "リンダ": "linde", "ルーメル": "lumel", "サジ": "sedgar",
     "ジュリアン": "julian", "マチス": "matthis", "レナ": "lena",
     # リュッケ: a one-off ch03 minor boss (2 lines, "a guard at the castle
     # gate"), NOT the recurring thief Rickard - that's リカード (different
@@ -41,6 +41,11 @@ NAMES = {
     "カシム": "castor", "シリウス": "sirius", "バーツ": "barst",
     "ウェンデル": "wendell", "サムトー": "samson", "ナバール": "navarre", "ノルン": "norne",
     "シーザ": "caesar", "ラディ": "radd",
+    "ダール": "darros", "フィーナ": "phina", "バヌトゥ": "bantu",
+    "エッツェル": "etzel", "ヨーデル": "yodel", "ロジャー": "roger",
+    # アストリア: a one-off flashback character (ch07, a loyal retainer
+    # mentioned/seen only in a memory scene), no wiki match found - falls
+    # back to placeholder.svg like リュッケ/ローロー/クライネ/ガイル/トラース.
     # ガイル/トラース: one-off minor enemy officers (ch04/ch05), no wiki match
     # found - same treatment as リュッケ/ローロー/クライネ, falls back to
     # placeholder.svg.
