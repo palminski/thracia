@@ -1,0 +1,168 @@
+1	(The waiting general) Gruenia had been liberated.
+2	All that remains is Olbern Castle, where the occupying army's commander, General Lang, has barricaded himself.
+3	Lang used his position to steal from Gruenia's people, steal their daughters, and steal their lives.
+4	Had there ever been a man as inhuman as this one?
+5	"I cannot forgive that man alone. I will defeat him myself, without question."
+6	Prince Marth raised the sword in his hand to the heavens and commanded with all his strength—
+7	The Altean order of knights, charge!!
+8	Kris, that Lang fellow is a General with high defense.
+9	To defeat him, a magic attack, or a special weapon like an Armorslayer, would serve well.
+10	Yes.
+11	If you were to defeat him through strength alone, you would need to be considerably powerful. Kris, are you...
+12	Your strength is simply tremendous. Before a single blow of yours, Lang's armor is as good as a scrap of paper.
+13	I'm counting on you. In my stead, give that insolent man what he deserves.
+14	Yes!
+15	Your strength is quite excellent. You might even be able to defeat Lang yourself.
+16	I'm counting on you. In my stead, give that insolent man what he deserves.
+17	Unfortunately, you're lacking in strength. But you should fight to your own strong points.
+18	I'm counting on you. In my stead, give that insolent man what he deserves.
+19	Gruenia has been liberated. All that remains is to bring down Olbern Castle.
+20	Lang, holed up in the castle, oppressed the people, drove General Lorenz to his death, and carried off Gruenia's children...
+21	Now we shall repay him for his countless misdeeds. Then we'll return to Altea and take our homeland back from the Archanean army.
+22	Kris, there's something I'd like to talk to you about. I'm worried about something...
+23	Is it about Lord Marth? Or about the next battle?
+24	Both. I heard a rumor... apparently Lang has hired the swordsman Navarre.
+25	Navarre... I've only heard his name myself. Supposedly he's a highly skilled swordsman.
+26	Yes. But Navarre was a comrade of ours in the last war — I'm sure he'll understand if we talk to him.
+27	(Flashback)
+28	If you say no, then do with that sword whatever you like to me......
+29	...I carry no sword that cuts down women.
+30	(End of flashback)
+31	T-that's the way you persuaded him...?
+32	...? Yes, that's right, but...
+33	Kris, if you meet Navarre, let me be the one to talk to him... please.
+34	Kris, there's something I'd like to talk to you about. I'm worried about something...
+35	Is it about Lord Marth? Or about the next battle?
+36	Both. I heard a rumor... apparently Lang has hired the swordsman Navarre.
+37	Navarre... I've only heard his name myself too. Supposedly he's a highly skilled swordsman.
+38	Yes. But Navarre was a comrade of ours in the last war — I'm sure he'll understand if we talk to him.
+39	(Flashback)
+40	If you say no, then do with that sword whatever you like to me......
+41	...I carry no sword that cuts down women.
+42	(End of flashback)
+43	T-that's the way you persuaded him...?
+44	...? Yes, that's right, but...
+45	Kris, if you meet Navarre, let me be the one to talk to him... please.
+46	Hmhmhm... so they've come.
+47	Reinforcements from home should be arriving shortly. If we can hold out a bit, we can catch them in a pincer attack.
+48	Good, swordsman Navarre. The moment they open that door will be your cue.
+49	No need for restraint — cut them down!!
+50	Hmph... very well. A knight of Altea is no match for me.
+51	Ohh! As expected of Navarre. You're saying you could even beat Ogma of Thabes.
+52	What? Ogma!! O-of course... that guy wouldn't even be a match for me.
+53	I see. Hearing that puts me at ease. Well then, I'm counting on you, Navarre!
+54	Lord Marth, something outside the castle seems to be in an uproar. It appears there's movement among the troops.
+55	Enemy reinforcements, here? Or could it be allies...?
+56	I cannot say... but if they're allies, that would be reassuring.
+57	Lord Marth!
+58	Frey! You're alright, thank goodness.
+59	Yes, sir. Norne and I escaped from Altea Castle together and rushed here to join you.
+60	But we got separated from everyone else... I'm sorry.
+61	No need to apologize. I'm just glad you two are safe. I'm sure everyone else is safe too.
+62	Lord Marth. We will accompany you from here on. Please, give us your orders.
+63	Oh, and please be careful! Just before we arrived, we saw enemy reinforcements headed for this castle.
+64	They should be entering this castle soon.
+65	Enemy reinforcements? I understand, thank you.
+66	Hey, Rickard! Are you still up to this kind of thing?
+67	Ah, big bro! It's been a while.
+68	I mean, I was planning to work together with you, big bro, and rake in a ton of cash, but you went and washed your hands of it on me.
+69	No matter how pretty that nun is you fell for, dumping me like this is way too cruel.
+70	Was that all our love was worth, big bro?
+71	Hey! Idiot!! Don't say weird things. If someone hears that, they'll get the wrong idea.
+72	Anyway, quit that stuff already and come with me.
+73	Heh... got it, boss.
+74	I'll follow you anywhere. I adore you, big bro Julian.
+75	Swordsman Navarre, please!! Lend me your strength once more!
+76	Hm!? Who are you? I have no business with women or children...
+77	...is what I'd like to say, but (quite a cute one, this girl) — what business do you have with me?
+78	......You're not Navarre!! Who, who are you?
+79	Tch, guess the game's up. I'm a cheap mercenary named Samson.
+80	Apparently I resemble some famous swordsman named Navarre, so people often mistake me for him.
+81	So, since it got annoying, I just started going along with being "Navarre," and that's how I ended up hired here.
+82	But honestly, I can't bring myself to like that General Lang either. If you're fine with me, I'll lend you my strength.
+83	...Alright... you'll do...
+84	Navarre... what a thoroughly despicable wretch...
+85	Don't come near... my killing blade cuts especially well tonight...
+86	You truly mean to go through with this?
+87	Well, fine then. I always figured you and I would have to settle this sooner or later.
+88	Ah... a lie! ...It's a lie, I mean.
+89	I'm... I'm Samson. Have you forgotten me, Ogma?
+90	Samson!? The Samson who was a gladiator in Norda?
+91	Yes. Back when I was a slave gladiator, you helped me out so many times.
+92	Even that time we all tried to escape, you alone took the blame and got captured in our place...
+93	.........
+94	I heard about it from the others.
+95	How you were dragged out to the square, whipped, and on the verge of death.
+96	It seems a young princess of Thabes who happened to be passing by shielded you, crying, and saved you.
+97	That's why, for the sake of the nation of Thabes,
+98	...no, for the sake of that princess, you dedicated your sword...
+99	That's enough already... say no more! It's over and done with... enough...
+100	...Ogma...
+101	Anyway, I want to repay you for everything, Ogma! I'm going to follow you — got it?
+102	Pity, but you're going to die. Take this! My killing blade!!
+103	Aah, man, I shouldn't have told that lie...
+104	W-wait. Forgive me... I'm sorry...
+105	I was merely doing as the Emperor commanded.
+106	I didn't want to do it either, but it couldn't be helped.
+107	S-so... p-please, help me...
+108	I'll do anything you say. Look... see, just like this...
+109	...and while I had you off guard... you fool... die!!!
+110	General Lang, I have seen your countless misdeeds with my own eyes until now.
+111	I cannot forgive you. But if you have some explanation, I will hear it.
+112	S-silence, silence! You country bumpkin prince of Altea!
+113	What a fool, strutting out in front of me like that! Die!
+114	Is that your answer? Then, prepare yourself!
+115	Y-you! That insolent foot soldier from back then......!
+116	Lang! You oppressed many of the people, and on top of that, you insulted Lord Marth.
+117	Pay for that crime with your life!
+118	Y-you......!
+119	Y-you! That insolent woman from back then......!
+120	Lang! You oppressed many of the people, and on top of that, you insulted Lord Marth.
+121	Pay for that crime with your life!
+122	Y-you......!
+123	Ugh... impossible... to think that I would be struck down...
+124	Ah, Lord Wendell! Thank goodness, are you unharmed?
+125	Lang came to capture me, claiming that I had cooperated with Gruenia's rebellion.
+126	And here I am, unable to fulfill the mission entrusted to me by the Archsage Gotoh...
+127	Lord Gotoh's mission?
+128	That's right...
+129	You are aware that there was once a sacred orb called the Star Orb, upon which the 12 constellations were depicted, yes?
+130	Lord Gotoh, in order to break Gharnef's dark magic,
+131	...created from that orb a holy spell called Starlight.
+132	But from the shock of that, the Star Orb split into 12 shards and scattered off to who-knows-where.
+133	Lord Gotoh said that this world is protected by five Orbs that hold mysterious power within them, and...
+134	...if even one were lost, it's said the world would be destroyed.
+135	That's why, no matter what, the 12 star shards must be gathered to restore the Orb, he said.
+136	Eh... no way... being told all of a sudden that the world will perish — I can't believe that.
+137	But, this must be what the star shards are, right?
+138	I already have a few of them myself.
+139	If it's fine to wait until after I've reclaimed Altea, I'll also help search for the remaining shards and Orbs.
+140	That's right... your country was attacked by Archanea, wasn't it...
+141	My prince, understood... I too will fight to help you reclaim Altea.
+142	Meeting you like this, too, feels like it must be Lord Gotoh's guidance.
+143	If so, then I should entrust myself to fate.
+144	However, please do stop by the Rahman Temple that lies ahead.
+145	At that ancient temple, you might just find lost Orbs or star shards.
+146	Understood. If it's the Rahman Temple, we can go there right away on our way back to Altea!!
+147	General Lang has been slain. With this, the people of Gruenia will no longer be tormented.
+148	Yes, Lord Marth.
+149	Kris, from the time we left Altea until now... there have been countless battles.
+150	Looking back on the battles up to this point...
+151	No one fell, everyone stayed safe. That makes me happier than anything.
+152	Kris, it's because you were there. Thank you, truly.
+153	It may have been unavoidable, but... there were several times when comrades got hurt and fell.
+154	From now on, I don't want to let even a single one of you go through that.
+155	I feel like I can do it as long as you're with me. Kris, I want you to lend me your strength.
+156	All I can remember is the sight of my comrades getting hurt and falling one after another...
+157	I don't want my comrades to go through that kind of thing anymore. Kris, I want you to lend me your strength.
+158	Lord Marth. New word has come in from our scouts.
+159	It seems there's movement in the direction we're advancing that looks like an enemy ambush.
+160	It's not the Archanean army. Likely mercenaries hired with money, I should think.
+161	Mercenaries, huh... Either we press on as we are, or avoid them and take a detour.
+162	But I don't want to take too much of a detour. We need to get back to Altea as quickly as possible.
+163	Hmm, speaking as your tactician... I believe this is a place where we should fight.
+164	The enemy is mercenaries. The knights of Altea are not the sort to fall behind against mere mercenaries.
+165	Isn't that right, Kris.
+166	Yes. Please leave it to me.
+167	Understood, thank you. Jagen, Kris.
+168	All forces, let's press onward as we are. We'll strike down the mercenary company ahead!

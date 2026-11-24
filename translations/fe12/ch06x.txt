@@ -1,0 +1,138 @@
+1	(Background: a grassland)
+2	Lord Marth! It's an enemy ambush!
+3	It seems there's movement in the direction we're advancing that looks like an enemy ambush.
+4	Understood. Jagen, Kris, prepare to sortie.
+5	Yes sir, I'll prepare immediately.
+6	Lord Marth! It's an enemy ambush!
+7	It seems there's movement in the direction we're advancing that looks like an enemy ambush.
+8	Understood. Jagen, Kris, prepare to sortie.
+9	Yes, I'll get right on it.
+10	It seems a mercenary company is waiting for us up ahead on our route.
+11	But we are the army of Altea, known for our elite strength — mercenaries are nothing to fear.
+12	We'll crush the enemy and hurry back to Altea as quickly as possible.
+13	Caesar, we did it! The ambush was a success.
+14	We've got them completely surrounded. Our strategy won this one.
+15	I see. But don't let your guard down. The enemy is the Altean army... a formidably tough opponent.
+16	Caesar, is this really okay? We're going to end up fighting the Altean army, but...
+17	We're mercenaries. Mercenaries serve no lord.
+18	I need money. For money, I'll do anything. I'd even sell my soul to the devil.
+19	Money, huh... yeah. If we have Emperor Hardin's reward... I'm sure I can help that kid.
+20	Alright, let's do our best, Caesar.
+21	Radd, you don't need to follow me.
+22	My sister is my own personal matter. The Altean army is strong. If this goes wrong, you'll die.
+23	Me too — this is my own personal matter as well.
+24	I'll follow you, Caesar. I have until now, and I will from here on too.
+25	Understood. Then, let's go!
+26	Rollo, I trust you're prepared?
+27	Aye aye. My turn's finally come. Ukiki.
+28	Teaming up with those mercenaries, I'll be the one to kill Marth.
+29	Those mercenaries were apparently Marth's comrades in the last war. I wonder if they'll really be of any use.
+30	Who knows? Either way is fine. Even if the mercenaries fail, I can just kill him myself.
+31	Hmph, having the credit stolen by you...
+32	...annoys me, but. Well, go ahead and do as you please.
+33	There's nothing left to say at this point. I'll simply fight.
+34	Am I... unable to save even my own one sister...
+35	I'm Radd, vice-captain of the mercenary company. Here goes...
+36	Caesar... you... please, live...
+37	Ukiki. Come on, come on, come on, come on, let's fight.
+38	Even if I die... we don't die... uki...ki...
+39	We've lost, Prince Marth. Even with our little tricks, you were never an opponent we could match.
+40	We surrender. Kill us or whatever you like, do as you please.
+41	Caesar, if possible, we'd like to hire you two. I want you both to come with us.
+42	You and Radd fought alongside us in the last war. You two are my comrades.
+43	My prince, I'm sorry, but we're mercenaries. Even in the previous war, we merely carried out a mercenary's job.
+44	For you, it might have just been a job... but for me, it's different.
+45	You are precious comrades to me. That hasn't changed, even now.
+46	My prince...
+47	I'm grateful that you'd say that much to us, mere mercenaries that we are.
+48	But, we're mercenaries. Mercenaries move for money.
+49	Your country has been occupied by Archanea. I'm sorry, but you likely don't have money to spare right now, my prince.
+50	That's... certainly true...
+51	As for money, we have it.
+52	We will take back our homeland, Altea. Once we do, the money that's in our homeland will come back too.
+53	If it was taken by Archanea, we'll defeat Archanea and reclaim it. Once we do, we'll have the money to pay you.
+54	As for money, that's not a problem.
+55	Lord Marth will reclaim our homeland, Altea.
+56	If it was taken by Archanea, we'll defeat Archanea and reclaim it. Once we do, we should have the money to pay you.
+57	You... do you really think we have a chance? Against that great power, Archanea?
+58	Yeah. The one who wins will be Lord Marth. We will never lose.
+59	...A strange man, you are.
+60	It seems you, too, have a power like Prince Marth's to move the hearts of others.
+61	Even a pipe dream that seems impossible... with this man, you start to think he might actually pull it off.
+62	Now that you've failed your mission, the money you're after won't come from Archanea.
+63	If mercenaries move for money, then siding with Lord Marth gives you better odds. Am I wrong?
+64	...Very well.
+65	Of course. Besides, you two probably don't have any other options left.
+66	Now that your mission has failed, the money you're after won't come from Archanea.
+67	If mercenaries move for money, then siding with Lord Marth gives you better odds. Wrong?
+68	...Indeed, that's reasonable. For us, having failed, there's no other hand left to play.
+69	Prince Marth, from now on, Radd and I are your mercenaries.
+70	As long as you wish it, we'll go together with you.
+71	Thank you, Caesar.
+72	We've lost, Prince Marth. Even with our little tricks, you were never an opponent we could match.
+73	Kill me. Send me to join Radd.
+74	Caesar, if possible, we'd like to hire you two. I want you both to come with us.
+75	You and Radd fought alongside us in the last war. You two are my comrades.
+76	My prince, we are mercenaries. Even in the previous war, we merely carried out a mercenary's job.
+77	Besides, do you think I would agree? Not after Radd was killed...
+78	That's right, Radd died... we're the ones who struck him down. That's exactly why I'm asking you.
+79	I don't want to keep doing this kind of thing anymore... comrades being forced to kill each other like this!
+80	...Prince Marth...
+81	Mercenary captain Caesar. This is the first time I've met you.
+82	I don't know the relationship between you and Radd. But this much I understand.
+83	Lord Marth too is grieving Radd's death, just as you are...
+84	Mercenary captain Caesar. This is the first time I've met you.
+85	I don't know the relationship between you and Radd. But this much I understand.
+86	Lord Marth too is grieving Radd's death, just as you are...
+87	.....
+88	Caesar, if you die, Lord Marth will grieve again.
+89	I don't want this to happen again. So please...
+90	Caesar, if you die, Lord Marth will grieve again.
+91	I don't want this to happen again. So please...
+92	...Understood.
+93	There are things one can't simply come to terms with... but this is something I brought upon myself in the first place. I have no grounds to resent anyone.
+94	Prince Marth, from now on, I am your mercenary.
+95	As long as you wish it, we'll go together with you.
+96	Thank you, Caesar.
+97	Caesar...
+98	Radd... I'm sorry about Caesar.
+99	I want you to come with us too.
+100	Radd. If possible, I would like to hire you. I want you to come with us too. You and Caesar fought alongside us in the last war. You are my comrade.
+101	...Me, with you all? Fine, Prince Marth.
+102	But I hate you all. I might just join your ranks pretending to be a comrade, and then try to kill you, Prince, you know?
+103	Even so, I don't mind.
+104	Eh...?
+105	Lord Marth...!
+106	Radd, listen to me. Caesar died... we're the ones who struck him down.
+107	That's why I'm asking you. I don't want to keep doing this kind of thing anymore... comrades being forced to kill each other like this!
+108	...Prince Marth...
+109	Radd. This is the first time I've met you.
+110	I don't know the relationship between you and Caesar. But this much I understand.
+111	Lord Marth too is grieving Caesar's death, just as you are...
+112	Radd. This is the first time I've met you.
+113	I don't know the relationship between you and Caesar. But this much I understand.
+114	Lord Marth too is grieving Caesar's death, just as you are...
+115	.....
+116	Radd, if you die, Lord Marth will grieve again.
+117	I don't want this to happen again. So please...
+118	Radd, if you die, Lord Marth will grieve again.
+119	I don't want this to happen again. So please...
+120	...Alright, understood.
+121	Prince Marth, if that's what you wish, I'll follow you all.
+122	Once the war is over, I'll take the money. For Caesar's sake too, I have to help that kid...
+123	Thank you, Radd.
+124	Lord Marth, the battle has ended.
+125	(For some reason, this line is spoken by Marth. A bug?)
+126	Kris, Caesar and Radd... in the last war, they were our comrades.
+127	Just like with Jeorge, to think we'd end up fighting former comrades...
+128	Lord Marth, please keep your heart strong.
+129	Now that Archanea has become our enemy, this sort of thing will happen any number of times from here on.
+130	Fear not, please be at ease. You have myself and Kris, lifelong loyal retainers, at your side, Lord Marth.
+131	Thank you, Jagen, Kris. Because you two are with me, I'm able to keep moving forward.
+132	Let's go, to the Rahman Temple.
+133	Oh my. Rollo, it looks like your fake died.
+134	Nah nah, not a fake. That one's my brother. All of us together are one person.
+135	Hmm, whatever. So? Is the you here now the real one? Or are you a fake too?
+136	Who knows? I forgot too. Ukiki.
+137	Those guys, they're strong. Next time I'll bring all my brothers.
+138	The real me, and my brothers, will kill them. Ukiki.
