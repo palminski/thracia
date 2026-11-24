@@ -2614,6 +2614,7 @@
 雪|ゆき|snow
 今さら|いまさら|at this late stage, now of all times
 はるか|はるか|far away, far off
+息|いき|breath
 ある日|あるひ|one day
 おじいちゃま|おじいちゃま|grandpa (affectionate/honorific)
 さぞ|さぞ|surely, no doubt

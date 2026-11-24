@@ -1,0 +1,97 @@
+1	It was, without question, a journey beyond all imagination.
+2	5,000 meters... no, they must have climbed well beyond that.
+3	Looking down upon the clouds below, they climbed the frozen mountainside.
+4	It's hard to breathe... I feel dizzy...
+5	Their stamina, too, was nearing its limit.
+6	Kris. Tell me, is everyone making use of the training grounds?
+7	At the training grounds one can gain experience through battle, of course, but with a winning streak, even more experience can be earned.
+8	Kris, as for you...
+9	Ho, you... you've built up quite the impressive winning streak.
+10	Yes, I've made quite a habit of visiting the training grounds.
+11	I see. Then there's nothing more for me to say at this point. You'd do well to recommend it to the others as well.
+12	Hmm, you... you're already on a winning streak at the training grounds. Quite the record.
+13	Yes. But I intend to aim even higher.
+14	Mm, that's the spirit. You'd do well to recommend it to the others as well.
+15	Hmm, you... it seems you haven't yet experienced a winning streak. Haven't you been going to the training grounds much?
+16	I-I'm sorry. I didn't want to waste the money...
+17	That's fine as long as you can keep winning in battle, but when things turn difficult, experience is what counts.
+18	When you sense the enemy is strong, don't forget that you can hone yourself at the training grounds.
+19	Thanks to the deeds of Altea's brave people, who rose up to protect the princess,
+20	the people of Pales, learning that the princess still lived, once more took up arms against Dolhr.
+21	The leader of the liberation army, Earl Cartas, fought bearing the royal family's shield entrusted to him by Artemis,
+22	and through their efforts, the tide of battle seemed to turn in their favor.
+23	But then, at last, the Earth Dragon King, Medeus, began to move.
+24	Medeus...!
+25	Before his overwhelming might, it seemed Altea's resistance would come to an end.
+26	It was then that a certain sage appeared and told them of a divine sword held in a temple of ice, far to the north.
+27	With that sword in hand, even an Earth Dragon could be felled — but the path to reach it was by no means an easy one...
+28	That is none other than Anri's Way. The very path we now walk...
+29	We have crossed both the Desert of Death and the Graveyard of the Fire Dragon. We must be close now on this path of Anri's leading to the Ice Dragon Temple.
+30	If we receive the Lightsphere from Lord Gotoh, we'll be able to stand against the Darksphere controlling Hardin.
+31	We may yet be able to reclaim Altea, and save Hardin as well.
+32	Xane, we've climbed quite a long way already, but we're still not there?
+33	It's cold... and it's hard to breathe, too...
+34	Just a bit more.
+35	Look, you can see it over there, right? That's the Ice Dragon Temple, where Gotoh is.
+36	Still, I was surprised — Tiki being the Divine Dragon King's daughter, of all things.
+37	And that Lord Gotoh, and even you, are of the Divine Dragon tribe.
+38	Yeah... but after the war, Gotoh and I both gave up our Dragonstones. So neither of us can ever turn back into dragons again.
+39	Gotoh keeps to Naga's word and works for the sake of humanity. But that's got nothing to do with me.
+40	I can't bring myself to like humans. They look down on dragons who've lost their power as Manaketes, and treat them like vermin.
+41	I can understand why Medeus and the others came to hate humans.
+42	Medeus, who was Earth Dragon royalty, defied his own tribe and became a Manakete, all on his own.
+43	And at Naga's command, he kept watch over the Dragon's Altar.
+44	But humans, who had once been meek, eventually gained power and grew tyrannical,
+45	and when they began to harm even the dragon-folk living peacefully,
+46	enraged by humanity's betrayal, he gathered Manaketes in the land of Dolhr,
+47	founded a kingdom for the dragon-folk, and began a war to conquer humanity.
+48	To help humanity, Gotoh gave Anri the Falchion,
+49	and founded an academy in Khadein, where he even taught the art of magic.
+50	But I just watched. Whichever side won, it was no concern of mine.
+51	But then why are you helping me? I'm human too...
+52	You're different from the rest.
+53	Besides, watching you, you just seem like you're about to get yourself hurt...
+54	Yeah... thank you, Xane.
+55	Y-you're an idiot, you know that? No need to thank me, it's embarrassing.
+56	Anyway, let's head for the temple. But watch out for the ice dragons.
+57	They're no different from beasts, but instinctively, they're trying to protect the temple. Poor creatures...
+58	I'd rather not fight a needless battle, but...
+59	O-oh no...
+60	Aren't you Beck! To think I'd meet you again, of all places...
+61	Prince Marth, I'm surprised too. It's been since the last war, hasn't it.
+62	After that, I've been traveling to various places across the continent. And while I was at it...
+63	...All the way out here? But you haven't joined up with the barbarians, have you — good.
+64	Beck, we're fighting again. Won't you come along with us?
+65	I no longer have my ballista. My partner now is this horse.
+66	If that's all right with you, I'll lend my aid.
+67	Lord Gotoh never told us, but it seems the five Orbs must be quite precious things.
+68	Xane, do you know about them?
+69	Gotoh didn't tell you because he was afraid it would shock you.
+70	I'll tell you, then. But don't go saying later that you wish you hadn't heard it.
+71	The Orbs are part of the shield meant to seal away the Earth Dragons...
+72	In other words, they were set into the Binding Shield.
+73	They're sacred jewels passed down since ancient times among the Divine Dragon tribe, each one holding a special power within it.
+74	The shield itself is just a mounting — it's the five sacred jewels that produce the sealing power.
+75	So if even one of the sacred jewels is missing, the seal ends up broken.
+76	I see. But then why are the Orbs scattered about separately?
+77	Because the shield was destroyed.
+78	It seems the Binding Shield, enshrined at the Fane of Raman, was stolen and destroyed by someone...
+79	About when did that happen?
+80	I think it was around 600 years ago. Gotoh searched far and wide for a long time, trying to recover the shield.
+81	He somehow managed to gather all five sacred jewels, but in the end, the shield itself was never found.
+82	But even the five sacred jewels he'd worked so hard to gather ended up scattered again, when the Fane of Raman was ransacked in the last war.
+83	I see... so that's why Lord Gotoh has been searching for the lost sacred jewels... the Orbs.
+84	That's right, there's the Star, the Light, the Earth... and then the Darkness and Life Orbs.
+85	Gotoh has the Light, but the Star has shattered, and the Darkness seems to have passed from Gharnef to Hardin.
+86	The Earth Orb is in Altea, so that leaves just the Life Orb.
+87	Anyway, let's get inside the temple. I'll lend a hand from here on out too. C'mon, let's go!
+88	Prince Marth, please wait.
+89	Kris, I'd like you to hear this too.
+90	Word has just come in. Someone has spotted several figures behind our position.
+91	It seems a battle is taking place somewhere behind us.
+92	Who could it be, in a place like this...? The barbarians we've met so far, or perhaps those assassins again...
+93	After all, this is a realm beyond human habitation. It's hard to believe it could be ordinary people...
+94	To make matters worse, the snow has picked up. It'll be troublesome if it comes to a fight.
+95	But if it's our own allies who are fighting...
+96	[Protagonist] Yes. We can't just leave them.
+97	I want to find out before the battle's over. Let's go!
