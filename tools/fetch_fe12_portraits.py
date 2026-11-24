@@ -31,7 +31,19 @@ NAMES = {
     "アラン": "arran", "ユベロ": "jubelo", "ユミナ": "yuliya", "ラング": "lang",
     "ロレンス": "lorenz", "マリーシア": "marisha", "ウォレン": "warren", "カチュア": "catria",
     "マジ": "macellan", "リンダ": "linde", "ルーメル": "roger", "サジ": "sedgar",
-    "ジュリアン": "julian", "マチス": "matthis", "リュッケ": "rickard", "レナ": "lena",
+    "ジュリアン": "julian", "マチス": "matthis", "レナ": "lena",
+    # リュッケ: a one-off ch03 minor boss (2 lines, "a guard at the castle
+    # gate"), NOT the recurring thief Rickard - that's リカード (different
+    # katakana; confirmed by the ch05 "アニキ/aniki" callback matching
+    # Rickard's own wiki bio). No wiki match found for リュッケ itself; left
+    # unmapped, falls back to placeholder.svg like ローロー/クライネ.
+    "リカード": "rickard",
+    "カシム": "castor", "シリウス": "sirius", "バーツ": "barst",
+    "ウェンデル": "wendell", "サムトー": "samson", "ナバール": "navarre", "ノルン": "norne",
+    "シーザ": "caesar", "ラディ": "radd",
+    # ガイル/トラース: one-off minor enemy officers (ch04/ch05), no wiki match
+    # found - same treatment as リュッケ/ローロー/クライネ, falls back to
+    # placeholder.svg.
     # 主人公/クリス: the player-named, player-gendered avatar. Default (no
     # branch marker) is the male sprite; build_fe12.py switches to the "_f"
     # keys below for any dialogue inside a "if the protagonist is female"
