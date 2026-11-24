@@ -1542,3 +1542,234 @@
 狙い|ねらい|aim, target, objective
 普段|ふだん|normally, usually
 かける#span|かける|to span, to build (e.g. a bridge)
+山中|さんちゅう|in the mountains
+敵影|てきえい|sign of the enemy, enemy presence
+発見|はっけん|discovery
+現れる|あらわれる|to appear
+耳に入る|みみにはいる|to reach one's ears, to hear
+判断|はんだん|judgment, decision
+なさる|なさる|to do (honorific)
+囲む|かこむ|to surround
+追い詰める|おいつめる|to corner, to chase down
+じっくり|じっくり|carefully, slowly, deliberately
+いたぶる|いたぶる|to torment, to bully
+楽しむ|たのしむ|to enjoy
+面倒|めんどう|trouble, bother
+むかつく|むかつく|to be annoyed, to feel sick
+屑|くず|trash, scum, garbage
+割に|わりに|comparatively, considering
+内情|ないじょう|inside information, inner circumstances
+連中|れんちゅう|bunch, group of people (derogatory)
+生かす|いかす|to let live, to make use of
+次々|つぎつぎ|one after another
+厄介|やっかい|troublesome, bothersome
+済む|すむ|to be settled, to be finished
+甘く見る|あまくみる|to underestimate
+ほとんど|ほとんど|almost, mostly
+じゃれあう|じゃれあう|to play around together, to frolic
+情|じょう|emotion, feeling, sympathy
+移る|うつる|to move, to shift
+様#state|さま|state, appearance, the way something looks or happens
+邪魔|じゃま|hindrance, nuisance
+手筈|てはず|arrangements, plans
+とっとと|とっとと|quickly, promptly
+片付ける|かたづける|to tidy up, to finish off
+しくじる|しくじる|to fail, to blunder
+撃退|げきたい|repelling, driving back
+ぐずぐず|ぐずぐず|dawdling, dillydallying
+側|がわ|side
+以来|いらい|since, henceforth
+伸びる|のびる|to grow, to extend (intransitive)
+手入れ|ていれ|upkeep, maintenance, care
+頭|あたま|head
+丸める|まるめる|to round up, to shave (one's head)
+慣れる|なれる|to get used to
+伸ばす|のばす|to grow, to extend (transitive)
+いかが|いかが|how, how about
+座る|すわる|to sit
+よろしく|よろしく|please, best regards, (I) look forward to working with you
+再会|さいかい|reunion
+捜す|さがす|to search for (a missing person or thing)
+保護者|ほごしゃ|guardian, protector
+訪れる|おとずれる|to visit
+海岸|かいがん|coast, shore
+悪名高い|あくみょうだかい|infamous, notorious
+支配地|しはいち|controlled territory
+行く手|いくて|the road ahead, one's path
+無数|むすう|countless, innumerable
+海賊|かいぞく|pirate
+待ち受ける|まちうける|to wait for, to await
+果たして|はたして|sure enough, as expected; (in a question) really, actually
+救い出す|すくいだす|to rescue, to save
+切る|きる|to cut
+軍議|ぐんぎ|war council
+詳細|しょうさい|details
+一刻|いっこく|a moment, an instant
+不明|ふめい|unknown, unclear
+素性|すじょう|identity, background
+知れる|しれる|to become known
+次第|しだい|depending on; as soon as
+反乱軍|はんらんぐん|rebel army
+衝突|しょうとつ|collision, clash
+公開|こうかい|public disclosure, release
+辺り|あたり|vicinity, area
+先生|せんせい|teacher
+いけない|いけない|wrong, must not
+争い|あらそい|conflict, strife
+イヤ|いや|unpleasant, disliked
+二人きり|ふたりきり|just the two of them
+気づく|きづく|to notice, to realize
+切り抜ける|きりぬける|to get through, to overcome
+降りかかる|ふりかかる|to fall upon, to befall
+火の粉|ひのこ|sparks
+払う|はらう|to brush off, to pay
+愚か|おろか|foolish
+高ぶる|たかぶる|to become excited, worked up
+子供連れ|こどもづれ|accompanied by children
+逃げ切る|にげきる|to escape completely
+南|みなみ|south
+かたじけない|かたじけない|I am grateful, much obliged (archaic)
+見知らぬ|みしらぬ|unfamiliar, unknown
+もう一度|もういちど|once more
+支配者|しはいしゃ|ruler
+晴らす|はらす|to clear away, to dispel (e.g. a grudge)
+とて|とて|even, although (classical particle)
+おじさん|おじさん|uncle, middle-aged man
+おいでになる|おいでになる|to come (honorific)
+おる|おる|to be, to exist (humble/dialectal)
+押しかける|おしかける|to barge in, to crash in on
+連れて行く|つれていく|to take (someone) along
+なんでも|なんでも|anything, whatever
+司る|つかさどる|to govern, to have charge of
+母|はは|mother
+病気|びょうき|illness, sickness
+稼ぐ|かせぐ|to earn
+出稼ぎ|でかせぎ|working away from home
+大変|たいへん|tough, difficult, serious
+お母さん|おかあさん|mother (polite)
+くださる|くださる|to give (polite, from other to me)
+オーバー|おーばー|over, excessive, overdoing it
+当然|とうぜん|natural, obvious, of course
+恩人|おんじん|benefactor
+捧げる|ささげる|to devote, to offer up
+最近|さいきん|recently
+幅を利かせる|はばをきかせる|to throw one's weight around
+まったく|まったく|really, truly, completely
+いい加減|いいかげん|irresponsible, halfhearted
+政治|せいじ|politics
+近く|ちかく|nearby
+星|ほし|star
+欠片|かけら|a fragment, a piece
+隠れる|かくれる|to hide
+もうじき|もうじき|soon, shortly
+一斉に|いっせいに|all at once, simultaneously
+顔|かお|face
+目に浮かぶ|めにうかぶ|to come to mind, to picture vividly
+カチ割る|かちわる|to crack open, to smash
+下画面|しもがめん|bottom screen
+火急|かきゅう|urgent
+帝国軍|ていこくぐん|imperial army
+連合国|れんごうこく|allied nations
+奇襲|きしゅう|surprise attack
+全滅|ぜんめつ|total annihilation
+無念|むねん|regret, chagrin
+攻める|せめる|to attack
+本気|ほんき|seriousness, earnestness
+あまりに|あまりに|too, excessively
+おそらく|おそらく|probably, likely
+仕組む|しくむ|to scheme, to plot
+遠ざける|とおざける|to keep at a distance
+二分|にぶん|division into two
+我が国|わがくに|our country
+何もかも|なにもかも|everything, all and sundry
+身代わり|みがわり|substitute, stand-in, scapegoat
+辛い目|つらいめ|a painful experience
+ところで|ところで|by the way
+そんなに|そんなに|to that extent, like that
+打ちのめす|うちのめす|to knock down, to crush
+心を許す|こころをゆるす|to let one's guard down, to open up to someone
+かけがえのない|かけがえのない|irreplaceable
+悔しさ|くやしさ|frustration, chagrin
+身を震わせる|みをふるわせる|to tremble, to shake
+帰路|きろ|the way home
+関門|かんもん|barrier, checkpoint, obstacle
+立ちはだかる|たちはだかる|to stand in the way, to block
+悪逆|あくぎゃく|wicked, villainous
+占領軍|せんりょうぐん|occupying army
+本拠地|ほんきょち|stronghold, base of operations
+別名|べつめい|alternate name
+巣|す|nest, den
+最大|さいだい|greatest, maximum
+経験不足|けいけんぶそく|lack of experience
+各地|かくち|various places
+訓練所|くんれんじょ|training center
+訓練場|くんれんじょう|training ground
+少々|しょうしょう|a little, a bit
+我が軍|わがぐん|our army
+不足|ふそく|insufficiency, shortage
+通う|かよう|to commute, to attend regularly
+弟分|おとうとぶん|a younger brother figure
+足を洗う|あしをあらう|to go straight, to quit (criminal activity)
+盗っ人|ぬすっと|thief
+どうかする|どうかする|to be wrong, to be the matter
+同様|どうよう|the same, similarly
+所|ところ|place; point, aspect; in the midst of (something)
+敵方|てきがた|the enemy's side
+嫌気がさす|いやけがさす|to grow sick of, to become disgusted with
+話をつける|はなしをつける|to settle a matter, to come to an agreement
+侵攻|しんこう|invasion
+陥れる|おとしいれる|to bring down, to ruin, to entrap
+馬鹿者|ばかもの|fool, idiot
+うろたえる|うろたえる|to be flustered, to panic
+兵力|へいりょく|military strength
+弓兵隊|きゅうへいたい|archer corps
+反乱鎮圧|はんらんちんあつ|suppression of a rebellion
+不在|ふざい|absence
+呼び戻す|よびもどす|to call back, to recall
+連れて来る|つれてくる|to bring (someone) along
+故|ゆえ|because, the reason (archaic/formal)
+死守|ししゅ|defending to the death
+絶対に|ぜったいに|absolutely, under no circumstances
+近づける|ちかづける|to let approach, to bring near
+好く|すく|to like, to be fond of
+真っ平|まっぴら|by no means, absolutely unwilling
+罪に問う|つみにとう|to charge with a crime
+寝返る|ねがえる|to defect, to turn traitor
+なんとしても|なんとしても|no matter what, by all means
+避ける|さける|to avoid
+持ち場|もちば|one's post, one's station
+孫娘|まごむすめ|granddaughter
+弟子|でし|pupil, disciple
+何にしろ|なんにしろ|in any case, whatever the case
+仕方がない|しかたがない|it can't be helped
+暮らし|くらし|living, livelihood
+兄貴|あにき|big brother (also used as slang for a male superior)
+しこたま|しこたま|a huge amount (slang)
+儲ける|もうける|to profit, to make money
+いくら|いくら|how much; no matter how much
+捨てる|すてる|to abandon, to throw away
+愛|あい|love
+誤解|ごかい|misunderstanding
+どこまでも|どこまでも|anywhere, to the ends of the earth
+お供する|おともする|to accompany (humble)
+慕う|したう|to adore, to yearn for
+何で|なんで|why (casual)
+数え切れない|かぞえきれない|countless, too many to count
+どこでも|どこでも|anywhere
+冗談|じょうだん|joke
+木こり|きこり|woodcutter
+馬鹿を言う|ばかをいう|to talk nonsense
+名折れ|なおれ|disgrace, dishonor
+静か|しずか|quiet
+方位|ほうい|bearing, direction
+撃つ|うつ|to shoot, to fire
+野郎|やろう|guy, bastard (derogatory/slang)
+どさくさに紛れる|どさくさにまぎれる|to take advantage of the confusion
+油断|ゆだん|carelessness, inattention
+汚い|きたない|dirty, filthy
+注意|ちゅうい|caution, attention
+要る|いる|to need, to require
+悪|あく|evil
+やって来る|やってくる|to come along, to arrive
+繋がる|つながる|to be connected, to link
+文|ぶん|sentence, text

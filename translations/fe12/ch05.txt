@@ -1,0 +1,117 @@
+1	The astonishing truth Caeda had brought was a crushing blow to Marth's heart.
+2	Hardin was once a comrade who had fought alongside him,
+3	an irreplaceable friend with whom he had shared his heart.
+4	And yet why... would he attack Altea. What on earth did I do, to deserve this.
+5	Trembling with frustration, as Marth hurried along the road back to his homeland,
+6	the first great obstacle stood in his way.
+7	Castle Overbörn, the stronghold of the Gruenia occupation army led by the villainous General Lang.
+8	Also known by the name <Nest of Evil>.
+9	Kris, from here on, we'll be fighting against Archanea.
+10	The enemy is the kingdom with the greatest military strength on the continent... not an easy opponent.
+11	Yes, I'm prepared for it.
+12	But right now, we're still far too inexperienced. We'll need to keep growing from here...
+13	Hm. About that...
+14	Do you know? There are training grounds scattered throughout the continent.
+15	Training grounds?
+16	It'll cost a bit of money, but if you go to a training ground, you can train your fellow soldiers.
+17	For soldiers lacking in experience, it might be good to have them attend.
+18	Hey, Kris. There's something that's been on my mind.
+19	If I remember right, my little brother figure should be living around here.
+20	A little brother figure?
+21	Yeah, a thief named Rickard. I've gone straight, but it seems he's still at it, stealing.
+22	If you happen to see him, leave him to me. I'll try to talk him into going straight.
+23	......
+24	Lord Ogma, is something the matter?
+25	Ah, there's something on my mind.
+26	A former subordinate of mine... a man named Barst.
+27	Lord Barst... is it? If he was your subordinate, Lord Ogma, does that mean he's from Thabes?
+28	Yes, he was a mercenary who, like me, fought for the King of Thabes and Lady Caeda.
+29	After the previous war ended, it seems Barst had his own reasons, and he went over to Archanea.
+30	So, to the enemy's Archanean army?
+31	No, though he joined the Archanean army, it seems he grew sick of fighting and left.
+32	If you happen to meet Barst... I'll settle things with him. Leave that one to me.
+33	To think the thing we feared has become reality... it seems Archanean Emperor Hardin intended to attack our country from the very start.
+34	Considering the speed of this invasion, I can only conclude that both the Gruenia expedition and Macedon's rebellion were a trap set from the start.
+35	Archanea's army is now our enemy.
+36	From here, we'll head back to Altea. Passing through the occupation army's stronghold where Lang is...
+37	We can't let the man who brought ruin to our homeland and torments the people of Gruenia go unpunished.
+38	Commander Lang. Th-the Altean army has arrived...
+39	Fool, don't panic. They're no great military force. They're no match for us.
+40	But Lord Georges's archer corps is absent, putting down a rebellion—can we win with just ourselves?
+41	What are you saying! Call Georges back at once.
+42	And find the mercenary Navarre and bring him here.
+43	In any case, General Thracy. I'll secure the inside of the castle, so you hold this position to the death.
+44	Under no circumstances let them come near. Understood!?
+45	Captain Georges. There's an order from the commander for you to return to the castle at once.
+46	Lang, huh... I don't like that man. He treats the people like slaves.
+47	There's no way I'd want to work under a guy like that.
+48	Don't worry about his orders. Leave it be.
+49	But, Captain Georges. If you do that, you'll be held guilty of a crime.
+50	Captain!? Don't tell me you're going to defect to Altea...
+51	No, I can't do that...
+52	If I defected now, it would drag even you, my subordinates, down with me.
+53	That alone, I must avoid no matter what.
+54	Captain Georges...
+55	In any case, tell everyone. They're not to move from their posts.
+56	But if the enemy comes close on their own, tell them not to hold back, and attack.
+57	Oh, this is Prince Marth. Is my granddaughter Lena doing well?
+58	What, she's not here? I see... then this staff of Hamann's is of no use after all?
+59	If only Lena's pupil Maria were here, it could at least be used...
+60	Well, in any case, there's no point in me keeping it. If you'd like, please take it.
+61	<Obtained Hamann.>
+62	Come to think of it, I haven't seen the mercenary Samto lately.
+63	I thought maybe he'd join your group, but...
+64	He's a careless guy, but his skill is certainly solid.
+65	Oh, you from Altea, please, I beg you. Defeat General Lang.
+66	As long as that man is around, we can't live a settled life.
+67	Hey, Rickard! Are you still doing this kind of thing?
+68	Ah, big bro, it's been a while.
+69	I mean, I was planning to work with you, big bro, and rake in a ton of cash, but then you went and quit the business.
+70	No matter how much you fell for a beautiful sister, it's way too harsh to abandon me like this.
+71	Was the love between you and me, big bro, really just that?
+72	Hey! Idiot!! Don't say weird things. People will get the wrong idea if they hear you.
+73	Anyway, quit that nonsense and come with me.
+74	Yessir... got it.
+75	I'll follow you to the ends of the earth. I adore you, big bro Julian.
+76	It's been a while, Barst.
+77	O-Lord Ogma! Why are you here...
+78	War has broken out again. I'm with Prince Marth's army.
+79	Barst, lend me your strength too. I need your power.
+80	I've got nothing to do with fighting anymore... that's what I'd say to anyone else, but...
+81	You're our benefactor, Captain.
+82	I've lost count of how many times you've saved my life, Captain.
+83	Got it, Captain Ogma. Just say the word.
+84	If it's your order, I'll go anywhere!
+85	Barst! What are you doing in a place like this!?
+86	Oh, Sedgar, is it. Been a while.
+87	I ain't Sedgar! I'm Macellan!
+88	You knew, and you said it anyway, didn't you.
+89	Just kidding, my bad. Macellan, I'm sorry you came all this way, but...
+90	(If it's Sedgar, this continues straight into the line below.) I've got nothing to do with war anymore. These days I'm just a woodcutter. Don't bother with me.
+91	Don't talk nonsense. Do you know? Prince Marth is fighting again.
+92	To just leave that be would be a disgrace to us Thabes mercenaries. Am I wrong?
+93	......I just want to live quietly, that's all...
+94	But with a war like this going on, I can't even settle down to do woodcutting. Gotta end this war quick.
+95	Right! Then, Barst!
+96	Right, I'll join too. Tell Prince Marth.
+97	If they just didn't come close, they wouldn't have to die—poor fools...
+98	What fools...
+99	Bearing four-four-five... fire!!!
+100	General Lang... Altea is too strong...
+101	Listen up, boys, you ready? Let's use this chaos as cover and go raid the village!
+102	Prince, we've finally managed to subjugate Gruenia.
+103	However, it seems quite a few enemies are still lurking inside the castle. We mustn't let our guard down.
+104	Yes, I know.
+105	But if we don't do something about him... about Lang, the people of this country won't be saved.
+106	Yes, Lord Marth. I can't forgive him either.
+107	If you give the order, I'll strike him down with my own hands.
+108	But knowing Lang, there's no telling what dirty tricks he might have prepared.
+109	Kris, be extremely careful in the fighting inside the castle!
+110	Prince, we've finally managed to subjugate Gruenia.
+111	However, it seems quite a few enemies are still lurking inside the castle. We mustn't let our guard down.
+112	Yes, I know.
+113	But if we don't do something about him... about Lang, the people of this country won't be saved.
+114	Yes, Lord Marth. I can't forgive that man either.
+115	If you give the order, I'll deal with that man with my own hands.
+116	But knowing Lang, there's no telling what dirty tricks he might have prepared.
+117	Kris, be extremely careful in the fighting inside the castle!

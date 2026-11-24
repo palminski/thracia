@@ -1,0 +1,125 @@
+1	Prince Marth, having failed to reunite with Princess Minerva,
+2	in order to search for Ogma and the children of Gruenia's royal family,
+3	decided to visit Wendell, who had once been the children's guardian.
+4	But the <Holm Coast>, where Wendell was said to be,
+5	is territory controlled by the infamous Macedonian Vikings.
+6	Countless pirates lie in wait, blocking Marth and his companions' path.
+7	Will they truly be able to rescue the children safely...?
+8	Kris, there's something I want to talk about...
+9	Wait, wha—?! Wh-what happened with that hairstyle?!
+10	Sir Wrys cut my hair for me. Is something wrong with it?
+11	Ah, no, if you're happy with it then it's fine, yeah.
+12	......Well then, sh-shall we begin the war council?
+13	Yes, Lord Marth.
+14	Lord Jagen. Kris, reporting back from reconnaissance. The details are here.
+15	Hm. We must rescue Ogma and the others as quickly as possible...
+16	Hm? Who is this paladin said to be at Lord Ogma's side?
+17	Unknown. A man of unknown identity wearing a mask.
+18	Hmm... but if he's a paladin, he's likely not part of the bandits' gang.
+19	Depending on how things go, he might become an ally for us.
+20	We've put down Macedon's rebellion. But Princess Minerva, who should have been held captive by the rebel army... where has she disappeared to?
+21	If we'd managed to reunite with the princess, perhaps we wouldn't have had to clash with Lang like that...
+22	Though it's not public knowledge. Still, I wonder how Lang will act. I hope nothing bad happens...
+23	According to Lang, Lord Ogma is heading to Lord Wendell's place with Gruenia's princes in tow.
+24	We too have been pursuing in order to join up with Lord Ogma, but this is pirate territory. Be prepared as we go in.
+25	Yumina, Jubelo.
+26	This area is the territory of those infamous Macedonian Vikings.
+27	I'd rather not go near them if I can help it, but to reach the village where Lord Wendell is, we have no choice but to pass through here.
+28	Mister Ogma... I'm scared... hey, let's turn back...
+29	Jubelo! Get a grip, you're a boy, aren't you?!
+30	Besides, even you can use a fire tome at least, Jubelo, so fight!
+31	But Teacher Wendell said war is a wrong thing to do... even I hate fighting.
+32	Ugh, don't talk back. It's just the two of us now.
+33	If you don't get a grip, then I don't... know what to do either...
+34	Ah... sorry, Yumina... I'll try my best... so, don't cry anymore.
+35	Shh... this is bad... they've noticed us.
+36	There's no help for it, we'll push through all at once. Both of you, don't leave my side!
+37	I must brush off the sparks that fall upon me...
+38	How foolish...
+39	You, who are you?! A lackey of the pirates?!
+40	I am Sirius. Just a traveler...
+41	I see, forgive me. I was a bit worked up. Please excuse me.
+42	Those children...
+43	For certain reasons, I'm looking after them. Do you know something about this?
+44	No... but, you won't be able to escape fully while bringing children along.
+45	They say the Altean army has arrived if you go as far as the village to the south.
+46	Leave this to me, and you all run.
+47	I see, Prince Marth's... understood, I'm grateful. But why would you help us, strangers you've never met?
+48	I want to save the children. That's all there is to it...
+49	I see...
+50	Sirius... was it. If we manage to escape safely, I'd like to meet again sometime.
+51	I intend to kill Commander Lang, the ruler of Gruenia.
+52	To avenge a man named Lawrence...
+53	You... lend me your strength. Surely that's what you want too, isn't it?
+54	Hm... that might be interesting...
+55	But only if you're still alive. Now, hurry and go!
+56	(An old man) Oh, oh my, it's the prince of Altea himself, welcome, welcome.
+57	I heard that Lord Wendell is in this village.
+58	Yes, indeed...
+59	But yesterday, soldiers from Archanea suddenly barged in and took him away.
+60	But, Prince. Lord Wendell left behind this tome.
+61	Apparently it's one of the magics that governs the wind, or something like that... please, take it with you.
+62	<Obtained the Shaver.>
+63	Huh, isn't that Castor? What are you doing in a place like this?
+64	Ah, Lord Marth!
+65	Ugh... actually, my mother is sick, and I need money to buy medicine.
+66	But I can't earn enough in Thabes, so I've come here to work away from home.
+67	I see... that's tough... I hope your mother gets better soon.
+68	Well then, see you...
+69	.........
+70	Please wait!! My mother, she's sick... and the money...
+71	Hm? Oh, right, sorry. I have a little at least, will this do?
+72	Ugh... thank you so much, Lord Marth.
+73	To think you'd be so kind to someone like me...
+74	Castor... come on... you're overdoing it.
+75	If someone's in trouble, helping them is only natural.
+76	No, Lord Marth! You're my benefactor.
+77	I want to be of use to you too, Lord Marth. Please, take me with you.
+78	I'll devote my life to you!!
+79	Lately, mountain bandits and pirates have been throwing their weight around and causing trouble. Honestly.
+80	And that's all because the country is only doing half-hearted politics.
+81	Do you know about the staff called Rescue?
+82	They say it can call someone far away to a place nearby. If that's true, that's amazing.
+83	The Star Shard is pretty, isn't it. They say if you hold onto it, something good might happen.
+84	Heheh... our comrades hiding in the fort are about to come pouring out all at once. I can already picture the looks on their panicked faces!
+85	Please, forgive me!—though saying that won't do any good, huh...
+86	Can't be helped... I'll crack your skull open!!
+87	You'll pay for this!
+88	[Bottom screen: Urgent news concerning the princess]
+89	Lord Marth!!
+90	Caeda!? What's wrong? For you to come all the way out here...
+91	Lord Marth... Altea... has been attacked by the imperial army...
+92	We were ambushed by the allied forces of Archanea, Gra, and Aurelis—the knights were wiped out... and the castle has fallen too...
+93	Wh-what did you say!? No way... Altea...
+94	! Our homeland, to the enemy......
+95	It's regrettable... the thing we feared most has happened.
+96	Emperor Hardin must have heard Lang's story and branded us traitors.
+97	But I still can't believe it. That Hardin would attack our country...
+98	Did Hardin believe Lang's words and think that I'd truly started a rebellion in earnest?
+99	No, even so, it's much too fast for that.
+100	Without preparations, an attack couldn't come this quickly.
+101	Likely... the Gruenia expedition itself was a trap set in advance. And Macedon's rebellion too...
+102	Draw us away from Altea, split our forces in two, then attack.
+103	Hardin intended this from the very start.
+104	That's absurd! Then are you saying Hardin attacked our country without any reason?
+105	Are you saying everything was a trap he set up? I can't believe it, surely not Hardin...
+106	Lord Marth...
+107	Lady Caeda, then what happened to the others? Is Lady Elice safe?
+108	Well... Lady Elice became a decoy to let me escape...
+109	Lord Marth... I'm sorry. But I wanted to tell you this... so...
+110	Caeda... don't cry. I understand. I'm truly glad that at least you're safe.
+111	I'm the one who should apologize. For putting you all through such a painful ordeal...
+112	I will take Altea back.
+113	Even if it means having to fight Hardin, I'll be sure to take it back, no matter what!!
+114	By the way, Kris, about that hairstyle of yours...
+115	Are you going to keep that hairstyle from here on too?
+116	...Is it really that strange?
+117	If I leave it alone, it'll grow out eventually, but... maybe I should go back to my original hairstyle after all...
+118	Well, it's a matter concerning you yourself. Do as you wish.
+119	What will you do? Will you go back to your original hairstyle?
+120	《Branch - if "Yes" is selected》
+121	Yes. I feel bad for Sir Wrys, but I'll go back to the way it was after all.
+122	Hm. Indeed. That's probably for the best.
+123	《Branch - if "No" is selected》
+124	No. I'll keep this hairstyle from now on too.
+125	I-I see. Well, if that's what you wish, then that's fine too.

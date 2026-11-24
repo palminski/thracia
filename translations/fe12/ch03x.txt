@@ -1,0 +1,60 @@
+1	Lord Marth, I've spotted the shadows of enemies in the mountains. It looks as though a battle is underway.
+2	Understood. Jagen, Kris, let's hurry and prepare to sortie!
+3	It seems those assassins who once attacked Lord Marth have appeared in the mountains to the north.
+4	I've also heard rumors that they're targeting the lives of those who were our comrades in the previous War of Shadows.
+5	Lord Marth has decided to pursue the enemy. Hurry with the preparations to sortie.
+6	So we've been surrounded, have we. It's a shame, but... is this the end for me?
+7	Well now, looks like we've got them cornered. Now all that's left is to take our time tormenting them for fun...
+8	Kleine... the Altean army has arrived.
+9	Tch... what a bother. But, Aine, as annoying as it is, it looks like things turned out just like you said, didn't they?
+10	Altea doesn't abandon its own—quite a lot you know about their inner workings, for a piece of trash like you.
+11	......
+12	Our job is to kill, one by one, everyone who sided with Marth in the previous war.
+13	If we let them live, they'll keep joining up with Marth one after another. That would be a real pain.
+14	...Kleine. Are you going to do it yourself?
+15	There's no need for me to step in myself, is there? It's a matter I can leave to my underlings. Although they don't look like much of an opponent.
+16	If you underestimate Kris and the others, you'll die, Kleine.
+17	I was that person's tactician, but I hardly did anything resembling a tactician's work.
+18	Even without someone like me, Kris and the others are strong.
+19	What? Did you grow fond of them while you were toying around together?
+20	You stay right there and watch, trash. Watch closely as your beloved comrades get killed.
+21	Oh, that's right—just don't get in the way, would you?
+22	Wh-what did you say? Where did you... just come from?!
+23	Tch... this is bad... having to retreat from the likes of you... you'll pay for this...!
+24	Well then, I'm leaving the rest to you. More of my underlings will be here soon, so hurry up and finish them off.
+25	If you screw up against mere trash like them... I'll be the one who kills you, got it?
+26	Oh my, it's been a while, Sir Kris. Thank you for helping me.
+27	I can't fight, but I can use healing staves. Please let me accompany you from now on.
+28	Lord Marth, the battle has ended.
+29	Thank you, Kris.
+30	We've driven off the assassins, but we can't afford to dawdle.
+31	Right. I'm worried about Ogma too. Let's hurry to Lord Wendell!
+32	...Hmph. Seems you're better than I thought.
+33	Well, fine. There'll be plenty of chances to kill you. I'll let you live for a while.
+34	That's why I told you. The Altean army is strong...
+35	Oh, Aine. You do say annoying things, don't you? I wonder which side you're really on.
+36	You're not planning to betray Lady Eremiya, are you?
+37	...No. I couldn't do that. We can't defy Lady Eremiya.
+38	For her sake, I have to defeat Kris... I understand that much very well.
+39	In any case, it's been quite a while, Sir Kris.
+40	Yes. It's been since our knight training days, hasn't it, Sir Wrys.
+41	Indeed, you've grown even sturdier since then...
+42	...Oh? Has your hair gotten a little longer?
+43	Huh? Is that so? It's true I haven't been able to take proper care of it since leaving the country...
+44	A hairstyle like mine is easy to take care of, you know.
+45	T-true...
+46	If you'd like, shall I shave your head for you?
+47	Eh?
+48	I'm a priest, so I'm quite used to shaving heads.
+49	Don't worry. If you try it once and don't like it, you can grow your hair back and return to your original hairstyle.
+50	What do you say? Shall we try shaving your head?
+51	《Branch - if "Yes" is selected》
+52	All right, please go ahead.
+53	Understood. Let's get ready, then.
+54	...Are you truly certain?
+55	Y-yes...
+56	Then, please sit there. Now, close your eyes...
+57	《Branch - if "No" is selected》
+58	N-no, I'll hold off after all.
+59	I see. It's a bit of a shame, but that's fine too.
+60	Well then, Sir Kris, I look forward to working with you from here on.
