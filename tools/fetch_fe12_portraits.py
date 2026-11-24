@@ -46,12 +46,12 @@ NAMES = {
     "ガトー": "gotoh", "ダイス": "dice", "ホルス": "horace", "マリス": "malice",
     "エレミヤ": "eremiya", "ジェイク": "jake", "チキ": "tiki",
     "ダロス": "darros", "ベルフ": "belf", "ロベルト": "roberto",
+    "チェイニー": "xane", "ベック": "beck",
     # ダール: a one-off ch07 bandit boss (2 lines, dies calling the player
     # "murderer") - NOT the pirate Darros, who is a different character
     # (ダロス, confirmed via his wiki bio). No wiki match for ダール itself;
     # falls back to placeholder.svg like the other unresolved one-offs.
-    # チェイニー (ch11-12, a disguised-as-male girl boss) and ライデン
-    # (ch12): no wiki match found either; same fallback.
+    # ライデン (ch12): no wiki match found either; same fallback.
     # アストリア: a one-off flashback character (ch07, a loyal retainer
     # mentioned/seen only in a memory scene), no wiki match found - falls
     # back to placeholder.svg like リュッケ/ローロー/クライネ/ガイル/トラース.
