@@ -1940,3 +1940,119 @@
 ニセモノ|にせもの|a fake, an imitation
 兄弟|きょうだい|siblings, brothers
 どうでも|どうでも|(not) caring either way, whatever
+地図|ちず|map
+辛うじて|かろうじて|barely, narrowly
+砂漠|さばく|desert
+到着|とうちゃく|arrival
+聖域|せいいき|sanctuary, sacred ground
+修行|しゅぎょう|training, discipline (esp. spiritual/martial)
+自然|しぜん|nature
+宿る|やどる|to dwell, to reside (in)
+書物|しょもつ|books, documents, tome
+封じ込める|ふうじこめる|to seal in, to confine
+発する|はっする|to emit, to release, to give off
+数百年|すうひゃくねん|several hundred years
+学院|がくいん|academy, institute
+幸福|こうふく|happiness
+やがて|やがて|eventually, before long
+売買|ばいばい|buying and selling, trade
+失望|しつぼう|disappointment, despair
+姿を消す|すがたをけす|to disappear, to vanish
+大賢者|だいけんじゃ|archsage, great sage
+真|まこと|truth, the real thing
+オーラ|オーラ|Aura (a high-level magic spell)
+高位|こうい|high rank, high standing
+生み出す|うみだす|to create, to produce, to generate
+更に|さらに|furthermore, moreover
+制限|せいげん|restriction, limitation
+使用|しよう|use
+定める|さだめる|to determine, to establish, to decide
+引き継ぐ|ひきつぐ|to take over, to succeed to, to pass on
+誇り高い|ほこりたかい|proud, high-spirited
+誇り|ほこり|pride
+生存者|せいぞんしゃ|survivor
+見失う|みうしなう|to lose sight of
+幸運|こううん|good fortune, luck
+女神|めがみ|goddess
+愛する|あいする|to love
+振り切る|ふりきる|to shake off, to break free from
+土砂降り|どしゃぶり|downpour, torrential rain
+土砂|どしゃ|earth and sand, mudslide debris
+塞がる|ふさがる|to be blocked, to be closed off
+道に迷う|みちにまよう|to lose one's way
+なぜか|なぜか|for some reason
+きらう|きらう|to dislike, to hate
+運|うん|luck, fortune
+形|かたち|shape, form
+地|ち|land, ground, place
+普通|ふつう|normal, ordinary
+砂|すな|sand
+足を取られる|あしをとられる|to have one's feet caught/stuck
+軽装|けいそう|light clothing/gear, lightly equipped
+参考になる|さんこうになる|to be helpful, to be useful as a reference
+奪回|だっかい|recapture, retaking
+方法|ほうほう|method, way
+歯がゆい|はがゆい|frustrating, irritating (feeling unable to act)
+多分|たぶん|probably, perhaps
+小僧|こぞう|brat, young punk
+出来れば|できれば|if possible
+連れて帰る|つれてかえる|to bring back (a person)
+元に戻る|もとにもどる|to return to how it was, to revert
+暗黒魔法|あんこくまほう|dark magic
+傲慢|ごうまん|arrogant, haughty
+親父|おやじ|old man, father (informal)
+耳を傾ける|みみをかたむける|to listen attentively
+疎んじる|うとんじる|to shun, to treat coldly, to alienate
+手にかける|てにかける|to kill with one's own hands, to do in
+仕掛ける|しかける|to set (a trap), to rig
+生死|せいし|life and death
+狭間|はざま|gap, interval, border (between two things)
+さまよう|さまよう|to wander, to roam
+浮かべる|うかべる|to show (an expression), to well up (tears)
+祈り|いのり|prayer
+罪ほろぼし|つみほろぼし|atonement, making amends
+見つけ出す|みつけだす|to find, to discover, to track down
+異様|いよう|strange, abnormal, bizarre
+気配|けはい|sign, presence, indication
+加える|くわえる|to add, to inflict (an attack)
+敵対|てきたい|hostility, antagonism
+多少|たしょう|a little, somewhat, to some extent
+背後|はいご|behind, from the rear
+追撃部隊|ついげきぶたい|pursuit force
+身動き|みうごき|movement, moving around
+やむをえない|やむをえない|unavoidable, cannot be helped
+できるだけ|できるだけ|as much as possible
+奇妙|きみょう|strange, odd
+秘密|ひみつ|secret
+突き止める|つきとめる|to ascertain, to get to the bottom of, to pin down
+迫る|せまる|to close in, to press, to approach
+追いつく|おいつく|to catch up
+墓場|はかば|graveyard
+仇|あだ|revenge, grudge, enemy (as in 仇を討つ, to avenge)
+野心|やしん|ambition
+抱く|いだく|to hold, to harbor (a feeling)
+引き起こす|ひきおこす|to cause, to bring about
+絆|きずな|bond, tie
+断ち切る|たちきる|to cut off, to sever
+元気を出す|げんきをだす|to cheer up, to perk up
+野望|やぼう|ambition, aspiration (often negative)
+打ち砕く|うちくだく|to smash, to crush, to shatter
+心を打つ|こころをうつ|to move, to touch (emotionally)
+止めを刺す|とめをさす|to finish off, to deliver the final blow
+優しさ|やさしさ|kindness, gentleness
+わざと|わざと|intentionally, on purpose
+店|みせ|shop, store
+ソードキラー|ソードキラー|Swordslayer (a weapon effective against swords)
+威力|いりょく|power, might (of a weapon)
+発揮|はっき|display, exercise (of ability/power)
+是非|ぜひ|by all means, certainly
+ひねくれる|ひねくれる|to become twisted/warped (in personality), to be contrary
+ライバル|ライバル|rival
+おさえる|おさえる|to restrain, to hold back, to keep in check
+侵す|おかす|to invade, to violate, to encroach upon
+大地|だいち|the earth, the ground
+怒る|おこる|to get angry, to rage
+何人たりとも|なんびとたりとも|no matter who, anyone at all
+ボルガノン|ボルガノン|Bolganone (an Anima magic spell)
+知り合う|しりあう|to get acquainted, to get to know each other
+加勢|かせい|assistance, reinforcement
