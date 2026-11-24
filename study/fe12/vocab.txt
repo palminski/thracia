@@ -2531,3 +2531,148 @@
 心を痛める|こころをいためる|to be pained/grieved at heart, to be troubled
 のみならず|のみならず|not only... (but also), as well as
 急に|きゅうに|suddenly
+アジト|アジト|hideout, hideaway (criminal slang)
+あぶなっかしい|あぶなっかしい|precarious, risky-looking, unsteady
+いつ頃|いつごろ|around when, about what time
+うちに|うちに|while, before (something happens)
+うっすら|うっすら|faintly, dimly
+おとなしい|おとなしい|meek, docile, quiet
+かもしれぬ|かもしれぬ|might be, perhaps (classical negative variant of かもしれない)
+シューター|シューター|ballista (a siege weapon used by the Ballistician class)
+ショック|ショック|shock
+すぐに|すぐに|immediately, right away
+たくさん|たくさん|a lot, many
+どうせ|どうせ|anyway, in any case
+どうやって|どうやって|how, in what way
+どちら|どちら|which (one)
+ばらばら|ばらばら|scattered, in pieces
+まともに|まともに|properly, directly (often with negation)
+もう少し|もうすこし|a little more
+もったいない|もったいない|wasteful
+ものを言う|ものをいう|to speak for itself, to carry weight
+ゆうに|ゆうに|easily, by a good margin
+よくも|よくも|how dare (you)
+リーダー|リーダー|leader
+一人ぼっち|ひとりぼっち|all alone, lonesome
+上る|のぼる|to climb, to ascend
+人影|ひとかげ|a human figure, a person's silhouette
+仰せ|おおせ|a command, the words (of a superior)
+伯|はく|earl, count (a noble title)
+何しろ|なにしろ|at any rate, after all
+使い物にならない|つかいものにならない|to be useless, good for nothing
+例|れい|example, the usual
+先ほど|さきほど|a short while ago
+凍てつく|いてつく|to freeze solid
+凍死|とうし|death from freezing
+出す|だす|to put out, to send out
+勇敢|ゆうかん|brave, courageous
+動き出す|うごきだす|to start moving
+勝手に|かってに|on one's own, without permission
+危害|きがい|harm, injury
+古く|ふるく|long ago, from olden times
+可能|かのう|possible
+台座|だいざ|a pedestal, a mounting, a base
+吹雪|ふぶき|snowstorm, blizzard
+寒い|さむい|cold
+山肌|やまはだ|mountainside, mountain surface
+征服|せいふく|conquest
+息苦しい|いきぐるしい|stifling, hard to breathe
+意気|いき|spirit, morale
+慎重|しんちょう|careful, cautious
+手を打つ|てをうつ|to take action, to make a move
+手当て|てあて|medical treatment, first aid
+抵抗|ていこう|resistance
+探し歩く|さがしあるく|to go around searching for
+撃ち殺す|うちころす|to shoot dead
+散らばる|ちらばる|to be scattered
+日の目|ひのめ|sunlight, the light of day
+暗闇|くらやみ|darkness
+本能的|ほんのうてき|instinctual
+激怒|げきど|fury, rage
+片付く|かたづく|to be settled, to be cleared up
+特殊|とくしゅ|special, unique
+眼下|がんか|below one's eyes, underfoot
+砕ける|くだける|to shatter, to break into pieces
+笑う|わらう|to laugh
+至近|しきん|very close, close range
+蔑む|さげすむ|to despise, to look down on
+虫けら|むしけら|a lowly insect, vermin (derogatory)
+裏切り|うらぎり|betrayal
+複数|ふくすう|plural, multiple
+見下ろす|みおろす|to look down upon
+視界|しかい|field of vision, visibility
+解放軍|かいほうぐん|liberation army
+言う通り|いうとおり|just as (someone) says
+踏み込む|ふみこむ|to step into, to charge into
+通い詰める|かよいつめる|to go to frequently, to make a habit of visiting
+連勝|れんしょう|winning streak
+重ねる|かさねる|to pile up, to repeat
+重傷|じゅうしょう|severe injury
+長い間|ながいあいだ|a long time
+長居|ながい|overstaying, staying too long
+限界|げんかい|limit
+雪|ゆき|snow
+今さら|いまさら|at this late stage, now of all times
+はるか|はるか|far away, far off
+ある日|あるひ|one day
+おじいちゃま|おじいちゃま|grandpa (affectionate/honorific)
+さぞ|さぞ|surely, no doubt
+そのたびに|そのたびに|each time, every time
+ついて来る|ついてくる|to follow along, to come along
+つまらない|つまらない|boring, dull, trivial
+まつわる|まつわる|to be related to, to be associated with
+悪しき|あしき|wicked, evil (archaic/literary form of 悪い)
+愛し合う|あいしあう|to love each other
+応える|こたえる|to respond to, to meet (expectations/trust)
+怨念|おんねん|grudge, deep resentment
+勧める|すすめる|to recommend, to urge, to advise
+企む|くわだてる|to plot, to scheme
+記憶|きおく|memory
+気がする|きがする|to have a feeling, to feel like
+行使|こうし|exercise (of power/authority), use
+掟|おきて|law, rule, decree
+血を引く|ちをひく|to be descended from, to inherit the blood of
+肉体|にくたい|physical body, flesh
+受け入れる|うけいれる|to accept, to take in
+手にかかる|てにかかる|to rest in one's hands, to be in one's hands (idiom)
+聞こえる|きこえる|to be heard, to be audible
+場合|ばあい|case, situation
+取り込む|とりこむ|to take in, to incorporate
+蘇る|よみがえる|to be revived, to come back to life
+邪悪|じゃあく|wicked, evil
+氷竜|ひょうりゅう|ice dragon
+不可能|ふかのう|impossible
+平民|へいみん|commoner, common people
+僕|しもべ|servant, retainer
+妻|つま|wife
+目が覚める|めがさめる|to wake up, to come to (idiom)
+目を閉じる|めをとじる|to close one's eyes
+力を失う|ちからをうしなう|to lose (one's) power
+良からぬ|よからぬ|unsavory, no good, ill-intentioned (archaic negative of 良い)
+人類|じんるい|humankind, mankind
+生き続ける|いきつづける|to continue living, to live on
+正直者|しょうじきもの|an honest person
+疑う|うたがう|to doubt, to suspect
+真っ暗|まっくら|pitch dark
+髪飾り|かみかざり|hair ornament, hair accessory
+分かる|わかる|to understand, to know
+慰める|なぐさめる|to comfort, to console
+眼前|がんぜん|before one's eyes
+調べる|しらべる|to investigate, to check
+定め|さだめ|fate, destiny, decree
+打ち破る|うちやぶる|to defeat, to break through
+地下|ちか|underground
+頷く|うなずく|to nod; (potential form うなずける) to find convincing, to make sense
+衝撃|しょうげき|shock, impact
+完成|かんせい|completion
+何度も|なんども|many times, over and over
+夢|ゆめ|dream
+叫ぶ|さけぶ|to shout, to scream
+神竜王|しんりゅうおう|Divine Dragon King (title)
+親心|おやごころ|a parent's heart, parental love/concern
+数百|すうひゃく|several hundred
+数千|すうせん|several thousand
+滅する|めっする|to destroy, to annihilate (transitive)
+込み上げる|こみあげる|to well up, to surge up (of emotion)
+情が移る|じょうがうつる|to grow attached to, to become fond of (over time)
+目覚める|めざめる|to wake up, to awaken
