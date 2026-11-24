@@ -1941,3 +1941,302 @@
 ニセモノ（にせもの）	a fake, an imitation
 兄弟（きょうだい）	siblings, brothers
 どうでも	(not) caring either way, whatever
+地図（ちず）	map
+辛うじて（かろうじて）	barely, narrowly
+砂漠（さばく）	desert
+到着（とうちゃく）	arrival
+聖域（せいいき）	sanctuary, sacred ground
+修行（しゅぎょう）	training, discipline (esp. spiritual/martial)
+自然（しぜん）	nature
+宿る（やどる）	to dwell, to reside (in)
+書物（しょもつ）	books, documents, tome
+封じ込める（ふうじこめる）	to seal in, to confine
+発する（はっする）	to emit, to release, to give off
+数百年（すうひゃくねん）	several hundred years
+学院（がくいん）	academy, institute
+幸福（こうふく）	happiness
+やがて	eventually, before long
+売買（ばいばい）	buying and selling, trade
+失望（しつぼう）	disappointment, despair
+姿を消す（すがたをけす）	to disappear, to vanish
+大賢者（だいけんじゃ）	archsage, great sage
+真（まこと）	truth, the real thing
+オーラ	Aura (a high-level magic spell)
+高位（こうい）	high rank, high standing
+生み出す（うみだす）	to create, to produce, to generate
+更に（さらに）	furthermore, moreover
+制限（せいげん）	restriction, limitation
+使用（しよう）	use
+定める（さだめる）	to determine, to establish, to decide
+引き継ぐ（ひきつぐ）	to take over, to succeed to, to pass on
+誇り高い（ほこりたかい）	proud, high-spirited
+誇り（ほこり）	pride
+生存者（せいぞんしゃ）	survivor
+見失う（みうしなう）	to lose sight of
+幸運（こううん）	good fortune, luck
+女神（めがみ）	goddess
+愛する（あいする）	to love
+振り切る（ふりきる）	to shake off, to break free from
+土砂降り（どしゃぶり）	downpour, torrential rain
+土砂（どしゃ）	earth and sand, mudslide debris
+塞がる（ふさがる）	to be blocked, to be closed off
+道に迷う（みちにまよう）	to lose one's way
+なぜか	for some reason
+きらう	to dislike, to hate
+運（うん）	luck, fortune
+形（かたち）	shape, form
+地（ち）	land, ground, place
+普通（ふつう）	normal, ordinary
+砂（すな）	sand
+足を取られる（あしをとられる）	to have one's feet caught/stuck
+軽装（けいそう）	light clothing/gear, lightly equipped
+参考になる（さんこうになる）	to be helpful, to be useful as a reference
+奪回（だっかい）	recapture, retaking
+方法（ほうほう）	method, way
+歯がゆい（はがゆい）	frustrating, irritating (feeling unable to act)
+多分（たぶん）	probably, perhaps
+小僧（こぞう）	brat, young punk
+出来れば（できれば）	if possible
+連れて帰る（つれてかえる）	to bring back (a person)
+元に戻る（もとにもどる）	to return to how it was, to revert
+暗黒魔法（あんこくまほう）	dark magic
+傲慢（ごうまん）	arrogant, haughty
+親父（おやじ）	old man, father (informal)
+耳を傾ける（みみをかたむける）	to listen attentively
+疎んじる（うとんじる）	to shun, to treat coldly, to alienate
+手にかける（てにかける）	to kill with one's own hands, to do in
+仕掛ける（しかける）	to set (a trap), to rig
+生死（せいし）	life and death
+狭間（はざま）	gap, interval, border (between two things)
+さまよう	to wander, to roam
+浮かべる（うかべる）	to show (an expression), to well up (tears)
+祈り（いのり）	prayer
+罪ほろぼし（つみほろぼし）	atonement, making amends
+見つけ出す（みつけだす）	to find, to discover, to track down
+異様（いよう）	strange, abnormal, bizarre
+気配（けはい）	sign, presence, indication
+加える（くわえる）	to add, to inflict (an attack)
+敵対（てきたい）	hostility, antagonism
+多少（たしょう）	a little, somewhat, to some extent
+背後（はいご）	behind, from the rear
+追撃部隊（ついげきぶたい）	pursuit force
+身動き（みうごき）	movement, moving around
+やむをえない	unavoidable, cannot be helped
+できるだけ	as much as possible
+奇妙（きみょう）	strange, odd
+秘密（ひみつ）	secret
+突き止める（つきとめる）	to ascertain, to get to the bottom of, to pin down
+迫る（せまる）	to close in, to press, to approach
+追いつく（おいつく）	to catch up
+墓場（はかば）	graveyard
+仇（あだ）	revenge, grudge, enemy (as in 仇を討つ, to avenge)
+野心（やしん）	ambition
+抱く（いだく）	to hold, to harbor (a feeling)
+引き起こす（ひきおこす）	to cause, to bring about
+絆（きずな）	bond, tie
+断ち切る（たちきる）	to cut off, to sever
+元気を出す（げんきをだす）	to cheer up, to perk up
+野望（やぼう）	ambition, aspiration (often negative)
+打ち砕く（うちくだく）	to smash, to crush, to shatter
+心を打つ（こころをうつ）	to move, to touch (emotionally)
+止めを刺す（とめをさす）	to finish off, to deliver the final blow
+優しさ（やさしさ）	kindness, gentleness
+わざと	intentionally, on purpose
+店（みせ）	shop, store
+ソードキラー	Swordslayer (a weapon effective against swords)
+威力（いりょく）	power, might (of a weapon)
+発揮（はっき）	display, exercise (of ability/power)
+是非（ぜひ）	by all means, certainly
+ひねくれる	to become twisted/warped (in personality), to be contrary
+ライバル	rival
+おさえる	to restrain, to hold back, to keep in check
+侵す（おかす）	to invade, to violate, to encroach upon
+大地（だいち）	the earth, the ground
+怒る（おこる）	to get angry, to rage
+何人たりとも（なんびとたりとも）	no matter who, anyone at all
+ボルガノン	Bolganone (an Anima magic spell)
+知り合う（しりあう）	to get acquainted, to get to know each other
+加勢（かせい）	assistance, reinforcement
+少女（しょうじょ）	girl, young girl
+立ち寄る（たちよる）	to stop by, to drop in
+祭る（まつる）	to enshrine, to deify
+巣窟（そうくつ）	den, lair, hideout
+成り果てる（なりはてる）	to end up as, to be reduced to
+貴重（きちょう）	precious, valuable
+財宝（ざいほう）	treasure, riches
+大橋（おおはし）	big bridge
+踊り子（おどりこ）	dancer, dancing girl
+迷い込む（まよいこむ）	to wander into, to stray into
+悩む（なやむ）	to worry, to be troubled
+伝わる（つたわる）	to be conveyed, to come through
+暖かい（あたたかい）	warm
+励ます（はげます）	to encourage, to cheer up
+めぐる	to concern, to revolve around (a topic)
+火蓋を切る（ひぶたをきる）	to open fire, to commence (a battle)
+欠ける（かける）	to be lacking, to be missing
+年（とし）	age, years
+引きつける（ひきつける）	to attract, to draw in
+魅力（みりょく）	charm, appeal
+異才（いさい）	unusual talent, extraordinary genius
+見通す（みとおす）	to see through, to foresee
+くじける	to be discouraged, to lose heart
+北西（ほくせい）	northwest
+手を出す（てをだす）	to lay a hand on, to meddle with
+宝剣（ほうけん）	treasured sword, sacred sword
+強者（きょうしゃ）	a strong one, a mighty warrior
+真面目（まじめ）	serious, earnest
+忠誠心（ちゅうせいしん）	loyalty, devotion
+あくまで	to the last, persistently, strictly (speaking)
+万が一（まんがいち）	by any chance, in the unlikely event
+容赦（ようしゃ）	mercy, leniency
+少なくとも（すくなくとも）	at least
+出来る（できる）	to be able to, to be done
+さらす	to expose, to subject to
+申し出る（もうしでる）	to propose, to offer
+滅ぶ（ほろぶ）	to perish, to be destroyed
+割れる（われる）	to break, to crack
+気が変わる（きがかわる）	to change one's mind
+踊る（おどる）	to dance
+一座（いちざ）	a troupe, a company (of performers)
+はぐれる	to stray from, to get separated from (a group)
+服装（ふくそう）	clothing, attire
+いまどき	nowadays, these days
+おしゃべり	chatting, chitchat
+一角（いっかく）	a corner, a section
+切り崩す（きりくずす）	to cut through, to break down
+ついてくる	to follow along, to come along
+ごめんなさい	I'm sorry
+火竜（かりゅう）	fire dragon
+揃い（ぞろい）	a complete set, all of a kind (as in 強者ぞろい)
+祟り（たたり）	curse, divine punishment
+古い（ふるい）	old
+建物（たてもの）	building
+盗む（ぬすむ）	to steal
+持ち歩く（もちあるく）	to carry around
+疲れる（つかれる）	to get tired
+湧く（わく）	to well up, to gush forth
+噂（うわさ）	rumor
+人殺し（ひとごろし）	murder, murderer
+荒らす（あらす）	to ravage, to ransack
+守護神（しゅごしん）	guardian god, patron deity
+怒り（いかり）	anger, wrath
+神話（しんわ）	myth, legend
+千年（せんねん）	a thousand years
+村々（むらむら）	villages
+魔物（まもの）	demon, monster
+押し寄せる（おしよせる）	to surge in, to swarm
+絶滅（ぜつめつ）	extinction
+寸前（すんぜん）	on the verge of, just before
+聞き入れる（ききいれる）	to grant, to listen to and accept
+巨大（きょだい）	huge, gigantic
+地上（ちじょう）	on the ground, on earth
+右手（みぎて）	right hand
+左手（ひだりて）	left hand
+宝玉（ほうぎょく）	jewel, precious gem
+埋め込む（うめこむ）	to embed, to set into
+討ち取る（うちとる）	to slay, to capture (in battle)
+天界（てんかい）	the heavens, the celestial realm
+去る（さる）	to leave, to depart
+化身（けしん）	incarnation, embodiment
+制圧する（せいあつする）	to suppress, to bring under control
+取れる（とれる）	to be obtainable; to come off
+遅れる（おくれる）	to fall behind, to be late
+上前をはねる（うわまえをはねる）	to skim off the top, to take an illicit cut
+さわらぬ神に祟りなし（さわらぬかみにたたりなし）	"leave well enough alone" (lit.: touch not the god and court no curse)
+泣く子も黙る（なくこもだまる）	so fearsome as to silence a crying child
+そこらじゅう	all over the place, everywhere
+ばちあたり	blasphemous, deserving of divine punishment
+みるみる	rapidly, before one's eyes
+世も末（よもすえ）	"the end of the world" (idiom of exasperation)
+疎い（うとい）	unfamiliar with, poorly informed about
+風邪（かぜ）	a cold (illness)
+召す（めす）	to catch (a cold) (honorific, as in お風邪を召す)
+帽子（ぼうし）	hat
+試し（ためし）	a trial, a test (as in ためしに, "as a trial")
+着ける（つける）	to put on, to wear
+いえいえ	no no (not at all)
+丈夫（じょうぶ）	sturdy, robust, healthy
+遣わす（つかわす）	to send, to dispatch (archaic/humble)
+中央（ちゅうおう）	center, middle
+束の間（つかのま）	a brief moment, the briefest time
+取り返す（とりかえす）	to take back, to retrieve
+追撃（ついげき）	pursuit (in battle)
+たどり着く（たどりつく）	to finally arrive at, to struggle through to
+絶体絶命（ぜったいぜつめい）	a desperate situation, in dire peril
+危機（きき）	crisis
+こじらせる	to let (an illness) worsen, to aggravate
+海風（うみかぜ）	sea breeze, sea wind
+親しい（したしい）	close, intimate (of a relationship)
+補佐（ほさ）	assistance, aide
+敵軍（てきぐん）	enemy army
+脱する（だっする）	to escape from, to get out of
+戦況（せんきょう）	the state of battle, the military situation
+撃破する（げきはする）	to defeat, to crush
+手出し（てだし）	meddling, interference (as in 手出しができない)
+船（ふね）	ship, boat
+対岸（たいがん）	the opposite shore
+急がせる（いそがせる）	to make (someone) hurry
+追いつめる（おいつめる）	to corner, to drive into a corner
+あがき	a struggle, a floundering effort (as in 無駄なあがき)
+座興（ざきょう）	amusement, a bit of fun (as entertainment)
+歯向かう（はむかう）	to defy, to rise up against
+汚らわしい（けがらわしい）	filthy, disgusting
+間違う（まちがう）	to be mistaken, to be wrong
+遊び（あそび）	play, a game
+始末する（しまつする）	to deal with, to finish off
+支配する（しはいする）	to rule, to control, to dominate
+無駄（むだ）	futile, useless
+惜しい（おしい）	precious, regrettable to lose
+長生き（ながいき）	long life, longevity
+幻滅（げんめつ）	disillusionment
+一人残らず（ひとりのこらず）	without a single exception, every last one
+反乱兵（はんらんへい）	rebel soldier
+わざわざ	expressly, especially (going out of one's way to do something)
+何人（なんびと）	anyone, any person (archaic)
+傷（きず）	a wound, a scratch
+闇（やみ）	darkness
+上がる（あがる）	to rise, to improve
+名手（めいしゅ）	an expert, a master (of a skill)
+上達（じょうたつ）	improvement (of a skill)
+反抗（はんこう）	resistance, defiance
+処刑（しょけい）	execution
+集まり（あつまり）	a gathering, a group
+引く（ひく）	to pull, to draw (a bow)
+下がる（さがる）	to step back, to withdraw
+過ち（あやまち）	a mistake, a fault
+犯す（おかす）	to commit (a crime/error)
+しんがり	the rear guard
+存知（ぞんじ）	knowing (honorific form, as in ご存知)
+落ち合う（おちあう）	to meet up, to rendezvous
+結構（けっこう）	fine, satisfactory, quite good
+ごろつき	a thug, a hoodlum
+有無を言わさず（ゆうむをいわさず）	without allowing argument, without question
+息の根を止める（いきのねをとめる）	to finish off, to put an end to (lit.: to stop the breath)
+神の国（かみのくに）	the land of the gods
+火竜石（かりゅうせき）	Firestone (relic associated with the Fire Dragon/Manakete transformation)
+氷（こおり）	ice
+頼み（たのみ）	a request, a favor
+働き（はたらき）	work, effort, performance
+はっくしょん	achoo! (sneeze)
+光り輝く（ひかりかがやく）	to shine brilliantly, to gleam
+取り囲む（とりかこむ）	to surround, to encircle
+尋ねる（たずねる）	to ask, to inquire
+時に（ときに）	by the way, incidentally
+殺し尽くす（ころしつくす）	to kill off completely, to annihilate
+洞窟（どうくつ）	cave, cavern
+申し出（もうしで）	a proposal, an offer, a request
+踊り（おどり）	a dance, dancing
+追い払う（おいはらう）	to drive away, to chase off
+防衛（ぼうえい）	defense
+古（いにしえ）	antiquity, times of old
+いつまで	until when, how long
+目の前（めのまえ）	right in front of one's eyes, close at hand
+海峡（かいきょう）	strait, channel (of water)
+いただく	to receive, to be given (humble)
+とりあえず	for now, first of all
+思わず（おもわず）	unintentionally, before one knows it, in spite of oneself
+竜（りゅう）	dragon
+こんにちは	hello, good afternoon
+他国（たこく）	another country, a foreign nation
+未だ（いまだ）	still, as yet, not yet
+追手（おいて）	pursuers
