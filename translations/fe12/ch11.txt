@@ -1,0 +1,145 @@
+1	In search of the Lightsphere, Marth's army set their sights on the Tower of Thabes.
+2	The ancient city of Thabes, buried in sand. And buried along with it, priceless treasures.
+3	The legend of the lost city of Thabes drew many men here, luring them into this desert.
+4	But in the end... not a single one of them returned.
+5	The sages say... do not approach the Desert of Death, Mamorthod.
+6	It is a cursed city shrouded in darkness.
+7	Huh...?
+8	W-who's there?
+9	It's Kris, Lord Marth.
+10	Oh, it's you... You startled me, suddenly wearing a mask like that...
+11	Does it look strange?
+12	Hmm... it's, well, a little strange. Are you going to fight dressed like that?
+13	Yes.
+14	I-I see.
+15	Lord Merric, do you know anything about Anri's Way?
+16	I don't know the details, but I hear it's a land ruled by mighty dragons and savage tribes.
+17	Among them, the wyverns that fly through the sky are said to be especially dangerous foes.
+18	Wyverns... do they have a weakness?
+19	Yes. A wyvern's weakness is wind magic, like Excalibur, and bows.
+20	It'd be best if several of us, myself included, come prepared for them.
+21	I see... thank you, Lord Merric.
+22	Kris, listen. While I was scouting the desert just now...
+23	I saw someone who might be a comrade from the last war.
+24	He was too far off for me to be sure, but I'm fairly certain that was Jake.
+25	Jake?
+26	Yes. Jake was a former Grust chariot soldier, and he has a sweetheart named Anna.
+27	The two of them were very close, and Jake always pushed himself hard for Anna's sake.
+28	《Flashback》
+29	Got it. For Anna's sake, I'll steel myself too. Anna, just you watch me shine!!
+30	《End flashback》
+31	Kris, I'll try talking to Jake myself. He might just fight alongside us again.
+32	We have departed Khadein, and from here we take on Anri's Way.
+33	You remember what Lord Gotoh told us, yes?
+34	Saving Hardin from the Darksphere's grip will also lead to the reclaiming of our homeland.
+35	If we can reach the Ice Dragon Temple that awaits at the end of Anri's Way, we will obtain the Lightsphere,
+36	...and be able to stand against the Darksphere Hardin holds.
+37	To that end, first we must cross the Desert of Death.
+38	Jagen, just where is this place...
+39	A passage from Anri's Saga speaks of it thus:
+40	"That which bars the way. First, there is the Desert of Death."
+41	"A scorching sun, raging sandstorms, savage desert tribes, and swarms of wyverns darkening the sky."
+42	"Gazing up at the phantom city, impossibly far off, we could only stand frozen in place..."
+43	So Anri once walked this same path. And all alone, no less...
+44	Indeed. King Anri — your ancestor, Lord Marth, and the founding king of Altea —
+45	...set out in search of the divine sword Falchion, in order to save Princess Artemis.
+46	King Anri was a strong man. With my own strength, I could never cross this path alone.
+47	I'm truly grateful to everyone who offered to come with me, even to a wasteland like this.
+48	Lord Marth. That is the measure of who you are.
+49	Everyone wishes to stand with you, Lord Marth, to walk alongside you no matter how far.
+50	That is a strength you have, Lord Marth, that King Anri never had.
+51	Thank you. I don't have strength like King Anri's. But I have friends by my side.
+52	Wonderful friends, like you, Kris. That's why I can keep moving forward.
+53	Let's go, Kris.
+54	Yes, sir!
+55	Jagen, just where is this place...
+56	A passage from Anri's Saga speaks of it thus:
+57	"That which bars the way. First, there is the Desert of Death."
+58	"A scorching sun, raging sandstorms, savage desert tribes, and swarms of wyverns darkening the sky."
+59	"Gazing up at the phantom city, impossibly far off, we could only stand frozen in place..."
+60	So Anri once walked this same path. And all alone, no less...
+61	Indeed. King Anri — your ancestor, Lord Marth, and the founding king of Altea —
+62	...set out in search of the divine sword Falchion, in order to save Princess Artemis.
+63	King Anri was a strong man. With my own strength, I could never cross this path alone.
+64	I'm truly grateful to everyone who offered to come with me, even to a wasteland like this.
+65	It's because you are you, Lord Marth, that everyone wants to follow you.
+66	Everyone wishes to stand with you, Lord Marth, to walk alongside you no matter how far.
+67	I think it's precisely because of your kind nature, Lord Marth.
+68	Thank you. I don't have strength like King Anri's. But I have friends by my side.
+69	Wonderful friends, like you, Kris. That's why I can keep moving forward.
+70	Let's go, Kris.
+71	Yes.
+72	Whoa!? Wh-what, are you with those savages?
+73	Anna... I'm sorry...
+74	Jake! Why are you here, of all places...?
+75	Caeda, long time no see. I came here to see my beloved Anna.
+76	What? Anna lives out here?
+77	Yeah, didn't you know? Anna's running some kind of secret shop out here.
+78	Coming all the way out here to see her is a bit of a chore, but it's all for the love of Anna.
+79	What about you, Caeda? What are you doing in a desert like this?
+80	Listen, Jake. We're fighting once again for the continent's peace.
+81	So, I was hoping that like before, you might...
+82	But my Shooter's gone now.
+83	That's fine. Just having you with us is enough...
+84	Well, that's a tough one. I can't turn you down after you say that.
+85	Anna was worried about the war too. All right, I'll lend you my strength.
+86	Lord Marth, everyone has reached the tower. What shall we do now?
+87	Big brother Marth!! It's been so long. It's me, Tiki! I missed you.
+88	Huh... Tiki!? You came to meet us.
+89	I see... so Tiki, you've been with Lord Gotoh.
+90	Lord Marth, do you know this girl?
+91	Yeah. This is Tiki, a comrade from the last war. She saved us once before — she mowed down enemy dragons with incredible power.
+92	Huh!? How could such a small girl possibly...?
+93	But you've grown since I last saw you. Have you been well?
+94	Mm-hm... but I was lonely. Because big brother Marth never came to see me...
+95	I'm sorry... but it's not that I forgot about you, Tiki.
+96	Once things settled down, I was planning to invite you to Altea.
+97	Big brother Marth... I love you♥
+98	Eh...!?
+99	...as if she'd actually say something like that.
+100	Ch... Cheiney!!!
+101	Wha...!? That girl just... turned into a man?
+102	Hey, my bad, my bad. Did I give you a scare? Especially you, the new face over there.
+103	I'm Cheiney. A friend of Marth's. This transforming thing is, well, kind of my specialty.
+104	But Marth, my Tiki impression wasn't bad, huh? Loosened you up a little, didn't it?
+105	Well then, shall we get going? You want to see Gotoh, don't you?
+106	Cheiney, how is it you know Lord Gotoh?
+107	Just who exactly are you?
+108	Who knows~? Well, that doesn't really matter, does it?
+109	C'mon, don't just stand there gawking, follow me.
+110	Lord Marth, everyone has reached the tower. What shall we do now?
+111	Big brother Marth!! It's been so long. It's me, Tiki! I missed you.
+112	Huh... Tiki!? You came to meet us.
+113	I see... so Tiki, you've been with Lord Gotoh.
+114	Lord Marth, do you know this girl?
+115	Yeah. This is Tiki, a comrade from the last war. She saved us once before — she mowed down enemy dragons with incredible power.
+116	Huh!? How could such a small girl possibly...?
+117	But you've grown since I last saw you. Have you been well?
+118	Mm-hm... but I was lonely. Because big brother Marth never came to see me...
+119	I'm sorry... but it's not that I forgot about you, Tiki.
+120	Once things settled down, I was planning to invite you to Altea.
+121	Big brother Marth... I love you♥
+122	Eh...!?
+123	...as if she'd actually say something like that.
+124	Ch... Cheiney!!!
+125	Wha...!? That girl just... transformed into a man...?
+126	Hey, my bad, my bad. Did I give you a scare? Especially you, the new face over there.
+127	I'm Cheiney. A friend of Marth's. This transforming thing is, well, kind of my specialty.
+128	But Marth, my Tiki impression wasn't bad, huh? Loosened you up a little, didn't it?
+129	Well then, shall we get going? You want to see Gotoh, don't you?
+130	Cheiney, how is it you know Lord Gotoh?
+131	Just who exactly are you?
+132	Who knows~? Well, that doesn't really matter, does it?
+133	C'mon, don't just stand there gawking, follow me.
+134	Kris, so in the end you fought wearing that mask the whole time.
+135	Yes. The desert sun is harsh, so it helped shield me from it.
+136	That said, there doesn't seem to be much point in wearing it any longer.
+137	I see. So, will you take the mask off, then?
+138	《Branch — if "Yes" is chosen》
+139	Yes. I'll go back to my original look after all.
+140	Yeah, I think that's for the best.
+141	《Branch — if "No" is chosen》
+142	No. I'll keep fighting with this mask on.
+143	I-is that so...? Are you really all right with that?
+144	Yes. It won't be a problem in battle.
+145	A-alright. If that's what you've decided, then that's fine by me, yeah.

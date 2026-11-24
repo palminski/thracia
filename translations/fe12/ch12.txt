@@ -1,0 +1,108 @@
+1	Marth and the others followed after Cheiney, advancing north.
+2	Mountains rising in an unbroken chain... sheer cliffs, deep ravines...
+3	How many mountains had they crossed by now... Suddenly, a piercing heat assailed them.
+4	Molten lava flowed out like a river, roaring as it blocked their path.
+5	It was truly a terrifying sight, as if out of a nightmare.
+6	Kris, this place is known as Anri's Way, a realm beyond human habitation. Be very careful.
+7	Should you fall, the army cannot go on. For Lord Marth's sake too, you must live.
+8	Yes, sir. I understand.
+9	By the way, Lord Jagen, just what is Anri's Way...
+10	Hm. It will take a while, but let me tell you the legend of Anri.
+11	A hundred years ago... the Holy Kingdom of Archanea, which ruled this continent, was destroyed by the dragon tribes,
+12	and the people lived out miserable days as their slaves.
+13	The Archanean royal family, the people's one hope, was wiped out root and branch, and the world lay in despair.
+14	......
+15	But then, word came that in Altea — which at the time was still nothing more than one provincial town —
+16	an Archanean princess was being sheltered there.
+17	The enraged Dolhr Empire sent its forces against Altea, demanding the princess be handed over.
+18	How tyrannical...
+19	That princess... Artemis, tried to offer up her own life in order to save the people of the town.
+20	But the people of Altea protected the princess, and vowed to fight even at the cost of annihilation.
+21	...Well, let's leave it there for today. Anri's Way still has a long way to go...
+22	Anri's Way is long and harsh, but to obtain the Lightsphere we must make it all the way to the Ice Dragon Temple.
+23	To stand against Hardin's Darksphere, we absolutely need the Lightsphere... Once we have it, the liberation of our homeland will draw nearer too.
+24	That Cheiney we met earlier... he seems to know Anri's Way well. A valuable person to have for a path this treacherous.
+25	Incredible... what a place... just standing still, I feel like my body might burn up.
+26	Flame Barrel... the Graveyard of the Fire Dragon.
+27	It's where the Fire Dragon tribe, degenerated into mere beasts, wait to die.
+28	Degenerated...? What on earth do you mean?
+29	The dragon tribes are dying out.
+30	Unless they seal their true nature as dragons into a Dragonstone, they eventually lose their reason and become beasts.
+31	So that's why they became Manaketes?
+32	Cheiney, if you know something about the dragon tribes, tell me.
+33	Yeah... the dragon tribes have lived on this continent for tens of thousands of years, and built up a civilization.
+34	They had intelligence and abilities far beyond what humans could ever match.
+35	But then, suddenly, the day of their ruin came.
+36	First, children stopped being born, and then, one after another, dragons began losing their reason, turning feral, and running amok.
+37	The elders said the end of their race was drawing near. There was nothing left to be done.
+38	The only path left to them was to give up being dragons, and live as humans.
+39	The dragon tribes fell into a panic.
+40	Those who believed the elders' words sealed their draconic nature into stones and became human,
+41	but those who couldn't let go of their pride as dragons, who never managed to become human to the very end,
+42	...eventually lost their reason and became beasts.
+43	And that's what those Fire Dragons are, you're saying...
+44	Yeah, that's right. There are plenty more of them too.
+45	They're nothing but beasts now. They can never go back again...
+46	Controlled by the fire tribe that rules this valley, they've been reduced to nothing more than their livestock.
+47	Come on, Marth, let's get going.
+48	The fire tribe is bad news — if we dawdle, every last one of us will end up sacrificed to the Fire Dragons.
+49	Forgive me, this is the only way I know how to survive...
+50	A guy like me... deserves... to die...
+51	Darros! Why are you here!? I heard you'd given up piracy...
+52	Prince Marth... I'm sorry.
+53	Even after I quit being a pirate, there was nowhere for a drifter like me to go...
+54	It's shameful to admit, but here I am, back at this kind of wrongdoing.
+55	I see... Darros, you shouldn't be in a place like this. Come with us.
+56	Prince Marth... you still won't give up on someone like me...!
+57	Prince, I... this time I really will turn myself around. Let me give my life for you, Prince!
+58	Phew, looks like we've finally made it out of the Fire Dragon's valley. You all right, Marth?
+59	Yeah... somehow.
+60	Cheiney, you said there were other feral dragon tribes too — is that really true?
+61	Yeah. Besides the Fire Dragon's valley, there's the Wyvern's Valley, the Ice Dragon Temple, the Dragon's Altar...
+62	The Dragon's Altar...?
+63	It's deep in the mountains of Macedon, the graveyard of demon dragons. The Earth Dragons sleep there too.
+64	Long, long ago... a thousand years back.
+65	The Earth Dragon tribe, who held tremendous power, also eventually lost their reason and turned on humanity.
+66	Of course, there was no way humans could match them.
+67	They were nearly wiped out, driven into a corner of the continent.
+68	It was then... that Naga, king of the Divine Dragon tribe, who held the greatest power of all the dragons, began a fight to protect humankind.
+69	It was a fierce battle, but in the end Naga won, and sealed the slumbering Earth Dragons deep underground in Dolhr.
+70	And so that the seal's power would never weaken, she made the Binding Shield and left it behind at the Fane of Raman.
+71	I see... now I understand.
+72	So the guardian deity Naga, as depicted in the myths, is the king of the Divine Dragon tribe who helped humanity.
+73	But then, does that mean she's also the one who left the divine sword Falchion for humankind?
+74	Taking pity on humans, who had no way to defend themselves, Naga carved it from her own fang.
+75	She sealed it away at the Fane of Raman along with the shield, and left word with the remaining members of her tribe to watch over humanity,
+76	then put the newborn Tiki to sleep, and ended her life, one that had spanned some five thousand years.
+77	That's why Gotoh is still out there today, keeping to that promise.
+78	Huh, Cheiney...? No way!
+79	Yeah, Gotoh is of the Divine Dragon tribe.
+80	Well, so am I, for that matter...
+81	However... what heat this is. It's nothing like the desert before...
+82	Even someone with considerable stamina would find this grueling...
+83	Kris, as for you...
+84	You... look perfectly cool. Doesn't the heat bother you?
+85	I'm confident in my stamina.
+86	Lord Jagen, it seems some of our comrades are falling behind. I'll go and carry them here myself.
+87	What stamina... truly indestructible. Most reassuring indeed.
+88	Even you seem to be struggling... are you all right?
+89	Yes, I still have stamina to spare.
+90	Lord Jagen, it seems some of our comrades are falling behind. I'll go and encourage them.
+91	Very well, I'm counting on you.
+92	You seem to be staggering... are you all right?
+93	No... I'm... not all right...
+94	I suppose... using up this much stamina... m-makes me dizzy...
+95	Kris, are you all right!? Honestly, what a handful... here, hold onto me.
+96	I-I'm sorry...
+97	Forgive the sudden intrusion. I believe you are Prince Marth.
+98	And you are...?
+99	We are Belf, Roberto, and Raiden. We have come in haste, hoping to be allowed to join your ranks.
+100	We are former Sable Knights of Grust. But for reasons of our own, we have left our homeland.
+101	We have cast aside our rank as knights, and now live day to day protecting the powerless people.
+102	Former Sable Knights of Grust...
+103	But in the last war, the Sable Order of Grust was our enemy.
+104	And even so, you're saying you'll become my allies?
+105	Our captain wished only to protect the weak, beyond the bounds of nation or allegiance.
+106	We wish to be the same. Just like that man, who is no longer among us...
+107	.....................
+108	I understand. I want to believe in your resolve. Please, fight alongside us.

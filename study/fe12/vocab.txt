@@ -2239,3 +2239,291 @@
 他国|たこく|another country, a foreign nation
 未だ|いまだ|still, as yet, not yet
 追手|おいて|pursuers
+光|ひかり|light
+塔|とう|tower
+幻|まぼろし|phantom, illusion, vision
+街|まち|town, city
+ひきつける|ひきつける|to attract, to draw in
+埋もれる|うずもれる|to be buried
+一節|いっせつ|a passage, a verse
+人外|じんがい|inhuman, beyond human habitation
+仰ぎ見る|あおぎみる|to look up at, to gaze upward
+備え|そなえ|preparation, provision
+凄まじい|すさまじい|tremendous, terrific, incredible
+化ける|ばける|to transform, to disguise oneself as
+友達|ともだち|friend
+変身|へんしん|transformation
+大きい|おおきい|big, large
+太陽|たいよう|the sun
+対抗|たいこう|to oppose, to stand against; rivalry
+建国|けんこく|founding of a nation
+弱点|じゃくてん|weak point, weakness
+役立つ|やくだつ|to be useful, to be of help
+彼方|かなた|the distance, yonder
+愛しい|いとしい|dear, beloved
+戦車兵|せんしゃへい|chariot soldier
+拒む|こばむ|to refuse, to reject, to bar
+挑む|いどむ|to challenge, to take on
+断る|ことわる|to refuse, to decline
+日差し|ひざし|sunlight, sunshine
+灼熱|しゃくねつ|scorching heat
+特技|とくぎ|special skill, specialty
+砂嵐|すなあらし|sandstorm
+凶暴|きょうぼう|ferocious, violent
+祖先|そせん|ancestor
+神剣|しんけん|divine sword, holy sword
+空|そら|sky
+立ちつくす|たちつくす|to stand transfixed, to stand frozen in place
+緊張|きんちょう|tension, nervousness
+群れ|むれ|a flock, a swarm, a group
+蛮族|ばんぞく|barbarian tribe, savage tribe
+進める|すすめる|to advance, to move forward
+遥か|はるか|far, distant
+防ぐ|ふせぐ|to defend against, to prevent
+飛ぶ|とぶ|to fly
+一族|いちぞく|a clan, a family, a tribe
+体力|たいりょく|physical strength, stamina
+不死身|ふじみ|immortal, invulnerable
+人材|じんざい|a talented person, human resource
+位|くらい|rank, status
+住みつく|すみつく|to settle down, to take up residence
+万年|まんねん|ten thousand years
+向ける|むける|to point, to direct, to send (troops) against
+哀れむ|あわれむ|to pity, to take pity on
+地中|ちちゅう|underground
+地方都市|ちほうとし|a provincial city or town
+地竜|ちりゅう|Earth Dragon
+封じる|ふうじる|to seal, to seal away
+封印|ふういん|a seal, sealing
+尽きる|つきる|to run out, to be exhausted, to burn out
+山|やま|mountain
+崖|がけ|a cliff
+差し出す|さしだす|to hold out, to offer up
+悪事|あくじ|wrongdoing, an evil deed
+悪夢|あくむ|nightmare
+情景|じょうけい|a scene, a sight
+成り下がる|なりさがる|to be reduced to, to sink to (a lower status)
+戦列|せんれつ|battle line, the ranks
+文明|ぶんめい|civilization
+明るい|あかるい|bright; (idiom) knowledgeable about, familiar with
+本性|ほんしょう|one's true nature
+横暴|おうぼう|tyranny, outrageous behavior
+河|かわ|a river
+溶岩|ようがん|lava
+火|ひ|fire
+焼ける|やける|to burn; (idiom) to be a handful, troublesome
+熱さ|あつさ|heat
+熱気|ねっき|heat, hot air
+燃える|もえる|to burn, to blaze
+片隅|かたすみ|a corner, a nook
+牙|きば|a fang
+理性|りせい|reason, rationality
+生贄|いけにえ|a sacrifice, a victim
+眠らせる|ねむらせる|to put to sleep
+知らせる|しらせる|to inform, to notify
+石|いし|a stone
+神竜族|しんりゅうぞく|the Divine Dragon tribe
+祭壇|さいだん|an altar
+種|しゅ|a species, a kind
+竜族|りゅうぞく|the dragon tribe, dragonkind
+竜石|りゅうせき|a Dragonstone
+築き上げる|きずきあげる|to build up
+終える|おえる|to finish, to end
+絶望|ぜつぼう|despair
+続出|ぞくしゅつ|occurring one after another in succession
+聖王国|せいおうこく|a holy kingdom
+自信|じしん|confidence, self-assurance
+苦しい|くるしい|painful, hard, difficult
+術|すべ|a means, a way
+衰える|おとろえる|to weaken, to decline
+言いつけ|いいつけ|an instruction, an order
+谷|たに|a valley
+足|あし|foot, leg
+退化|たいか|degeneration, retrogression
+連なる|つらなる|to stretch out in a row, to form a chain
+遮る|さえぎる|to block, to obstruct
+野生化|やせいか|becoming feral, going wild
+長老|ちょうろう|an elder
+限る|かぎる|to limit, to restrict
+陥る|おちいる|to fall into (a state), to sink into
+険しい|けわしい|steep, treacherous
+面目|めんぼく|one's honor, face, reputation
+音|おと|a sound
+魔竜|まりゅう|demon dragon
+黒騎士|くろきし|black knight, Sable Knight
+及ぶ|およぶ|to reach, to extend to, to amount to
+マムクート|マムクート|Manakete (a dragon who can take human form)
+パニック|パニック|panic
+プライド|プライド|pride
+呪う|のろう|to curse
+辿り着く|たどりつく|to arrive at, to reach after a struggle
+ほぐれる|ほぐれる|to loosen, to relax
+根絶やし|ねだやし|uprooting, eradication, extermination
+知能|ちのう|intelligence
+はみ出し者|はみだしもの|an outcast, a misfit
+行き場|いきば|a place to go
+心を入れ替える|こころをいれかえる|to turn over a new leaf, to have a change of heart
+言い残す|いいのこす|to leave word, to say as one's last words
+日々|ひび|day by day, everyday
+亡き|なき|the late, deceased
+つかまる|つかまる|to hold onto, to grab onto
+見受ける|みうける|to take someone for, to judge by appearance
+びっくり|びっくり|surprised, startled
+いったい|いったい|just what, on earth, the heck (emphatic)
+ついていく|ついていく|to follow along, to go along with
+やさしい|やさしい|kind, gentle
+人柄|ひとがら|one's character, personality
+兄ちゃん|にいちゃん|big brother (informal, affectionate)
+なぎ倒す|なぎたおす|to mow down, to knock down in a sweep
+さびしい|さびしい|lonely
+飛び交う|とびかう|to fly about, to flit back and forth
+切り立つ|きりたつ|to rise steeply, to be sheer (of a cliff)
+突き刺す|つきさす|to pierce, to stab
+立てる|たてる|to make (a sound), to raise, to put up
+流れ出る|ながれでる|to flow out
+いくつ|いくつ|how many
+燃え尽きる|もえつきる|to burn out, to burn up completely
+いっぱい|いっぱい|a lot, plenty, full
+当時|とうじ|at that time, in those days
+過ぎない|すぎない|nothing more than, merely (used as 〜に過ぎない)
+道のり|みちのり|distance, the way, the journey
+残らず|のこらず|without exception, entirely, all
+たちが悪い|たちがわるい|to be nasty, to be bad news (of a person's nature)
+山奥|やまおく|deep in the mountains
+最高|さいこう|the highest, the best, supreme
+もっとも|もっとも|though, that said, mind you
+よほど|よほど|very, considerably, quite a bit
+すずしい|すずしい|cool (temperature)
+きつい|きつい|tough, harsh, severe
+ふらふら|ふらふら|unsteadily, dizzily, wobbly
+めまい|めまい|dizziness, vertigo
+比べ物にならない|くらべものにならない|to be no match, to be beyond comparison
+眠り|ねむり|sleep
+なくなる|なくなる|to disappear, to be lost, to run out
+結局|けっきょく|in the end, after all
+俺|おれ|I, me (male, informal)
+骨|ほね|bone; (idiom) a hard task, a chore
+立ち行く|たちいく|to go on, to carry on, to manage
+眠りにつく|ねむりにつく|to fall asleep, to go to sleep
+切り出す|きりだす|to cut out, to carve out; to broach (a topic)
+独立|どくりつ|independence, to be independent
+最高司祭|さいこうしさい|Supreme Priest (title of Khadein's chief priest)
+高司祭|こうしさい|senior priest
+合議|ごうぎ|council, joint discussion
+運営|うんえい|management, operation
+なす|なす|to do, to carry out, to accomplish
+加担|かたん|complicity, siding with, aiding
+主立つ|おもだつ|to be prominent, to be leading
+後事|こうじ|matters left behind, future affairs
+とてつもない|とてつもない|outrageous, tremendous, absurd
+魔力|まりょく|magic power, magical strength
+それどころか|それどころか|far from it, if anything, on the contrary
+資格|しかく|qualification, eligibility
+向く|むく|to suit, to be suited to, to face
+伝え聞く|つたえきく|to hear about (secondhand), to learn through hearsay
+互い|たがい|each other, mutual
+好む|このむ|to like, to prefer, to be fond of
+ましてや|ましてや|much less, let alone, still more so
+高め合う|たかめあう|to raise each other up, to improve one another
+とりわけ|とりわけ|especially, particularly
+なんとしたことか|なんとしたことか|what a thing (to have happened), how could this be
+親友|しんゆう|close friend, best friend
+真実|しんじつ|truth, reality
+決着|けっちゃく|conclusion, settlement (of a matter)
+くれる|くれる|to give (to me/us)
+エクスカリバー|エクスカリバー|Excalibur (a powerful wind tome)
+それなのに|それなのに|and yet, despite that
+継ぐ|つぐ|to succeed (to a position), to inherit
+嫌い|きらい|dislike, hate
+かける|かける|to devote, to put (effort/time) into, to hang
+企てる|くわだてる|to plot, to scheme, to plan (something illicit)
+引き入れる|ひきいれる|to bring in, to draw in, to lead in
+裏切り者|うらぎりもの|traitor, betrayer
+やつ|やつ|guy, fellow (informal/derogatory)
+雷撃|らいげき|lightning strike, thunderbolt
+トロン|トロン|Thoron (a high-level lightning tome)
+なんということ|なんということ|what a thing (to say/happen), good heavens (exclamation of dismay)
+憎しみ|にくしみ|hatred
+我を忘れる|われをわすれる|to lose oneself, to forget oneself (in anger/excitement)
+思いやる|おもいやる|to be considerate of, to be thoughtful of, to care about (others)
+それゆえ|それゆえ|therefore, for that reason
+後継者|こうけいしゃ|successor, heir
+逆恨み|さかうらみ|resentment felt despite being in the wrong, misdirected grudge
+何たること|なんたること|what a thing!, how outrageous (exclamation)
+見抜く|みぬく|to see through, to perceive (true nature)
+嫉妬|しっと|jealousy, envy
+妬み|ねたみ|envy, jealousy
+脅す|おどす|to threaten, to intimidate
+シスター|シスター|sister (a nun, member of a religious order)
+存在|そんざい|existence, to exist
+聖なる|せいなる|holy, sacred
+対をなす|たいをなす|to form a pair, to be paired with
+精神|せいしん|mind, spirit
+無力|むりょく|powerless, ineffective
+持ち主|もちぬし|owner, possessor, holder
+増幅|ぞうふく|amplification
+あやつ|あやつ|that guy, him (archaic/rough, = あいつ)
+やも知れぬ|やもしれぬ|might be, perhaps (literary variant of かもしれない)
+いずれにしても|いずれにしても|in any case, either way
+打ち勝つ|うちかつ|to overcome, to defeat, to triumph over
+勇気|ゆうき|courage, bravery
+全体|ぜんたい|whole, entirety
+近頃|ちかごろ|recently, these days
+一言|ひとこと|a word, a brief remark
+中心|ちゅうしん|center, core
+それでも|それでも|even so, nevertheless
+勝ち残る|かちのこる|to survive and win, to come out on top
+時に#times|ときに|at times, occasionally
+良し|よし|good, all right (archaic/exclamatory form of 良い)
+いかん|いかん|no good, won't do (= いけない)
+このまま|このまま|as it is, continuing like this, at this rate
+倒れ伏す|たおれふす|to fall down, to collapse (and lie prostrate)
+一行|いっこう|group, party, entourage (of people traveling together)
+安い|やすい|cheap, inexpensive
+金払い|かねばらい|payment, how one pays (money)
+思い切る|おもいきる|to make up one's mind, to be bold/decisive
+ゴールド|ゴールド|gold (the in-game currency)
+しみったれる|しみったれる|to be stingy, to be cheap/tightfisted
+雇い主|やといぬし|employer
+違いない|ちがいない|certainly, no doubt, must be
+かいがある|かいがある|to be worth it, to be worthwhile
+くんだり|くんだり|all the way out to (a remote/out-of-the-way place), used disparagingly
+たった今|たったいま|just now
+例の|れいの|that, the usual, the aforementioned
+古城|こじょう|old castle
+城砦|じょうさい|fortress, stronghold
+内|うち|inside, within
+進入|しんにゅう|entry, intrusion (into an area)
+三人|さんにん|three people
+しぶとい|しぶとい|tenacious, tough, stubborn (hard to defeat)
+まだまだ|まだまだ|still more, not nearly done yet
+卑劣|ひれつ|contemptible, dastardly, cowardly
+輩|やから|fellow, the likes of (derogatory group reference)
+偽者|にせもの|fake, impostor
+なんで|なんで|why, how come
+バレる|バレる|to be found out, to be exposed/discovered
+逃走|とうそう|flight, fleeing, escape
+まるで|まるで|as if, just like, entirely
+彼奴|きゃつ|that guy, that fellow (derogatory/archaic, = あいつ)
+幼子|おさなご|young child, little one
+壊す|こわす|to break, to destroy
+まま|まま|as is, the state of being, while (still)
+人形|にんぎょう|doll, puppet
+仕立て上げる|したてあげる|to turn into, to make (someone) into, to finish tailoring
+哀れ|あわれ|pitiful, pathetic
+境遇|きょうぐう|circumstances, one's lot (in life)
+場内|じょうない|inside the grounds/hall, on the premises
+舞踏会|ぶとうかい|ball, dance party
+無関係|むかんけい|unrelated, irrelevant
+かぶる|かぶる|to put on (one's head), to wear (a hat/mask)
+なんだか|なんだか|somehow, for some reason
+変わり者|かわりもの|eccentric person, oddball
+元に戻す|もとにもどす|to put back, to restore (something) to how it was
+手をかける|てをかける|to put effort/care into, to take pains over (someone/something)
+手を引く|てをひく|to withdraw, to pull out (of something), to back off
+怖気づく|おじけづく|to get cold feet, to be seized with fear
+価値|かち|value, worth
+壊れる|こわれる|to break, to be broken
+がらくた|がらくた|junk, trash, worthless things
+代わりに|かわりに|instead of, in place of
+役立たず|やくたたず|good-for-nothing, useless (person)
