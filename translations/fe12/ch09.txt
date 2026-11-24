@@ -128,12 +128,12 @@
 128	If you're going, you'd best stock up well beforehand.
 129	The Swordslayer is a sword that shows its power against mercenaries and heroes.
 130	You should definitely try to get your hands on one.
-131	The one commanding Khadein's sorcerer army is a young man named Elrean.
+131	The one commanding Khadein's sorcerer army is a young man named Arlen.
 132	He's not a bad guy, but he's got a twisted streak.
 133	He seems to hate Merric, who used to be his rival.
 134	Let's see... the only one who could probably rein him in is Lord Wendell.
 135	I will not forgive anyone who dares defile this temple! Earth, rage! Bolganone!!
-136	Elrean... was this truly for the best...?
+136	Arlen... was this truly for the best...?
 137	Prince, something seems off about the state of things inside the temple.
 138	Yes, something does indeed seem to be happening.
 139	Kris, Merric is in the temple. You got to know him during training too, didn't you?

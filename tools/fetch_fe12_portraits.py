@@ -42,7 +42,7 @@ NAMES = {
     "ウェンデル": "wendell", "サムトー": "samson", "ナバール": "navarre", "ノルン": "norne",
     "シーザ": "caesar", "ラディ": "radd",
     "ダール": "darros", "フィーナ": "phina", "バヌトゥ": "bantu",
-    "エッツェル": "etzel", "ヨーデル": "yodel", "ロジャー": "roger",
+    "エッツェル": "etzel", "ヨーデル": "yodel", "ロジャー": "roger", "エルレーン": "arlen",
     # アストリア: a one-off flashback character (ch07, a loyal retainer
     # mentioned/seen only in a memory scene), no wiki match found - falls
     # back to placeholder.svg like リュッケ/ローロー/クライネ/ガイル/トラース.
