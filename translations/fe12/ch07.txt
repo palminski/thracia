@@ -1,0 +1,176 @@
+1	[Top screen: a swordsman surrounded by bandits, with a girl] [Bottom screen: map, Rahman Temple] Having liberated Gruenia, Marth and his companions, at Wendell's request,
+2	stopped by Rahman Temple in search of the lost Orb.
+3	But the ancient temple that enshrines the god Naga had fallen into ruin amid the ceaseless wars,
+4	and had now become nothing more than a den of thieves.
+5	"They're trying to flee with the temple's precious treasures. Take them back!"
+6	"Don't go near the mercenary company guarding the Kashmir Bridge. We have no chance of winning."
+7	"It seems a dancer has wandered into the forest. Rescue her before the bandits attack her!"
+8	Orders were given to the soldiers one after another,
+9	and so a new battle over Rahman Temple began.
+10	By the way, Kris. There is something I wish to ask you.
+11	What is it, Lord Jagen?
+12	In your eyes, what kind of person do I seem to be?
+13	What kind of person... you ask?
+14	I've been thinking about how I should have handled the matter with Lang...
+15	Our homeland Altea's standing matters, but in caring so much for the country, I may have lacked compassion for people...
+16	So you've been troubled too, Lord Jagen...
+17	It's all right. Your devotion to Lord Marth comes through more than enough.
+18	You're a strict man, Lord Jagen, but a very warm one too.
+19	Is that so... heh, to be comforted by you — perhaps I really am getting old.
+20	What kind of person do I seem to you, Lord Jagen?
+21	What kind of person do I seem to you, Lord Jagen?
+22	[...the parts inside "( )" are for when the protagonist is female; the same goes for the branches below.]
+23	Hmm, let's see... one who is capable as a Palace Knight... and who has a charm that draws people in — that's (that kind of) person you are.
+24	Hmm, let's see... one who is capable as a Palace Knight...
+25	and who carries a sense of some special, singular talent — that's (that kind of) person you are.
+26	Hmm, let's see... one who is capable as a Palace Knight...
+27	and who has a kind heart — that's (that kind of) person you are.
+28	Hmm, let's see... one who is capable as a Palace Knight...
+29	and who has the wisdom to see into the future — that's (that kind of) person you are.
+30	Hmm, let's see... one who is capable as a Palace Knight...
+31	and who has a strong heart that never breaks — that's (that kind of) person you are.
+32	That's an honor.
+33	Well then, it's about time for the war council. Shall we go, Kris?
+34	Yes, Lord Jagen.
+35	Kris, about the mercenary company guarding the Kashmir Bridge to the northwest...
+36	Yes, sir.
+37	I want you to leave them alone. The mercenary captain is Astoria, Hero of Akaneia.
+38	He wields the sacred sword Mercurius and is one of the mightiest warriors on the continent.
+39	I see... so he's quite the formidable opponent.
+40	That's not the only reason I don't want to fight him. Astoria was our ally in the last war.
+41	He served Lady Nyna, a very earnest man of strong loyalty.
+42	Forgive my rudeness, but there is one thing I wish to say.
+43	I fight under your command within this allied army.
+44	But that is only for the sake of Princess Nyna of Akaneia.
+45	If you should ever use Lady Nyna's heart for your own ends... I will show no mercy.
+46	Words won't reach him. At least, not now...
+47	I'd rather not fight him if I can help it. Kris, I want you to avoid fighting him as much as possible too.
+48	Yes, understood. But if your life should ever be put in danger, my lord...
+49	I will fight. No matter how strong the opponent may be.
+50	Kris, about the mercenary company guarding the Kashmir Bridge to the northwest...
+51	Yes.
+52	I want you to leave them alone. The mercenary captain is Astoria, Hero of Akaneia.
+53	He wields the sacred sword Mercurius and is one of the mightiest warriors on the continent.
+54	So he's a formidable opponent.
+55	That's not the only reason I don't want to fight him. Astoria was our ally in the last war.
+56	He served Lady Nyna, a very earnest man of strong loyalty.
+57	Forgive my rudeness, but there is one thing I wish to say.
+58	I fight under your command within this allied army.
+59	But that is only for the sake of Princess Nyna of Akaneia.
+60	If you should ever use Lady Nyna's heart for your own ends... I will show no mercy.
+61	Words won't reach him. At least, not now...
+62	I'd rather not fight him if I can help it. Kris, I want you to avoid fighting him as much as possible too.
+63	Yes, understood. But if your life should ever be put in danger, my lord...
+64	I will do anything to protect you, Lord Marth.
+65	We liberated Gruenia and are on our way back to our homeland, but... we've ended up stopping at Rahman Temple.
+66	I believe you've heard already — it's at the request of Lord Wendell, who had been held captive by the Akaneian army.
+67	It is said that if even one of the five Orbs is lost, the world will perish,
+68	and that one of them, the Star Orb, is said to have shattered into twelve fragments...
+69	Lord Marth has agreed to help gather them.
+70	I hope there's something to be found here at Rahman Temple...
+71	Haah, haah... please... help me... the bandits... they're...
+72	.........
+73	Ah, no way! Are you... one of them too?
+74	Fine... do whatever you want with me! If you're going to kill me, then kill me!
+75	Girl... follow behind me.
+76	The Altean army is to the south of the forest. I'll take you there...
+77	Huh, you're going to help me? I thought you were one of the bandits.
+78	I was, until a moment ago. But I changed my mind.
+79	Why...?
+80	There's someone in the Altean army I want to meet. That's all...
+81	Hmm... but really, it's because I'm cute, isn't it?
+82	Well, good. I'm Phina, a dancer from Warren.
+83	They say my dancing lifts everyone's spirits. I'll show you sometime.
+84	Oh, and I got separated from my traveling troupe and wandered into this forest,
+85	and then the bandits attacked me trying to capture me... but it's all right now.
+86	You look scary, but you're actually really kind, aren't you.
+87	Although, that look of yours... your face isn't bad, but your fashion sense could use some work.
+88	And your hairstyle — that's not exactly in style these days...
+89	Enough chattering! Just don't leave my side.
+90	We're cutting through the western flank to escape. Follow me quietly if you don't want to die!!
+91	Ah... y-yes, I'm sorry...
+92	Captain Astoria, we've spotted the Altean army to the south! Shall we attack?
+93	Our duty is to defend this bridge. We are not permitted to move from this spot. Unless the enemy strikes first, that is.
+94	Yes, sir. But I hear the fort's unit is about to sortie...
+95	Those are men Hardin bought with gold. Let them do as they please. They couldn't win either way.
+96	It is we, the Akaneian mercenary company, who will strike down the Altean army.
+97	Lord Marth, be careful! A fire dragon has appeared from the western cave!
+98	The ones guarding the fort are the Astoria mercenary company — a band so fearsome they'd silence a crying child.
+99	"Let sleeping gods lie" — that's the saying, isn't it.
+100	Even the sacred Rahman Temple is nothing but an old building to those bandits.
+101	There are men wandering around everywhere carrying stolen treasure. Honestly, it's sacrilegious.
+102	Have you ever seen a dancer perform? It's really something.
+103	It brings new energy right back into a tired body.
+104	You must never go near that cave.
+105	They say a terrifying fire dragon lives in there.
+106	Skimming off a bandit's take, of all things... you people aren't even human!
+107	Murderer...
+108	My prince, we've managed to drive off the bandits, but the temple has been ransacked by them — nothing is left.
+109	The guardian god Naga must surely be furious. Truly, the world is coming to an end.
+110	Jagen, do you know the legend of Naga?
+111	Yes, a little, at least...
+112	Kris, do you know it?
+113	No, I don't know it at all.
+114	Hmm, I suppose the young wouldn't know it...
+115	Then, my prince, allow me to tell you.
+116	This was more than a thousand years ago... when there were as yet no kingdoms on this continent,
+117	and people are said to have lived scattered among small villages.
+118	One day, terrifying monsters swarmed in, and are said to have slaughtered humanity to the brink of extinction.
+119	The few who survived sought help from the gods.
+120	And the gods, hearing the people's prayers, sent down a giant warrior to the earth.
+121	In his right hand, the warrior held a gleaming, shining sword,
+122	and in his left, a shield set with five precious jewels.
+123	And after a fierce battle, he slew the monsters and departed for the heavens...
+124	That is the guardian god Naga enshrined in this temple.
+125	"That one is the god's incarnation, our guardian deity..."
+126	A gleaming sword and five precious jewels... so that's the legend of the guardian god Naga...
+127	Well then, my prince. It's about time we crossed the Kashmir Bridge.
+128	If we don't hurry, the enemy will seize control of it and we'll be unable to move.
+129	All right, let's tell the whole army. We'll cross the Kashmir Bridge in one push. Everyone, don't fall behind!
+130	Yes, sir!
+131	My prince, we've managed to drive off the bandits, but the temple has been ransacked by them — nothing is left.
+132	The guardian god Naga must surely be furious. Truly, the world is coming to an end.
+133	Jagen, do you know the legend of Naga?
+134	Yes, a little, at least...
+135	Kris, do you know it?
+136	No, I'm not familiar with myths...
+137	Hmm, I suppose the young wouldn't know it...
+138	Then, my prince, allow me to tell you.
+139	This was more than a thousand years ago... when there were as yet no kingdoms on this continent,
+140	and people are said to have lived scattered among small villages.
+141	One day, terrifying monsters swarmed in, and are said to have slaughtered humanity to the brink of extinction.
+142	The few who survived sought help from the gods.
+143	And the gods, hearing the people's prayers, sent down a giant warrior to the earth.
+144	In his right hand, the warrior held a gleaming, shining sword,
+145	and in his left, a shield set with five precious jewels.
+146	And after a fierce battle, he slew the monsters and departed for the heavens...
+147	That is the guardian god Naga enshrined in this temple.
+148	"That one is the god's incarnation, our guardian deity..."
+149	A gleaming sword and five precious jewels... so that's the legend of the guardian god Naga...
+150	Well then, my prince. It's about time we crossed the Kashmir Bridge.
+151	If we don't hurry, the enemy will seize control of it and we'll be unable to move.
+152	All right, let's tell the whole army. We'll cross the Kashmir Bridge in one push. Everyone, don't fall behind!
+153	Yes!
+154	Lord Wendell, we're about to head to the Kashmir Bridge...
+155	Ah... ah, achoo!
+156	Oh my, are you all right? Have you caught a cold?
+157	It seems so. I still have a long way to go.
+158	You shouldn't push yourself too hard — it would be best to keep warm.
+159	Oh, that's right, if you don't mind, shall I lend you one of my hats?
+160	Eh? But, are you sure that's all right?
+161	Yes, I have quite a few hats, so there's no need to hold back.
+162	If you'd like, why don't you try one on?
+163	[Branch: "Yes" is chosen]
+164	Yes, thank you very much.
+165	No, no, it's quite all right. Please do take care of yourself.
+166	What a kind man Lord Wendell is... I'd like to become like him someday.
+167	That's it. Since I'm wearing the hat anyway, let me try styling my hair after Lord Wendell's too.
+168	Maybe I can become like Lord Wendell.
+169	Yes, thank you very much.
+170	No, no, it's quite all right. Please do take care of yourself.
+171	What a kind man Lord Wendell is... if only I could become like him...
+172	Oh, that's it. Since I'm wearing the hat anyway, maybe I should try styling my hair after Lord Wendell's too.
+173	Then maybe I could become like Lord Wendell too...
+174	[Branch: "No" is chosen]
+175	No, the thought alone is enough. I'm quite sturdy as it is.
+176	I understand. But please do take care of yourself all the same.

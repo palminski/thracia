@@ -2056,3 +2056,186 @@
 ボルガノン|ボルガノン|Bolganone (an Anima magic spell)
 知り合う|しりあう|to get acquainted, to get to know each other
 加勢|かせい|assistance, reinforcement
+少女|しょうじょ|girl, young girl
+立ち寄る|たちよる|to stop by, to drop in
+祭る|まつる|to enshrine, to deify
+巣窟|そうくつ|den, lair, hideout
+成り果てる|なりはてる|to end up as, to be reduced to
+貴重|きちょう|precious, valuable
+財宝|ざいほう|treasure, riches
+大橋|おおはし|big bridge
+踊り子|おどりこ|dancer, dancing girl
+迷い込む|まよいこむ|to wander into, to stray into
+悩む|なやむ|to worry, to be troubled
+伝わる|つたわる|to be conveyed, to come through
+暖かい|あたたかい|warm
+励ます|はげます|to encourage, to cheer up
+めぐる|めぐる|to concern, to revolve around (a topic)
+火蓋を切る|ひぶたをきる|to open fire, to commence (a battle)
+欠ける|かける|to be lacking, to be missing
+年|とし|age, years
+引きつける|ひきつける|to attract, to draw in
+魅力|みりょく|charm, appeal
+異才|いさい|unusual talent, extraordinary genius
+見通す|みとおす|to see through, to foresee
+くじける|くじける|to be discouraged, to lose heart
+北西|ほくせい|northwest
+手を出す|てをだす|to lay a hand on, to meddle with
+宝剣|ほうけん|treasured sword, sacred sword
+強者|きょうしゃ|a strong one, a mighty warrior
+真面目|まじめ|serious, earnest
+忠誠心|ちゅうせいしん|loyalty, devotion
+あくまで|あくまで|to the last, persistently, strictly (speaking)
+万が一|まんがいち|by any chance, in the unlikely event
+容赦|ようしゃ|mercy, leniency
+少なくとも|すくなくとも|at least
+出来る|できる|to be able to, to be done
+さらす|さらす|to expose, to subject to
+申し出る|もうしでる|to propose, to offer
+滅ぶ|ほろぶ|to perish, to be destroyed
+割れる|われる|to break, to crack
+気が変わる|きがかわる|to change one's mind
+踊る|おどる|to dance
+一座|いちざ|a troupe, a company (of performers)
+はぐれる|はぐれる|to stray from, to get separated from (a group)
+服装|ふくそう|clothing, attire
+いまどき|いまどき|nowadays, these days
+おしゃべり|おしゃべり|chatting, chitchat
+一角|いっかく|a corner, a section
+切り崩す|きりくずす|to cut through, to break down
+ついてくる|ついてくる|to follow along, to come along
+ごめんなさい|ごめんなさい|I'm sorry
+火竜|かりゅう|fire dragon
+揃い|ぞろい|a complete set, all of a kind (as in 強者ぞろい)
+祟り|たたり|curse, divine punishment
+古い|ふるい|old
+建物|たてもの|building
+盗む|ぬすむ|to steal
+持ち歩く|もちあるく|to carry around
+疲れる|つかれる|to get tired
+湧く|わく|to well up, to gush forth
+噂|うわさ|rumor
+人殺し|ひとごろし|murder, murderer
+荒らす|あらす|to ravage, to ransack
+守護神|しゅごしん|guardian god, patron deity
+怒り|いかり|anger, wrath
+神話|しんわ|myth, legend
+千年|せんねん|a thousand years
+村々|むらむら|villages
+魔物|まもの|demon, monster
+押し寄せる|おしよせる|to surge in, to swarm
+絶滅|ぜつめつ|extinction
+寸前|すんぜん|on the verge of, just before
+聞き入れる|ききいれる|to grant, to listen to and accept
+巨大|きょだい|huge, gigantic
+地上|ちじょう|on the ground, on earth
+右手|みぎて|right hand
+左手|ひだりて|left hand
+宝玉|ほうぎょく|jewel, precious gem
+埋め込む|うめこむ|to embed, to set into
+討ち取る|うちとる|to slay, to capture (in battle)
+天界|てんかい|the heavens, the celestial realm
+去る|さる|to leave, to depart
+化身|けしん|incarnation, embodiment
+制圧する|せいあつする|to suppress, to bring under control
+取れる|とれる|to be obtainable; to come off
+遅れる|おくれる|to fall behind, to be late
+上前をはねる|うわまえをはねる|to skim off the top, to take an illicit cut
+さわらぬ神に祟りなし|さわらぬかみにたたりなし|"leave well enough alone" (lit.: touch not the god and court no curse)
+泣く子も黙る|なくこもだまる|so fearsome as to silence a crying child
+そこらじゅう|そこらじゅう|all over the place, everywhere
+ばちあたり|ばちあたり|blasphemous, deserving of divine punishment
+みるみる|みるみる|rapidly, before one's eyes
+世も末|よもすえ|"the end of the world" (idiom of exasperation)
+疎い|うとい|unfamiliar with, poorly informed about
+風邪|かぜ|a cold (illness)
+召す|めす|to catch (a cold) (honorific, as in お風邪を召す)
+帽子|ぼうし|hat
+試し|ためし|a trial, a test (as in ためしに, "as a trial")
+着ける|つける|to put on, to wear
+いえいえ|いえいえ|no no (not at all)
+丈夫|じょうぶ|sturdy, robust, healthy
+遣わす|つかわす|to send, to dispatch (archaic/humble)
+中央|ちゅうおう|center, middle
+束の間|つかのま|a brief moment, the briefest time
+取り返す|とりかえす|to take back, to retrieve
+追撃|ついげき|pursuit (in battle)
+たどり着く|たどりつく|to finally arrive at, to struggle through to
+絶体絶命|ぜったいぜつめい|a desperate situation, in dire peril
+危機|きき|crisis
+こじらせる|こじらせる|to let (an illness) worsen, to aggravate
+海風|うみかぜ|sea breeze, sea wind
+親しい|したしい|close, intimate (of a relationship)
+補佐|ほさ|assistance, aide
+敵軍|てきぐん|enemy army
+脱する|だっする|to escape from, to get out of
+戦況|せんきょう|the state of battle, the military situation
+撃破する|げきはする|to defeat, to crush
+手出し|てだし|meddling, interference (as in 手出しができない)
+船|ふね|ship, boat
+対岸|たいがん|the opposite shore
+急がせる|いそがせる|to make (someone) hurry
+追いつめる|おいつめる|to corner, to drive into a corner
+あがき|あがき|a struggle, a floundering effort (as in 無駄なあがき)
+座興|ざきょう|amusement, a bit of fun (as entertainment)
+歯向かう|はむかう|to defy, to rise up against
+汚らわしい|けがらわしい|filthy, disgusting
+間違う|まちがう|to be mistaken, to be wrong
+遊び|あそび|play, a game
+始末する|しまつする|to deal with, to finish off
+支配する|しはいする|to rule, to control, to dominate
+無駄|むだ|futile, useless
+惜しい|おしい|precious, regrettable to lose
+長生き|ながいき|long life, longevity
+幻滅|げんめつ|disillusionment
+一人残らず|ひとりのこらず|without a single exception, every last one
+反乱兵|はんらんへい|rebel soldier
+わざわざ|わざわざ|expressly, especially (going out of one's way to do something)
+何人|なんびと|anyone, any person (archaic)
+傷|きず|a wound, a scratch
+闇|やみ|darkness
+上がる|あがる|to rise, to improve
+名手|めいしゅ|an expert, a master (of a skill)
+上達|じょうたつ|improvement (of a skill)
+反抗|はんこう|resistance, defiance
+処刑|しょけい|execution
+集まり|あつまり|a gathering, a group
+引く|ひく|to pull, to draw (a bow)
+下がる|さがる|to step back, to withdraw
+過ち|あやまち|a mistake, a fault
+犯す|おかす|to commit (a crime/error)
+しんがり|しんがり|the rear guard
+存知|ぞんじ|knowing (honorific form, as in ご存知)
+落ち合う|おちあう|to meet up, to rendezvous
+結構|けっこう|fine, satisfactory, quite good
+ごろつき|ごろつき|a thug, a hoodlum
+有無を言わさず|ゆうむをいわさず|without allowing argument, without question
+息の根を止める|いきのねをとめる|to finish off, to put an end to (lit.: to stop the breath)
+神の国|かみのくに|the land of the gods
+火竜石|かりゅうせき|Firestone (relic associated with the Fire Dragon/Manakete transformation)
+氷|こおり|ice
+頼み|たのみ|a request, a favor
+働き|はたらき|work, effort, performance
+はっくしょん|はっくしょん|achoo! (sneeze)
+光り輝く|ひかりかがやく|to shine brilliantly, to gleam
+取り囲む|とりかこむ|to surround, to encircle
+尋ねる|たずねる|to ask, to inquire
+時に|ときに|by the way, incidentally
+殺し尽くす|ころしつくす|to kill off completely, to annihilate
+洞窟|どうくつ|cave, cavern
+申し出|もうしで|a proposal, an offer, a request
+踊り|おどり|a dance, dancing
+追い払う|おいはらう|to drive away, to chase off
+防衛|ぼうえい|defense
+古#times|いにしえ|antiquity, times of old
+いつまで|いつまで|until when, how long
+目の前|めのまえ|right in front of one's eyes, close at hand
+海峡|かいきょう|strait, channel (of water)
+いただく|いただく|to receive, to be given (humble)
+とりあえず|とりあえず|for now, first of all
+思わず|おもわず|unintentionally, before one knows it, in spite of oneself
+竜|りゅう|dragon
+こんにちは|こんにちは|hello, good afternoon
+他国|たこく|another country, a foreign nation
+未だ|いまだ|still, as yet, not yet
+追手|おいて|pursuers
