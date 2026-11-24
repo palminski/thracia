@@ -1,0 +1,135 @@
+1	Khadein is an independent city-state, free from the rule of any other nation.
+2	Under the Supreme Priest were several senior priests, and governance was carried out through their council.
+3	But in the recent war, the Supreme Priest Gharnef sided with Dolhr, dragging the city into the chaos of war,
+4	and Khadein suffered great damage.
+5	Having lost all of its leading senior priests, Khadein
+6	saw Wendell become the new Supreme Priest,
+7	and began down the path of reconstruction.
+8	But Wendell set out on a journey to fulfill a mission for Gotoh.
+9	And so, two young men were entrusted with matters in his stead, and remained behind in Khadein.
+10	Merric and Arlen... both excellent young men of whom great things were expected.
+11	So this is the Khadein Academy... a sanctuary for those who study sorcery.
+12	Yeah, Merric studied sorcery here too, ever since he was a child.
+13	I never had any talent for sorcery myself, but you, Kris...
+14	Your magical power is amazing, Kris. You've got a tremendous talent for sorcery, every bit a match for Merric's.
+15	Enough to study here at Khadein, you think?
+16	No, if anything, I bet they'd ask you to become a teacher here.
+17	You've got a fine talent for sorcery, Kris. I'd say you're more than qualified to study here at Khadein.
+18	Thank you very much.
+19	You... don't seem to be very good with sorcery either, Kris.
+20	True enough... I don't seem to be cut out for sorcery.
+21	Well, everyone has things they're suited to and things they aren't. You shouldn't worry about it too much.
+22	Sir Kris, I had already heard your name from Merric.
+23	I hear that before you became a knight, you spent your days training at Altea Castle.
+24	Yes. I fought alongside my fellow knights-in-training, joining our strength together.
+25	I see... together with your comrades. That is a wonderful thing.
+26	Did your comrades all go on to become Altean knights as well?
+27	......
+28	No. One of them alone became our enemy.
+29	But I... if it's at all possible, I don't want to fight him. That's how I feel.
+30	I understand... there is nothing sadder than former comrades fighting one another.
+31	I do not care for conflict. Still less for comrades who studied together, who should be raising each other up, turning against one another...
+32	Sir Kris, I too wish to put a stop to the conflict between my disciples... that is how I feel.
+33	Your disciples... do you mean Lord Merric?
+34	Among my disciples, there were once two young men of particular excellence. One was Merric, and the other was Arlen.
+35	But somehow, Arlen has come to hate Merric, and now, I'm told, they are fighting each other here in Khadein.
+36	Sir Kris, I must go to Arlen and make him stop this fight.
+37	To think even Khadein would turn against us. Lord Marth must be grieved by this...
+38	Not only Hardin's Archanean army, but now we're under attack even in Khadein, the very place we fled to — what in the world is going on?
+39	Lord Merric, a close friend of Lord Marth's, is within this Khadein temple. The truth will surely come to light once we're inside.
+40	Merric... it seems the time has come to settle this.
+41	Wait, Arlen! Why must we fight?
+42	We're comrades who trained together under Master Wendell, aren't we? Why do you hate me?
+43	I became the master's disciple before you did, and I was more powerful than you.
+44	And yet the master gave Excalibur, which should have been mine, to you instead.
+45	I believed I was the one who would succeed the master...
+46	But I never even thought about succeeding Master Wendell.
+47	I don't dislike Khadein, but once I finished my studies here, I always meant to go back to my own country.
+48	There's someone in Altea I want to protect for the rest of my life...
+49	Arlen, please! Will you lend me your strength to help take back Altea?
+50	Altea, you say?!
+51	Why should we have to help a country that betrayed the Archanean Empire and schemed to invade it?
+52	We, the Khadein sorcerer army, have sworn our loyalty to Emperor Hardin.
+53	I see... so it really is you... you're the one who's been leading the Altean army, aren't you!
+54	No!! That's a misunderstanding!
+55	Silence, traitor!! I won't be fooled again!
+56	Let's see whether your Excalibur wins, or my Thoron does — come on, fight me!
+57	I will not lose to the likes of Merric. Anyone who sides with him is my enemy. Die! Thunder magic, Thoron!!
+58	Why does everyone side with him... I'm the one... I'm the one who's superior to him...!
+59	What a terrible thing... consumed by hatred, he has lost himself...
+60	Master Wendell...
+61	Arlen! What are you doing!!
+62	Master Wendell...
+63	Do you still not understand my heart?
+64	Your power as a sorcerer is indeed superior.
+65	But you lack a heart that cares for others. That is why I did not give Excalibur to you.
+66	...A heart that cares for others...
+67	But I had decided that, when the time came, I would make you my successor.
+68	To bear a grudge over that, of all things... that would make you no different from that man Gharnef, wouldn't it?
+69	You're saying I'm the same as the Dark Pontifex Gharnef... Master! That's too much.
+70	Well, listen... Gharnef, along with Priest Miloah, was one of Lord Gotoh's finest disciples.
+71	But Lord Gotoh saw through the weakness in Gharnef's heart,
+72	and entrusted the Aura tome and Khadein to Priest Miloah instead.
+73	Driven mad with jealousy, Gharnef stole the Dark Orb from Lord Gotoh and created Mafu.
+74	As a result... his heart was seized by the Dark Orb.
+75	Jealousy and envy led him to ruin. Arlen, do you understand...?
+76	...Master...
+77	...Master! I'm sorry. I... I was wrong.
+78	Please... forgive me!
+79	Arlen, use the power you have for the sake of others. Understood?
+80	Lord Marth, the sisters who were being threatened by the enemy are all safe.
+81	I see, that's a relief. Thank you, Kris.
+82	They gave me this item to hold onto, as a token of their thanks.
+83	<Obtained a Silver Card.>
+84	Marth... can you tell who I am...?
+85	Ah, Lord Gotoh! Yes, I can tell... You're speaking to me through the power of sorcery, aren't you.
+86	Lord Gotoh. Why did Hardin change so suddenly?
+87	Hmm... it's the Dark Orb... Hardin has been seized by the Dark Orb...
+88	The Dark Orb? Just what is that?
+89	Light, stars, earth, life, darkness... in this world, there exist five sacred jewels, the Orbs.
+90	The Dark Orb is the sacred jewel that forms a pair with the Light Orb,
+91	and in battle, it dominates an opponent's mind and renders their attacks powerless.
+92	But the Dark Orb amplifies a person's anger and envy, and turns its bearer into a devil.
+93	Somewhere, Hardin obtained the Dark Orb, and... his heart was stolen away by the darkness.
+94	Why... he was united with Lady Nyna, whom he loved, and should have been happy — envy, of all things...
+95	Prince... people are not so simple a thing...
+96	In any case, the only thing that can overcome the Dark Orb Hardin holds is the Light Orb.
+97	If you wish to do something about him, then come to where I am and fetch it.
+98	Huh? Lord Gotoh, is that true!? If I have the Light Orb, I can save Hardin...?
+99	Hmm... if his heart has not been completely dominated, something might be done.
+100	Lord Gotoh! I beg you. Please lend me the Light Orb.
+101	If you come yourself, all the way here to the Ice Dragon Temple where I dwell, I will entrust the Light Orb to you.
+102	But that will not be an easy thing to do.
+103	Well, Marth. Do you have the courage to walk the path that Anri once traveled?
+104	Yes! I'll go! Please let me go!
+105	I need the Light Orb, no matter what!
+106	Kris. As the army's tactician, I have watched over your battles and the battles of the whole army up to now.
+107	And if I, having seen that, were to sum up your recent performance in battle in a single word...
+108	Splendid! That one word says it all.
+109	Your comrades help one another, fighting as one so that no one falls.
+110	At the center of it all is Lord Marth... and supporting him is you.
+111	I'm honored, Lord Jagen.
+112	Good! That would be the word for it.
+113	At times, a comrade does fall... but even so, everyone joins their strength together so that all may survive and win.
+114	At the center of it all is Lord Marth... and supporting him is you.
+115	I'm honored, Lord Jagen.
+116	No good... I have no choice but to use that word.
+117	Many of your comrades are being wounded one after another, falling where they stand... at this rate, I worry about what lies ahead.
+118	From now on, it will be important to fight in a way that watches over your comrades' safety. I'm counting on you, Kris.
+119	Yes, Lord Jagen.
+120	Hey, you, got a minute? I heard that Prince Marth's company was here, so I came looking...
+121	And you are?
+122	I'm Malice. Not a cheap mercenary, mind you. I want to ask you one thing: is Lord Marth someone who pays well?
+123	Ah, of course the payment can wait until the whole war is over. At that time...
+124	Let's see... I'd be happy to get, say, a bold 590 gold or so.
+125	Huh? That much money... Lord Marth could easily manage that...
+126	Hoo-wee! Just as rumored, that's Lord Marth for you. Totally different from all the stingy employers I've had before. Right, old man?
+127	No doubt about it. Made it worth coming all the way out to this backwater desert.
+128	I'm Dice. Take good care of the two of us.
+129	Lord Marth. A new report has just come in.
+130	It concerns the movements of those assassins... it seems that Lord Horace, who was trying to join up with us, is now in grave danger.
+131	Lord Horace...!
+132	Kris, Lord Horace is an Archanean knight who serves Lady Nyna. He was a comrade of ours.
+133	Lord Horace! I am Marth of Altea. Please, lower your weapon.
+134	...Is Lady Nyna... safe?
+135	I can't abandon Lord Horace. Jagen, Kris. Let's hurry!

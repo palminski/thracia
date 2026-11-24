@@ -1,0 +1,69 @@
+1	Lord Marth, Lord Horace should be somewhere inside this old castle.
+2	It seems the enemy has already made its way inside the fortress. Please be careful.
+3	Understood. Let's fight carefully.
+4	A report has come in that Lord Horace, a knight who was once a comrade of ours, is in grave danger.
+5	Lord Horace is an Archanean knight, but he has sworn his loyalty not to Emperor Hardin, but to Princess Nyna.
+6	It seems he will be our ally once again this time. We must be sure to rescue him.
+7	Ukiki. Horace, was it? You're a tough one. Three of my brothers have already been taken down.
+8	But my brothers... there's still more, still more, more, more, more, more. How long do you think you'll last? Ukiki.
+9	Who are you people? On whose orders did you come after me?
+10	Ukiki. Who knows? Even I don't know.
+11	Come to think of it, maybe that's kind of pitiful. You're going to be killed by me without even knowing the reason.
+12	My life is not my own. From the moment I became a knight, this life has belonged to my liege and my people.
+13	I cannot afford to lose to a contemptible cur like you.
+14	Ukiki. Then try it. We Roros are one-for-all, all-for-one.
+15	How do you beat us? You just have to defeat the real me.
+16	But can you even find the real me? Ukiki.
+17	Ukiki. It's no use no matter how many of me you beat. My brothers keep coming, still more... still more, more, more, more, more.
+18	Unless you defeat the real me, this will never end... ukiki.
+19	You must be Sir Kris, Lord Marth's royal guard. It's an honor to meet you.
+20	I am Horace, an Archanean knight who serves Lady Nyna. I was saved by Lord Marth in the previous battle.
+21	For Lady Nyna's sake, let me fight alongside you as well.
+22	Ukiki. Am I the real one? A fake? Try and guess.
+23	U... ki...... how did... you figure it... out......?
+24	Lord Marth, the remaining enemies have fled. The victory is ours.
+25	I see. Still, those were strange enemies. Almost as if they weren't even human...
+26	I've heard rumors of this. Those assassins, it's said, have had their hearts broken since they were small children,
+27	and are made into living dolls that move only according to their orders...
+28	How pitiful...
+29	Kris. I wonder if Katarina was raised under circumstances like that as well...
+30	......
+31	But there's nothing we can do about it right now. Let's press on, to the Path of Anri, where Lord Gotoh awaits.
+32	Lord Jagen, I found something strange inside the castle.
+33	It's this mask. It seems to be different from the masks those assassins wore, though...
+34	Hmm... this is the kind used for a masquerade ball.
+35	A masquerade ball?
+36	Indeed. Nobles use masks like this one to hide their own identities.
+37	It was likely used in this old castle once upon a time. It has nothing to do with the assassins.
+38	I see... still, it's a curious mask.
+39	What is it? Have you taken a fancy to trying the mask on yourself?
+40	《Branch - if "Yes" is selected》
+41	Yes. For some reason, I felt like trying it on.
+42	You're an odd one. Suit yourself, I suppose.
+43	《Branch - if "No" is selected》
+44	No, I'll put the mask back where it was.
+45	Indeed. That's probably for the best.
+46	Lady Eremiya...
+47	I must report. Roro has...
+48	I see, so he failed. And I put so much effort into that one... what a troublesome child.
+49	Lady Eremiya, the Altean army is strong. I can understand why Roro lost... I think perhaps we should withdraw.
+50	No. Crushing Altea is that person's order, after all.
+51	But...
+52	What? Aine, could it be that you're getting cold feet, I wonder?
+53	Kleine...
+54	Lady Eremiya, please leave the next one to me. I'll take care of them.
+55	My, what a good girl you are, Kleine. Would you take care of it for me?
+56	Yes, gladly, for Lady Eremiya's sake.
+57	......
+58	Lady Eremiya, what about Roro's remaining brothers...?
+59	Ah, those. Dispose of all of them.
+60	Lady Eremiya...!
+61	Now that we've lost Roro, those children can't fight anymore, can they? If that's the case, they're worth nothing anymore.
+62	Throw away broken junk.
+63	B-but Lady Eremiya... they were originally orphans just like us... together, under you...
+64	And so, what of it, I wonder?
+65	......
+66	Aine really is useless, isn't she? Lady Eremiya, please don't worry. I'll take care of it in her place.
+67	My, Kleine really is such a good girl. Quite the opposite of a certain useless girl somewhere.
+68	Oh, Lady Eremiya... I'm so happy you praised me.
+69	......
