@@ -1,0 +1,223 @@
+1	Once, there was a war called the "War of Shadows."
+2	The fierce war between the heroes led by Prince Marth and the Dolhr Empire
+3	came to an end with the demise of the Earth Dragon King, Medeus.
+4	The warriors who had gathered under the Fire Emblem returned to their respective countries,
+5	and devoted themselves to rebuilding their war-ravaged homelands.
+6	Among the nations once called the Seven Kingdoms of Archanea,
+7	Gra and Grust had already fallen.
+8	Altea, Aurelis, Macedon, and Talys bore deep scars,
+9	and even the great nation of Archanea was still in the midst of rebuilding.
+10	In that climate, with the fires of war not yet cooled, a momentous event occurred in the royal capital of Pales.
+11	Hardin, the younger brother of the Aurelis king, was wed to Princess Nyna,
+12	and became the 24th king of Archanea.
+13	Having ascended the throne, Hardin
+14	restored the nation's strength in no time, through methods that seemed almost forceful,
+15	gathering a great many soldiers and building a powerful army.
+16	He then declared the restoration of the Holy Archanean Empire, and made himself its emperor.
+17	A little over a year had passed since the war with Dolhr ended.
+18	The world seemed to pass its days peacefully.
+19	But somewhere, the gears of fate had begun to turn awry.
+20	One year after the end of the War of Shadows. The kingdom of Altea, once ravaged by war,
+21	had finally begun to regain its calm, thanks to the efforts of Prince Marth and his companions.
+22	The wedding of Prince Marth and Princess Caeda had also been announced,
+23	and the people of Altea shared in the joy of seeing the happy couple.
+24	But then... one day, with the wedding drawing near,
+25	a single decree suddenly arrived from the imperial capital, Pales.
+26	<To my dear Prince Marth of Altea,
+27	It appears that a large-scale rebellion has broken out in the kingdom of Grust, which is under Archanean occupation.
+28	I therefore wish to request your kingdom's aid in subduing Grust.
+29	The prince is to lead the full forces of Altea and sortie at once,
+30	and suppress the rebellion in Grust. - The Emperor of Archanea>
+31	To Altea, the kingdom of Archanea was like a father nation. Its orders were absolute.
+32	Reluctantly, Marth ordered the knight Cain and others to guard the homeland,
+33	and together with Jagen, the paladin Arran, and the newly-appointed young knights,
+34	set off on the expedition to Grust.
+35	Chris, we'll reach our destination soon. This will be your first battle, won't it.
+36	The battles ahead will be different from anything before. To fall on the battlefield means death.
+37	An ally we lose never comes back... that is the battlefield. Please, be as careful as you possibly can.
+38	Understood, Lord Marth.
+39	If it were possible, I'd like this war to end without you or any of our companions dying...
+40	Lord Marth...
+41	Lord Marth, the supply train is ready. Also, it seems a merchant willing to sell us weapons will be accompanying our army as well.
+42	Thanks to them, preparing for battle has become a good deal more convenient.
+43	Thank you, Jagen. Well then, let's get right to preparing for the fight.
+44	Chris, this is your first time leaving Altea's borders, isn't it.
+45	Yes. Lord Marth, did you go to Grust as well, in the last war?
+46	Yes. In the previous War of Shadows, Grust was on the enemy's side against us. But its generals and people weren't to blame.
+47	There were many honorable people among them who didn't want to fight. For instance, General Lorenz...
+48	General Lorenz fought on our side in the previous war.
+49	Lord Marth, I shall fight on your side, for the sake of my homeland's tomorrow.
+50	(^ -- a stray mark left in the source transcription; no dialogue here.)
+51	After the war, defeated Grust is now under the rule of the Kingdom of Archanea, but
+52	General Lorenz governs it with Archanea's permission.
+53	He's an excellent leader who cares for his people. With him in charge, the people of Grust can live without worry.
+54	I see. But then, why would a rebellion break out?
+55	That's what I don't understand. Just what is going on...
+56	Chris, how are the new knights doing?
+57	Sir! Everyone is full of motivation.
+58	Hm.
+59	As for the strength of this expedition... I'm but an old man now, no longer fit to fight on the front lines.
+60	You new knights, along with the paladin Arran, Dolph, and Gordin. These will be our main strength.
+61	Of them, the greatest strength will be the paladin Arran. Let me introduce him to you.
+62	Royal guard Chris, this is the first time we've spoken directly. I am Arran.
+63	I'm Chris. It's an honor to fight alongside the esteemed paladin Arran.
+64	Arran. According to reports from the field, the enemy are mere bandits. Hardly a match for a paladin like you.
+65	Of course not. But Sir Jagen, if possible, please give Chris and the other new knights a chance to prove themselves.
+66	I can grow no stronger than I already am. But these young ones are different.
+67	Through real combat, Chris and the others should surely grow strong enough to one day surpass me.
+68	...! Sir Arran...
+69	Chris, gain strength on the battlefield, and surpass me as soon as you can.
+70	It is not I who will support Altea's army's future. It is you.
+71	Sir! I will take the weight of being an Altean knight to heart.
+72	Lord Marth, General Lang, commander of the occupying army, has arrived.
+73	Ah, Lord Marth. How leisurely of you to arrive at this hour.
+74	Well, since you're here, I'll leave the matter of dealing with the rebel leader, General Lorenz, to you.
+75	What!? General Lorenz is leading the rebel army!? Why would he start a rebellion...
+76	Who knows... That's none of my concern.
+77	Lord Marth, kill Lorenz and capture the children of the Grustian royal family he's been hiding.
+78	Meanwhile, we will slaughter the families of everyone who took part in the rebellion and burn their villages to the ground.
+79	That's madness! There's no need to go that far...
+80	Wh-what do you mean, madness! You need only obey my orders and get to work!
+81	Or is Altea too planning to defy Archanea and start a rebellion of its own!?
+82	Of course not! That's not what I meant...
+83	Lord Marth, don't let it go to your head.
+84	Don't forget that with the power of our empire, we could crush you at any time!
+85	...Jagen. What in the world is going on. Did Hardin really entrust this country to a man like that...
+86	My prince, I understand how you feel. But Lorenz's rebellion is fact. First, we must deal with him somehow.
+87	Why not speak with General Lorenz yourself, my prince?
+88	I shall remain at your side and serve as your tactician.
+89	Royal guard Chris!
+90	Should Lord Marth find himself in danger on the battlefield, it falls to you to protect him. I'm counting on you.
+91	Sir! Understood.
+92	Chris, having you with me is reassuring. Let's defeat the bandits and head for General Lorenz!
+93	Sir!
+94	Lord Marth, General Lang, commander of the occupying army, has arrived.
+95	Ah, Lord Marth. How leisurely of you to arrive at this hour.
+96	Well, since you're here, I'll leave the matter of dealing with the rebel leader, General Lorenz, to you.
+97	What!? General Lorenz is leading the rebel army!? Why would he start a rebellion...
+98	Who knows... That's none of my concern.
+99	Lord Marth, kill Lorenz and capture the children of the Grustian royal family he's been hiding.
+100	Meanwhile, we will slaughter the families of everyone who took part in the rebellion and burn their villages to the ground.
+101	That's madness! There's no need to go that far...
+102	Wh-what do you mean, madness! You need only obey my orders and get to work!
+103	Or is Altea too planning to defy Archanea and start a rebellion of its own!?
+104	Of course not! That's not what I meant...
+105	Lord Marth, don't let it go to your head.
+106	Don't forget that with the power of our empire, we could crush you at any time!
+107	...Jagen. What in the world is going on. Did Hardin really entrust this country to a man like that...
+108	My prince, I understand how you feel. But Lorenz's rebellion is fact. First, we must deal with him somehow.
+109	Why not speak with General Lorenz yourself, my prince?
+110	I shall remain at your side and serve as your tactician.
+111	Well then, my prince, let us go!
+112	Oh... please, spare just this child. She's only just turned ten.
+113	Please don't worry, grandmother. We haven't come to take her away.
+114	Eh... aren't you with the Empire?
+115	No... we're not. We haven't come here to fight.
+116	If there's anything you need, please tell us. We'll leave what little food we have, too.
+117	Wait... please, take me with you too...
+118	Eh...? You... you're really ten years old?
+119	Actually, I'm already grown up... Grandma just told a lie because it'd be bad if I got taken away by soldiers.
+120	Lang's soldiers are all beasts of men. But you're different. You have such kind eyes.
+121	Please, won't you take me away from this country, to your own?
+122	Young sir, I ask this of you as well. Won't you protect this girl?
+123	If it's your wish, I'd even give her to you as a bride.
+124	This girl takes after me — she's beautiful and good-natured. She'll surely make a fine wife.
+125	Oh no, grandma, that's way too soon! Marisha doesn't know what to do with you.
+126	When the previous war ended, Lady Nyna entrusted this country to General Lorenz and permitted its self-rule.
+127	But the moment Hardin became emperor, General Lorenz was driven out and Lang's forces came in.
+128	And Lang has been taking everything away from us.
+129	Money, of course, but also food, clothing, and even our families...
+130	Ahh... if only General Camus were still here, we wouldn't have anything to fear from someone like Lang.
+131	They say General Lorenz spent time on Talys Island in his younger days.
+132	Back then, Talys wasn't yet unified, and several tribes were at war with one another.
+133	The general is said to have lent his strength to one young chieftain and helped him unite the island.
+134	Ever since, the general and that chieftain — now the king of Talys — have apparently kept up their friendship.
+135	General Lorenz took in the children from Lord Wendell and was trying to raise them here in Grust.
+136	The emperor ordered the two of them handed over, but fearing they'd be killed, the general hid the princes away.
+137	And so the general was exiled, and Commander Lang came in his place.
+138	Lang did terrible things trying to find the prince. That's why we rose up.
+139	But it's all over now. Everyone in this country is going to be killed by Lang!
+140	The king of Grust, who died of illness, had two children.
+141	Princess Yumina and Prince Yubelo, they're called — a pair of adorable thirteen-or-fourteen-year-old twins.
+142	Those children were sent to the sorcery city of Khadein by the king, who feared the Dark Pontifex Gharnef,
+143	and they say they were kept locked up as hostages in a dark room the whole time.
+144	By the time the priest Lord Wendell rescued them, they were apparently on the verge of death.
+145	That's why the priest put them in a monastery in Khadein and watched over them.
+146	There are no young women left in this country anymore.
+147	The Empire's soldiers took them all away.
+148	They say General Lang keeps the especially beautiful ones all to himself.
+149	What a ridiculous world this has become.
+150	(The old woman) I only caught a glimpse, but that knight called Arran looked awfully pale.
+151	At that rate, I don't think he'll ever grow robust no matter how much he fights...
+152	What's this? A battle? Perfect, I'll raid the village while they're distracted!
+153	So this is the end, then... Sir Ogma, I'm sorry for dragging even you into this.
+154	I was told by the King of Talys to come help the general.
+155	If there's anything I can do, just say the word.
+156	I see... then I have a request. Please see these children safely to Macedon.
+157	These children... Prince Yubelo and Princess Yumina are the late king of Grust's only surviving legacy.
+158	Please. Would you deliver them to Priest Wendell in Macedon?
+159	Understood... I'll protect the two of them even at the cost of my own life.
+160	I see... thank you...
+161	Now, Prince Yubelo, Princess Yumina, you two must escape with Sir Ogma.
+162	No! I won't go. If we're escaping, then Lorenz is coming too.
+163	Princess Yumina... I'm sorry, but I cannot flee.
+164	This wounded body of mine can barely even walk anymore.
+165	So please, don't worry about me, and escape with just the two of you.
+166	You got hurt that badly just to protect us...
+167	How could you possibly think I'd leave you behind and run!!
+168	I'm absolutely not going. I won't leave Lorenz's side!!
+169	What do we do, General?
+170	Hmm... this is troubling. Once Lady Yumina says something, she won't budge...
+171	Then I'll help in whatever way I can.
+172	I'll track down Lang and kill him... I'll send him to his grave with this very blade.
+173	General Lorenz, hold out somehow until then. ...Don't you dare die!!
+174	What!? You... you're the army of Altea?
+175	So now even Altea means to torment my people...
+176	Forgive me, people of Grust...
+177	Lord Marth! So it's you...
+178	What a shame, that I must fight against the army of Altea... against the prince...
+179	Please wait. I have no intention of fighting you.
+180	I've heard from the villagers just how terribly the occupying army has been treating them, and I'm shocked.
+181	I promise to convey this truth to Emperor Hardin, and to save Grust without fail.
+182	So please, lower your sword.
+183	My prince... I'm grateful for your kindness.
+184	But that's impossible. The prince knows nothing.
+185	Do you really think a man as capable as Hardin would appoint a worthless man like Lang as commander for no reason?
+186	He is luring us into rebellion so that he can crush the kingdom of Grust completely and make it imperial territory.
+187	No! I can't believe Hardin would ever do such a thing.
+188	You won't believe it right away, I'm sure. But he's become a different person since becoming emperor.
+189	He is no longer the Hardin that you knew, my prince.
+190	My prince, I have one last request.
+191	Hidden in this fortress are the young prince and princess of the Grustian royal family.
+192	Please, I beg you to save these children.
+193	If you can only grant me that, I will have no regrets left.
+194	...!? General Lorenz, what are you...!?
+195	Lord Marth... please, in exchange for my life, protect these children... please... I beg you...
+196	General Lorenz!!
+197	...This can't be...
+198	Lord Marth... Lord Lorenz entrusted everything to you.
+199	Rather than striking Lord Lorenz down, you listened to what he had to say. As one of the people of Grust, I thank you.
+200	This is a small token of our thanks. Please accept it.
+201	Prince Yubelo and Princess Yumina are here. Please, protect the two of them...
+202	You two are... Grust's Prince Yubelo and Princess Yumina!?
+203	Uu... uu... Lorenz... he died. What are we supposed to do now...
+204	You beast!! Don't come any closer! If you come any nearer, we'll kill ourselves too!!
+205	You're wrong! We're not...
+206	Ohh... Lord Marth. So you've finally captured the traitors.
+207	General Lang! Wait. These children have done nothing wrong. Won't you leave them to me?
+208	That won't do. The prisoners are coming with me to my castle.
+209	More importantly, my prince, you're going to have to go to Macedon.
+210	It seems there's been a military rebellion in Macedon, and Princess Minerva has been captured.
+211	What...! Macedon, too!!
+212	Understood, General Lang. But those children... please, let me look after them, I beg you.
+213	Enough, prince! Now, you two, come with me!
+214	No, let go of me!! Yubelo... help me.
+215	Yumina... Yumina...
+216	W-wait!! Lang! Let those children go!
+217	Lord Marth, give the order. I'll get the two of them back!
+218	My prince, please calm down!! Chris, you calm down too.
+219	If we fight with Lang here and now, we too will become traitors defying Archanea.
+220	But Jagen, is it really all right to hand those children over to Lang! I can't possibly...
+221	For now... please, just bear with it for now!!
+222	If we go to Macedon... if we can rescue Princess Minerva safely,
+223	Macedon will surely lend us their strength in return.

@@ -1,0 +1,172 @@
+1	Long ago, the region of Macedon was territory of the Dolhr Empire.
+2	A hundred years ago, the dragon-folk who ruled the entire continent sent many slaves into this untamed jungle,
+3	pushing forward the excavation of ruins and the building of a nation.
+4	Many were forced to work without even being given food, and were then killed.
+5	Amid such miserable conditions, one young man rose up. His name was Iote.
+6	He fled into the jungle with his companions, and astride a wyvern, carried on the fight to free the slaves.
+7	After Dolhr's fall, the former slaves built a nation on this rich land they themselves had carved out.
+8	And they welcomed the brave Iote as their first king.
+9	Macedon, later feared as the nation of dragon knights, was born in this way.
+10	But even that mighty nation of Macedon,
+11	Prince Michalis, once called the second coming of Iote, was already gone,
+12	and now it was about to lose even Princess Minerva, known as the <Red Dragon Knight>, as well.
+13	Hah! Haah!
+14	Training your skill, sparing not even time to sleep. I'm impressed, Chris.
+15	Oh, Lord Jagen.
+16	Great strength and solid defense are important, of course... but skill too is something you can't neglect.
+17	No matter how strong an attack you throw, without skill you'll never land a hit on the enemy.
+18	On that point, your skill is...
+19	Your skill has already reached the level of a master... there's nothing left for me to say. Keep at it just as you are.
+20	Thank you very much, Lord Jagen.
+21	Your skill is quite something. You're not inferior to any of the other knights.
+22	Whether in training or real combat, if you keep gaining experience, you'll be able to polish your skill further still. Keep striving.
+23	Yes, Lord Jagen.
+24	Your skill is still quite unpolished... you'll need to grow much more from here on.
+25	There's such a thing as being suited or unsuited by nature... but whether in training or in practice, gaining experience will let you polish your skill. Keep striving.
+26	Y-yes, Lord Jagen.
+27	Lord Marth. According to our scouts, the next battlefield will look like this.
+28	There are a lot of villages. We'll have to fight in a way that keeps the people from being plundered.
+29	Now that you mention it, Julian and Lena should have been living around here.
+30	Julian and Lena...? Companions from the last war?
+31	Yes. Let me tell you about them too, Chris. Julian and Lena are now working at a monastery for the sake of children.
+32	The two of them are... lovers, I suppose. Julian is a former thief, and Lena is a kind-hearted sister.
+33	Once, Lena was caught by mountain bandits, and Julian risked his life to rescue her. That's when we met them too.
+34	Julian, forget about me, just run, even if it's only you!
+35	I can't do that. If I did, I wouldn't even know what I betrayed those guys for in the first place.
+36	Oh right, Lena has an older brother named Matthis. I hear he's in Macedon's army.
+37	Macedon's army — does that mean this Matthis might be among the enemy ranks?
+38	Yeah. If possible, I'd rather not fight him.
+39	If only Julian or Lena were with us, we might be able to talk him down...
+40	We've broken through the border forest. Now at last it's time to quell Macedon's rebellion and rescue Princess Minerva.
+41	Still, why would Lady Nyna have entrusted the Fire Emblem to Lord Marth, I wonder...
+42	That is something meant to be given to whoever fights a just war as a representative of the Archanean royal house.
+43	And yet Hardin is supposedly keeping the peace in Archanea...
+44	Using Lang as a commander, of all things — what in the world has become of Hardin?
+45	Well, never mind. Lord Marth said he would go to Lady Nyna once this battle is over.
+46	In time, it will surely become clear. For now, our task is to quell this rebellion in Macedon.
+47	Julian! Catria's finally brought the Altean order of knights with her.
+48	I'm going with them to help rescue Princess Minerva.
+49	You take Lena and get away from here quickly.
+50	That's the problem, Palla. Lena's disappeared... I can't escape on my own.
+51	What, Lena too...? They say Princess Maria's whereabouts are unknown as well — why is it always the sisters...
+52	Anyway, I'm going to search the village.
+53	Sorry, Palla. Give my regards to Prince Marth.
+54	Lyukka. For a small-hearted man like you, you've done something quite audacious.
+55	Did Hardin play you for a fool, then?
+56	Ah! ...You... how could...
+57	Did you think I was dead? Heh heh... well, it doesn't matter.
+58	More importantly, hand Minerva over to me.
+59	I have no more attachment to this country. You can do as you please with it.
+60	But that one — I won't be satisfied unless I deal with her myself, with my own hands.
+61	Well... but, Princess Minerva is already at death's door... I doubt she can be saved at this point...
+62	Quit your grumbling and bring her quickly. Or would you rather be skewered on this lance of mine?
+63	Y-yes, understood. Hey, someone, bring the princess here!
+64	Minerva, it's been a while. That wretched state of yours — it doesn't suit you at all.
+65	Having lost your precious Maria, abandoned even by your own men — is this the ideal nation you spoke of?
+66	Mi... Michalis... how could you be...
+67	Did you know there's a large drawbridge near this village?
+68	Normally you can't cross it, but if you use this drawbridge's key, you can lower the bridge.
+69	However, once you cross the drawbridge, the enemies on the other side will likely all attack at once.
+70	If you want to proceed safely, it might be better to deliberately take the long way around.
+71	I'll hand this key over to you. If you do use it, please be careful.
+72	<Obtained the drawbridge key>
+73	You're... Sedgar! So you came to Macedon too.
+74	It's been a while, my prince. Has that guy Macellan already joined up with you over there?
+75	We Talys mercenaries came all this way because we wanted to join the prince's army.
+76	Lady Caeda is our liege, so that makes the prince, who's to become her husband, someone precious to us too.
+77	Prince Marth, I'll protect you even at the cost of my own life.
+78	It's been a while, my prince. It's me, Julian.
+79	Julian!?
+80	I heard you went to Macedon together with Lena, but I never imagined I'd run into you in a place like this...
+81	Is Lena doing well? Of course she's with you, right?
+82	Well... Lena suddenly vanished... I... I don't know what to do.
+83	Huh? Wait, Julian, what in the world happened?
+84	Lena's whereabouts have been unknown since last night.
+85	According to the villagers, some sinister-looking priest was apparently hanging around.
+86	It seems Lena was taken away by him.
+87	A priest...?
+88	Julian! They say Princess Maria's whereabouts are unknown too. I have a bad feeling about this.
+89	Anyway, there's no use staying here any longer. Come with us.
+90	I'm worried about Lena too. Let's split up and search for her together.
+91	My prince... thank you. Please, I'm counting on you.
+92	A little while ago, a paladin who said he was traveling came through here.
+93	He was wearing a mask, but if he took it off, I'm sure he'd turn out to be quite a nice-looking man.
+94	Kind, but with a bit of a shadow about him... ahh, I wonder if I'll ever see him again.
+95	Just between us, that weapon shop seems to be in cahoots with the rebel army.
+96	If you're going to go in, you'd best be careful not to get attacked.
+97	I wonder what's going to happen to Macedon.
+98	They say Prince Michalis is dead, and Princess Maria's whereabouts are unknown,
+99	and on top of that, even Princess Minerva has been captured and her life's in danger, they say.
+100	Ahh... is this country going to end up just like Grust too, I wonder...
+101	With Est gone, the pegasus three sisters just aren't the same, it's lonesome.
+102	And here I was such a fan of the Triangle Attack...
+103	Oh, Est... please come back.
+104	Lena... where are you right now. Before I die, I wanted to see you just once...
+105	Lena... forgive your foolish brother...
+106	Hey! Quit it already. You've given us no end of trouble, over and over.
+107	At this rate, it's just too pitiful for Lena, isn't it.
+108	Oh, Julian. So you're still hanging around Lena, huh.
+109	No way. I'll never hand my dear little sister over to a thief like you.
+110	Don't worry... me and Lena aren't like that.
+111	I just want to help her in whatever way I can, even a little.
+112	Ohh, so you do understand properly. Well said, Julian!
+113	I don't particularly want to hear that from someone like you, but...
+114	Well, never mind. If you're worried about Lena, come along with us.
+115	Oh, really? I appreciate it.
+116	I was forced into the rebel army against my will, and I honestly hate fighting.
+117	Alright, little brother. Let's join forces and find our dear Lena together!
+118	Gah, damn it... why is the Altean army here... At this point, you're coming down with me too, die!
+119	The Altean order of knights... impressive, as expected...
+120	Lord Marth. All the enemies inside the castle have fled, but Princess Minerva isn't here.
+121	Huh, why? Minerva should have been held captive inside the castle...
+122	Ohh, impressive as ever, Lord Marth. Well done.
+123	We'll take charge of Macedon from here. You have a new mission, after all.
+124	General Lang, what is it this time, exactly?
+125	Actually... my castle was attacked, and the Grustian princes I had captive were carried off.
+126	It seems the culprits fled into Macedon. Prince, pursue them! Bring them before me.
+127	Those children...
+128	You're hardly in a position to defy me, are you? Do your best to work hard for my sake, Prince Marth.
+129	You there, how dare you speak to Lord Marth that way...!
+130	Enough of this! Lord Marth is not your lackey!
+131	Wh-what are you!? A common soldier of Altea, know your place!
+132	Marth, it seems your country has no manners at all!
+133	...I apologize for the rudeness.
+134	But Chris is right. General Lang, I no longer have any intention of obeying you any further.
+135	Lord Marth...!
+136	What was that! Are you saying you won't heed my orders? I see, so it really was your doing after all.
+137	It was the mercenary Ogma who carried off the Grustian princes. You're the one who ordered it, aren't you!
+138	I don't know anything about it. But if I could have, I would have wanted to.
+139	Back then, I should have fought you if that's what it took to save those two.
+140	What, you! Those words are plainly treason!
+141	I trust you understand I'll be reporting this to Emperor Hardin!
+142	Do as you like. But I intend to go to Pales myself, eventually.
+143	I'll tell King Hardin and Lady Nyna the truth of this, and bring your crimes to light.
+144	Jagen, I'm sorry. But I just can't hold back any longer.
+145	I understand, my prince. You've borne it well enough, until now.
+146	Lang. Your repeated insolence toward my prince of Altea — even if the prince forgives it, I will not.
+147	Lang, take up your sword. Old man though I may be, I, Jagen, will not lose to the likes of you.
+148	Wh-wh-what did you say! Damn it, you two... remember this!!
+149	I'll report this to the Emperor and have Altea crushed into nothing!
+150	Jagen... I'm surprised. To think you'd say something like that.
+151	An old man's folly, perhaps?
+152	Heh heh... my prince. Even I still won't lose to the likes of young Chris and the others.
+153	Still, for even me, who was trying to restrain you, to end up fighting Lang as well — that was a bit rash of me.
+154	Lord Marth, Lord Jagen. What shall we do from here?
+155	From what Lang said, Ogma has come to Macedon.
+156	He's probably planning to visit the village where Priest Wendell is staying.
+157	Lord Wendell?
+158	Yes. The high priest of the sorcery city of Khadein. He was our ally in the last war too. I hear he's living in Macedon now.
+159	Those children Ogma saved were apparently being raised under Lord Wendell's care.
+160	Let's go meet Lord Wendell ourselves too.
+161	Sir, understood!
+162	But how Lang will react... I hope nothing bad comes of this...
+163	Chris, about the movements of those assassins who once targeted Lord Marth...
+164	...! Did you find something out?
+165	It's not certain, but information to that effect has come in.
+166	A few days ago, some suspicious people apparently headed for the mountain range north of Macedon.
+167	The northern mountains? I wonder what their target is.
+168	Rumor has it... there's a movement to track down the whereabouts of those who were our comrades in the previous War of Shadows.
+169	There's a possibility the assassins are after the lives of our former comrades.
+170	If that's the case, we can't just leave it alone.
+171	Jagen, Chris, let's go after the enemy.
+172	Understood. Then let us promptly prepare to march.

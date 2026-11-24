@@ -1,0 +1,115 @@
+1	Leaving Grust with heavy hearts,
+2	Marth and his companions landed in Macedon to rescue Princess Minerva.
+3	After the War of Shadows, Princess Minerva had taken the lead in Macedon,
+4	exiling the generals who had tormented the people and working to reform the army.
+5	But the powerful General Lyukka, opposed to Minerva's methods,
+6	gathered the exiled officers and soldiers and staged a coup.
+7	Caught off guard, Minerva was captured by Lyukka's faction,
+8	and Macedon was overrun by the rebel army.
+9	They had also sent a powerful order of dragon knights to the border forest, fortifying their defenses.
+10	The core of Macedon's army is its pegasus knights and dragon knights... their mobility and speed are considerable.
+11	In particular, the three pegasus knight sisters of Macedon who became our allies in the last war...
+12	No one could match their speed.
+13	Speed...
+14	Chris, as for you...
+15	Your speed truly deserves to be called godlike.
+16	With speed like that, you'd be a match for even those pegasus knight sisters. Truly worthy of being one of our Altean royal guards.
+17	I'm honored, Lord Jagen.
+18	Your speed is quite excellent. But the three pegasus knight sisters would still be a step above it.
+19	I see... I'll work even harder, Lord Jagen.
+20	I'm afraid your speed is lacking. The three pegasus knight sisters would move twice as fast as you...
+21	I-I see... I-I'll work even harder, Lord Jagen.
+22	Oh, Chris.
+23	Eh? You are...?
+24	I feel like we've met somewhere before...
+25	Don't worry about me. More importantly, I came because I wanted to tell you something good.
+26	Don't you want to know about "Everyone's Status"?
+27	"Everyone's Status"?
+28	Even as we speak, everyone in this army is working hard at various things.
+29	Training, searching for useful items, lost in thought...
+30	If you ever want to know how everyone's doing, just check "Everyone's Status".
+31	I see...
+32	The more time passes, the more of everyone's various doings you'll be able to see.
+33	Take a peek now and then whenever you feel like it. See you around.
+34	Macedon, huh. To think we'd end up fighting here again.
+35	Princess Minerva, who's been captured — do you know her, Lord Marth?
+36	Yes. Princess Minerva fought on our side as our ally in the last war.
+37	She even fought against her own older brother, Prince Michalis, for the sake of Macedon's peace.
+38	So you've come, Minerva. Come, then!
+39	Brother...
+40	The princess has three sister knights serving under her — Palla, Catria, and Est.
+41	Each of them is strong on her own, of course, but together the three of them had a strength no one could match.
+42	Here we go! Triangle Attack!!
+43	I won't let you escape... Prepare yourself! Triangle Attack!!
+44	Here I go! Triangle Attack!!
+45	I see. They sound like they'd make reassuring allies.
+46	Yeah. But the youngest sister, Est, has already retired as a knight and is living happily in Altea now.
+47	Catria and Palla should still be here in Macedon. I hope they're safe...
+48	General Lang of Archanea's attitude is the height of rudeness, but this mission must still be carried out.
+49	I'm sure you have your own thoughts on it too, but please bear with it for now.
+50	We must quell the rebellion in Macedon and rescue Princess Minerva.
+51	In Grust, we had no choice but to hand the young princes over to Lang, but
+52	if we can save Princess Minerva, Lord Marth may yet be able to take custody of Grust's princes after all.
+53	Defeat the rebel army's order of dragon knights, and push through this forest.
+54	Lord Marth!! Thank goodness, so you really did come here after all.
+55	Catria!? I heard there was a rebellion in Macedon — are you all right?
+56	Yes, my sister Palla and I managed to escape somehow.
+57	But Lady Minerva was captured... Lord Marth, please. Save Lady Minerva! At this rate her life is in danger!
+58	Of course, that's my intention. Catria, you'll guide us to where the princess is, won't you.
+59	Yes!
+60	But before that, we have to break through this border forest...
+61	General Rumel's order of dragon knights is lying in wait in this forest.
+62	If we approach head-on, they'll pick us off.
+63	I see... so you're saying we should circle around to the right or left.
+64	Understood, Catria. Leave it to us!
+65	Hey! Prince Marth!
+66	You're... Macellan, aren't you! Why are you here?
+67	I heard the prince was fighting again and figured I couldn't just sit around, so I came rushing over.
+68	We're mercenaries from Talys. If Prince Marth were to die, Lady Caeda would be devastated.
+69	Prince Marth, let me fight too. I'm joining your army.
+70	Because of the last war, every nation has been forced into a hard life.
+71	The only one living in abundance is Archanea, which Emperor Hardin rules.
+72	Warren's a fool too. Getting hired for money and joining the rebel army like that.
+73	Ah, I believe he and Catria were acquainted, if I recall...
+74	A thief made off with our family's treasure, the Lady Sword.
+75	That sword can only be wielded by women, but it holds tremendous power.
+76	I'll give it to you, so go get it back for us.
+77	Watch out for thieves. If something precious gets taken, there's no getting it back.
+78	Don't you dare let them get away.
+79	Watch out for dragon knights. They can cover a lot of ground in one move and swoop in to attack from far away!
+80	Warren!? Even you, with the rebel army...
+81	White Knight Catria, huh. It's been a while.
+82	I'm just a hunter. I'll do anything if the pay's right.
+83	Warren, listen!
+84	Princess Minerva was working hard to build a country that was easy for people to live in.
+85	That's also why she tried to expel the generals and soldiers with bad reputations.
+86	But General Lyukka, upon learning of this, stirred up the soldiers and staged a coup.
+87	They're trying to make this country their own. Are you really all right with that?
+88	...I see. Even I don't like it when an army acts like it owns the place... Fine, if you're going to go save the princess, I'll help too.
+89	Sorry about this. I bear you no grudge, but this is for my livelihood too. Forgive me!
+90	Tch... what a stupid story this is...
+91	Learn the terror of Macedon's order of dragon knights!
+92	General Lyukka, I leave the rest to you...
+93	Prince Marth, we found someone unexpected held captive in a room of the fortress.
+94	Huh? ...Isn't that Linde! Why are you in a place like this?
+95	Lord Marth, do you know her?
+96	Yes, she's Linde. A girl who helped us with sorcery during the last war.
+97	Lord Marth! Thank goodness. I've finally found you.
+98	I've been searching for you this whole time because I wanted to see you.
+99	But I was suspected by Macedonian soldiers and brought to this fortress...
+100	I see, I'm glad you're safe. But why were you looking for me?
+101	I thought you'd be at Lady Nyna's side.
+102	Lady Nyna told me to deliver this to you, Lord Marth.
+103	...!! This is the Fire Emblem!
+104	Isn't this the shield bearing the crest of the Archanean royal house!?
+105	The Fire Emblem... the one you said Princess Nyna entrusted to you in the last war...
+106	Right. I was entrusted with it as Archanea's proxy during the last war. But why give it to me now?
+107	Even though Archanea, under Emperor Hardin, is said to be at the height of its power...
+108	Why, in this time of peace, would Lady Nyna give someone like me the <Proof of the Champion>...
+109	I don't know either. Lady Nyna didn't explain her reasons — she just said it was for you, Lord Marth, and nothing more...
+110	But for some reason, her eyes looked so sad... I think she may have been crying...
+111	Lady Nyna was!? Just what in the world...
+112	Linde, once this battle is over, I'll go to Lady Nyna myself as well.
+113	Until then, I'd like you to stay with us too, Linde.
+114	Yes! Lord Marth!!
+115	<Obtained the Fire Emblem>
