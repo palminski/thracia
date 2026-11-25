@@ -1,0 +1,139 @@
+1	In the northeast of the continent lies Aurelis, a nation of grasslands.
+2	Ever since its founding, it has been the kingdom with the deepest ties to the Holy Kingdom of Archanea - a green and fertile land.
+3	But it had already lost most of its territory to the fierce assault of the Macedonian Wyvern Knights led by Princess Minerva.
+4	Princess Minerva, together with her subordinates, was on her way back to her posting in Aurelis when she passed over the skies above a certain village...
+5	Aah! Stop...!
+6	Heh heh heh... never mind that, just come here.
+7	Please, stop it already! This woman is my lover!
+8	Shut up!
+9	Gyaaah!
+10	Whoa! There are Macedonian soldiers over here too!
+11	Wait, what in the world is going on? What are those men doing?
+12	Wh-what, aren't you one of their lot?
+13	If not, then please! Beat those guys up for us.
+14	Those guys, kidnapping women, stealing things, doing whatever they please...
+15	We can't go on living like this. Come on, please!
+16	To think there were such shameless men within the Macedonian army... what in the world is going on here?
+17	I've heard rumors about this.
+18	A band of deserters from the Macedonian army and bandits...
+19	...are supposedly claiming to be the Macedonian army.
+20	Could those men be them?
+21	Either way, I can't just leave this be.
+22	Ah, Lady Minerva! Look, over there!
+23	.........
+24	Wh-what the hell are you?! Back off if you don't want to die!
+25	Your conduct... I cannot let it go unpunished.
+26	Y-you bastards... damn it... you'll pay for this!
+27	You there, what is your name?
+28	I am not someone worth naming.
+29	Heh... I see. Fair enough.
+30	I too was furious at those men's conduct, but it seems you beat me to it.
+31	You are... Lady Minerva of Macedon, are you not?
+32	Indeed. But how do you know me?
+33	I've heard that Macedon has a beautiful woman clad in crimson armor.
+34	A warrior of prodigious skill, known by the name "the Red Dracoknight," or so they say.
+35	Heh... people's rumors are never to be trusted.
+36	By the way, those men don't seem to be regular soldiers. Deserters?
+37	It's an embarrassing thing to admit, but it seems so.
+38	I see. Well, I am in a hurry, so I'll take my leave.
+39	Where do you intend to go from here?
+40	I'm heading for a fort up ahead.
+41	According to the villagers, men just like those have made the fort their base and have been rampaging through the surrounding villages.
+42	I've also heard they've been abducting the village girls and taking them away to that fort. I cannot simply let it be.
+43	What?! You're saying there are still many more like that?
+44	Impossible...! That such a thing...
+45	Well then, I must hurry on ahead! Wolf, Roshea, let's go.
+46	Ah, wait! ...He's already gone.
+47	Lady Minerva, what shall we do?
+48	Palla... I will go after them, together with Catria and Est.
+49	You go back to the castle first and bring reinforcements.
+50	Yes, understood. From here, the castle isn't too far.
+51	I'll be back as quickly as I can, but please don't push yourself too hard.
+52	Catria, Est. I'm counting on you to look after Lady Minerva.
+53	Yes, sister.
+54	Leave it to us!
+55	Catria, Est, let's follow those men.
+56	Yes!
+57	Priest Frost. Have you made your decision?
+58	No matter how many times you ask, the answer is the same. I cannot bring myself to turn against Macedon...
+59	What was that? Still saying that, huh?
+60	Fine. If you won't obey my orders, you can die right here.
+61	And I'll wipe out your family and all your relatives too, down to the last one. Is that what you want?
+62	Ugh... what... what in the world am I supposed to do...
+63	Catria, Est. There's an archer close by. Be wary of arrow attacks.
+64	Lady Minerva, we will take down the archers. Please, go on ahead.
+65	My thanks. I'm counting on you. Let's go, then.
+66	Lord Ruben, we're under attack! A unit centered on dragon knights is said to be heading this way!
+67	Dragon knights, you say? Who in the world would be out here...
+68	But it's not much of a force. Nothing to worry about.
+69	If they get close to the fort, I'll turn the tables on them myself.
+70	Hey, you. How's the battle going?
+71	Sir! The enemy has already come close to this fort.
+72	Damn it... those blasted men.
+73	All right, send reinforcements. Call back the ones who went to the other villages too!
+74	Yes, sir!
+75	Ahh... you're the ones from before... Please. Please, I beg you, save our village.
+76	There's nothing we can do, but... please, at least take this healing salve. Please take care...
+77	Oh, it's you all! I hear you're going to deal with those ruffians!
+78	Please take this Elixir. Please, settle our grudge for us.
+79	Catria! I will strike down the enemy commander. You handle the other soldiers.
+80	But don't underestimate the enemy. Be sure to finish them off in a single blow.
+81	Understood, Lady Minerva.
+82	Est. The battlefield is vast, but don't push too far ahead on your own.
+83	Advance while checking there are no enemies lurking around you.
+84	Yes! I'll do my best!
+85	Lady Minerva, are you unhurt?
+86	No, don't worry about me. And you?
+87	Hmm. I'm fine too. But the enemy is numerous - let us proceed without carelessness.
+88	To think there were this many shameless men posing as the Macedonian army...
+89	I will clean up Macedon's own mess with my own hands. Your help is unnecessary.
+90	Lady Minerva, I understand how you feel, but a battle cannot be won alone.
+91	We feel the same unwillingness to forgive the enemy. Let us join our strength here together.
+92	...You're right. But don't push yourself too hard either.
+93	No need to worry. This area is practically my own backyard. Now then!
+94	Lady Minerva... I'm sorry I couldn't be of help...
+95	Gah... how careless... of me...
+96	Ah, that dragon knight is...
+97	Priest Frost, so it was you...
+98	Why are you on the side of men like these?
+99	Lady Minerva... I am sorry...
+100	The truth is, Ruben threatened me. He said that if I didn't obey, neither my life nor my family's would be spared...
+101	I see... Priest Frost, please, set your mind at ease.
+102	We will destroy the bandits. I will never let them lay a hand on you or your family.
+103	I swear it on my own name.
+104	Ahh, Lady Minerva... I knew it was right to turn to you for help.
+105	Please, protect my family...
+106	Come at me! You're the ones who are gonna die!
+107	What?! I'm surprised Princess Minerva herself has come in person.
+108	You... Ruben, is it. To think you, who assaulted villagers in a drunken fit and were cast out of the Macedonian army, are still around in a place like this.
+109	...So you're the commander of these deserters. Surrender quietly.
+110	Otherwise, I will strike you down as an enemy of Macedon!
+111	Heh...! I'm done taking orders from you people.
+112	Every single one of you Macedonians gets praised like you're some kind of god, but...
+113	The heir prince is a patricide, the elder daughter's an unappealing hardhead...
+114	...and the younger daughter's nothing but a brat only good for being a hostage.
+115	It's too ridiculous - I can't be a soldier for a country like that.
+116	Right, hardhead Minerva?!
+117	You dare... mock us that far! You'd better be prepared for what comes next.
+118	Heh! I'll turn the tables on you!
+119	Gyaaaah!
+120	Lady Minerva! Lady Minerva, are you all right?
+121	Palla. We're fine, don't worry about us. More importantly, are the reinforcements coming?
+122	Yes. They've already made it this far.
+123	Well done.
+124	Lady Minerva, please leave the rest to us! We will severely punish these fools who've sullied Macedon's name.
+125	By the way, Lady Minerva, wasn't that knight Hardin of Aurelis?
+126	What?
+127	He strongly resembles the commander of the rebel army feared as the Wolf of the Plains.
+128	Perhaps we should capture him once and interrogate him...?
+129	...Don't talk nonsense. There's no way that man could be Hardin.
+130	But, that was certainly...
+131	I said it isn't him. Enough, stand down!
+132	F-forgive me!
+133	Lady Minerva, so the rumors were true. The Red Dracoknight truly is a general of both wisdom and valor, and beauty besides.
+134	Ha ha ha! I hope to meet you on the battlefield next time! Until then.
+135	The Wolf of the Plains... Hardin.
+136	Lady Minerva, did you say something?
+137	No, nothing. Let's hurry on.
+138	Yes.
+139	Princess Minerva of Macedon. The people call her "the Red Dracoknight," with a feeling of both respect and awe.

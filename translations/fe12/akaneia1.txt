@@ -1,0 +1,179 @@
+1	In the age of the Dark War... Pales, royal capital of Holy Archanea, the greatest kingdom on the continent,
+2	was under fierce assault from the Dolhr army led by the dark dragon Medeus, and found itself in a hopeless situation.
+3	As the footsteps of imperial soldiers drew ever closer within Pales castle... the king of Pales, having exhausted every option, gave a secret order to the priest Boah.
+4	Lady Nyna, even this Pales, the palace called the thousand-year royal seat, has reached its end.
+5	Let us hurry and escape from here.
+6	But, what about Father...? I cannot leave Father behind.
+7	Lady Nyna, this is His Majesty's own command.
+8	If only you can escape safely, Lady Nyna, then there may yet be a chance to restore Pales...
+9	For the sake of Archanea's future, please, Lady Nyna...
+10	Even if it is Father's own command, I cannot bring myself to be the only one who flees.
+11	I will stay with Father here in Pales castle until the very end.
+12	Lady Nyna... please, consider His Majesty's feelings. Every moment counts right now.
+13	No. No matter what you say, I will remain here.
+14	Lord Boah! Lady Nyna! So you were here.
+15	The enemy army is closing in. Please, hurry and flee.
+16	I see... there's no other choice.
+17	Dolph, Michelan. Take Princess Nyna from here.
+18	Yes, sir!
+19	Stop, Lord Boah! Father! Father...!
+20	...Forgive me, Princess Nyna.
+21	Now, everyone, hurry!
+22	Fu fu fu, ha ha ha! Archanean army stragglers, hiding in a place like this, are you.
+23	Best to give up now. Submit quietly to us, and we'll spare your lives, at least.
+24	Mmm... is this the end...?
+25	Lord Boah, where are we?
+26	A room within Pales castle.
+27	Unfortunately... we've been surrounded by the imperial army. It seems my judgment was too lax.
+28	After being so discourteous as to bring you along against your will, Princess... I am truly sorry.
+29	No. I was the one who acted so childishly.
+30	It is I who should be apologizing.
+31	So, Priest, what will we do now?
+32	I'm afraid... there is nothing left to do but surrender.
+33	I will negotiate with them, so that no harm comes to you, Princess.
+34	Lord Boah! Are you saying we should surrender without even a single clash?
+35	I refuse! Surrendering to the likes of them is more than I can bear!
+36	Midia, do not be selfish. Would you drag Lady Nyna into the fighting?
+37	The princess is the last hope for the people of Archanea.
+38	If anything were to happen to the princess, what excuse would you give?
+39	T-that's true... I'm sorry.
+40	Priest. I feel the same way as Midia.
+41	Even if our fate is to perish, I want us to remain noble until the very end.
+42	If Midia and the others are willing to fight,
+43	then I wish to entrust them with my last hope.
+44	Priest, please grant my wish.
+45	Lady Nyna... if your resolve runs that deep, I have nothing more to say.
+46	Let it all be as the princess wishes... the guardian deity Naga will surely watch over us.
+47	Thank you, Priest Boah.
+48	Midia, I'm counting on you. I'll etch the sight of your valor into my memory.
+49	Lady Nyna...
+50	Dolph, Michelan, Tomas. Please help Midia. I will never forget what you've done.
+51	Yes, ma'am!
+52	All right, everyone, let's go!
+53	Let's make those imperial soldiers see that Archanea has real knights too!
+54	First, let's all head to the small room with the treasure chest nearby.
+55	If I, Dolph, and Michelan guard the entrance to the small room, it'll be safe inside. Everyone, hurry into the room!
+56	Lady Nyna! Are you unharmed?
+57	Yes, I'm fine.
+58	Midia, if something should happen to me...
+59	...pay me no mind, and flee together with everyone.
+60	But...
+61	I don't want to lose any of you in this battle.
+62	Midia! You're searching for Astria, aren't you?
+63	Please flee without worrying about me.
+64	To leave Pales behind and abandon you here, Lady Nyna, would be the greatest humiliation I, Midia, could ever bear.
+65	Please, bear with it a little longer. I will surely annihilate the enemy before your eyes.
+66	Lord Boah... how is the battle going?
+67	Hmm... the situation is quite unfavorable. This old body finds the burden heavy.
+68	Priest...
+69	Priest, please rest here for a while.
+70	In your place, I will tend to everyone's wounds.
+71	But, Lady Nyna...
+72	I cannot sit idle while everyone is in danger. I will fight too.
+73	Are you all right, Midia?
+74	Yes, of course. I cannot afford to fall until I've brought Lady Nyna to safety.
+75	Lord Boah. We paladins are strong against magic. I'll take care of the enemy mages.
+76	Hmm, understood. I'm counting on you.
+77	So... this is the end, isn't it...
+78	I cannot die here... I must live to fulfill the king's command...
+79	Priest! Are you all right...?
+80	Lady Nyna, forgive me... in this state I'm only a burden... I will fall back.
+81	Agh...! I can't let it end... in a place like this...
+82	Midia!? No! Please fall back. For Astria's sake too, please...!
+83	Lady Nyna... I'm sorry...
+84	Mmm... Lady Nyna... forgive me...
+85	Mmm... Lady Nyna... forgive me...
+86	Lady Nyna... I couldn't... be of use...
+87	Fu fu fu, ha ha ha! Still foolishly resisting, are you... then let me show you my true strength!
+88	Wh-what rotten... luck...
+89	Princess Nyna is here! Reinforcements, surround Princess Nyna with the full strength of the battalion!
+90	Do not let her escape under any circumstances!
+91	!? No way... that many more reinforcements...
+92	So... is this really the end...
+93	Listen well, Archaneans! You have no chance of winning anymore. Best to surrender quickly.
+94	.........
+95	(Scene change)
+96	Good, it seems I made it in time. All right, that's enough. Both sides, lower your weapons.
+97	You're General Camus! Why are you here...?
+98	I heard the Archanean princess was in this room. Is it true?
+99	Yes, sir! A handful of her escort knights are with her as well.
+100	They've given us a bit of trouble, but capturing her should only be a matter of time now.
+101	I see, well done. That's enough, leave the rest to me.
+102	Yes, sir!
+103	Archaneans, listen to me. I am Camus, commander of the Grust knights.
+104	I respect how you've fought, but further bloodshed is meaningless for both sides.
+105	Please, lay down your weapons quietly. I will come to you now.
+106	I carry no weapon of any kind. I swear on the honor of Grust that I will not deceive you.
+107	Camus of Grust... so that man is the General Camus feared as the Black Knight.
+108	The one who drove Archanea to ruin, who killed so many people...
+109	Priest... I hate that man! He is the one man I cannot forgive!
+110	Princess, leave it to me. I will be the one to finish off Camus.
+111	Camus is the one who killed my parents too. If I can fight him in the end, nothing would make me happier.
+112	Wait, Midia, don't be rash. If you do that, who knows what misfortune might befall the princess...
+113	Camus is feared as the Black Knight, but I've heard his pride as a knight runs stronger than most.
+114	If it's him, he might just protect Lady Nyna...
+115	Priest! I don't want his protection!
+116	Quiet! Camus is coming!
+117	(Scene change)
+118	Die, Camus!
+119	...!
+120	...A woman? It happened so suddenly I couldn't hold back. I'm sorry.
+121	Still, for a supposed Archanean paladin, that was a cowardly thing to do. Ambushing an unarmed opponent with a blade.
+122	I've long sensed how spineless the Archanean army had become, but have you lost even a knight's pride?
+123	No wonder the nation fell, at this rate.
+124	Grr! Let you keep talking! If my opponent were anyone but you, I would never resort to such a pitiful trick!
+125	Pride, you say...? Don't be absurd! Your nation betrayed Archanea and sank to being Dolhr's slave!
+126	What are you?! Nothing but the commander of a slave unit!
+127	...Enough. Kill me! Don't hold back!
+128	I have no intention of killing you. More importantly, where is Princess Nyna...?
+129	(Scene change)
+130	Now that it has come to this...
+131	Lady Nyna, what are you doing!? Please stop!
+132	Priest, don't stop me! Now that Midia has failed, there is no hope left for me to live...
+133	So you are Princess Nyna.
+134	Even so, between this knight and you, why is it that every Archanean is so irresponsible?
+135	In Grust, even a child wouldn't say something so self-indulgent.
+136	How rude! What about me is irresponsible? What do you mean by "self-indulgent"!?
+137	You are royalty. And now that the king has passed, you must bear the full weight of Archanea's responsibility.
+138	For you to simply die... enough of this selfishness.
+139	...Dying is an easy thing to do. But what becomes of the people left behind, then?
+140	Do you intend to throw away your responsibility as royalty?
+141	You, who drove my father to his death, how dare you say something so self-serving...!
+142	Unfortunately... your father was unfit to be king.
+143	He drowned in pleasure, forgot his governance, and abandoned his people. This miserable defeat is the result.
+144	It was none other than the King of Archanea who plunged his people into the depths of despair.
+145	A king has a duty to protect his people.
+146	The King of Archanea may have been a good father to you, but to his people, he was an incompetent king.
+147	It may sound harsh, but it is the truth.
+148	...I feel sorry for the people. I spoke to Father about it many times, but he would not listen.
+149	But Archanea has already fallen. What do you expect me to do about it now...!
+150	At the very least, Emperor Medeus has no intention of killing you, Princess.
+151	Then live on as long as you can, and give hope to the people of Archanea...
+152	I hear the people love you, Princess. To them, you are Archanea's hope.
+153	Ahh...!
+154	Princess Nyna, this unfortunate war has already ended.
+155	I will return to Grust once, but in a few months I will come back to Pales as the commander of the occupation force.
+156	I am no politician, but seeing this ravaged land pains my heart...
+157	I wish to restore a green and lush Archanea as soon as possible.
+158	Princess Nyna, will you help me? Will you rebuild Archanea together with its people?
+159	...Very well. I will trust you.
+160	But that does not mean my hatred for you has disappeared.
+161	If my life would satisfy you, I would give it at any time. If that would settle things, it is an easy matter.
+162	No. For now, I will endure it for Archanea's sake.
+163	But someday, without fail, I will lead the great army of the Archanean Alliance and challenge Dolhr to battle.
+164	If you stand in my way at that time, I will show no mercy. Remember that.
+165	Understood. ...Princess Nyna.
+166	I had thought the people adored you for your beauty alone, but it seems that was not all there was to it.
+167	...Your manner is rude, but I'll take it as a compliment.
+168	Ha ha ha, forgive my rudeness.
+169	I am but a warrior of the borderlands, so I can only speak in such a blunt manner - please forgive me.
+170	No, it's all right. I too must become stronger.
+171	Priest, Midia, everyone, please listen. I have made my decision.
+172	No matter how painful it may be, I will endure to the end, and someday, without fail, I will reclaim our homeland of Archanea from the Empire.
+173	It may be hard for all of you too, but please bear with it.
+174	And one day, surely, let us meet again here in Pales!
+175	Lady Nyna...
+176	Lady Nyna...!
+177	Thus, Pales, the greatest capital on the continent, came under the rule of the Empire.
+178	Would the promise Nyna and the others made ever truly come to pass?
+179	To know the answer would require several more years to pass.
