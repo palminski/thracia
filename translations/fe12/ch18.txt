@@ -1,0 +1,108 @@
+1	(The Wolf Knights) In order to avoid needless conflict, the Altean army
+2	resolved to cross the central mountain range, which was said to be impossible for a large army to traverse.
+3	Once they passed through the Adria Pass, the city of Pales would lie just beyond.
+4	Hurry, we mustn't be noticed by the enemy! Dash through all at once!!
+5	Marth and the others advanced along the narrow mountain road, as if in prayer.
+6	But that wish went unanswered,
+7	and partway through the pass, they found themselves under an unexpected enemy attack.
+8	It was the elite force of Aurelis, the great northern nation that had marched south to aid Archanea—
+9	the "Wolf Knights."
+10	Kris, once we cross this pass, we'll reach Archanea. Just a little further, let's keep at it.
+11	Yes, Lord Marth.
+12	Still, from the Path of Anri, to retaking our homeland... and up until now...
+13	it's really been nothing but difficult battles. All those countless fights...
+14	[Branching starts from here]
+15	We were able to survive all of those fierce battles, together, as one.
+16	When the strength of such wonderful companions is joined together, even a feat like Anri's can be accomplished...
+17	I'm proud of my companions.
+18	Lord Marth......
+19	The liberation of our homeland is thanks to our companions. That's precisely why I can't help but think of those who were wounded and fell.
+20	For their sake too, I want to become stronger. So that in the battles to come, no one else has to fall...
+21	Lord Marth......
+22	...That was painful, like having my own flesh cut. So many companions were wounded, and fell...
+23	If I were as strong as Anri, if I had fought better, perhaps no one would have had to suffer...
+24	From now on... from now on, surely...
+25	Lord Marth......
+26	Besides the Archanean army under his command, Emperor Hardin has one more formidable force at his disposal.
+27	Its name is the Knights of Aurelis... a powerful force known by the other name, the Wolf Knights.
+28	The Wolf Knights...
+29	Indeed. Back in the last war... the Wolf Knights fought under Hardin's command.
+30	They were a dependable ally back then, but now that Hardin has become our enemy, the Wolf Knights will be our enemy too.
+31	They have sworn loyalty to Hardin, and would not hesitate to die for his sake.
+32	Their loyalty, Kris, rivals even your own.
+33	......!
+34	Be very careful when they appear before you as enemies, Kris.
+35	Pales, our destination, is now right in front of us. By passing through the central mountains, we've kept needless conflict to a minimum.
+36	We will defeat Gharnef and rescue Lady Elice and the other abducted sisters.
+37	And then, we must do something about Hardin, who is under the Dark Orb's control.
+38	Wolf, Zagaro, Birak. Is this really all right...? Should we really be fighting a battle like this?
+39	Roche! Are you still going on about that?
+40	Look, the Altean army's formation is stretched thin along this narrow mountain road.
+41	Now is our only chance to crush them.
+42	That's right, Roche, we swore we'd die for Lord Hardin's sake if it came to that, didn't we?
+43	It was Lord Hardin who freed us, the people of the grasslands, from slavery.
+44	If we don't strike the Altean army now, we won't be able to defend Pales.
+45	Are you saying it's fine for Lord Hardin to be struck down by them?
+46	That's right! Prince Marth means to destroy Archanea and seize the world for himself.
+47	If we leave him be like this, the whole world will end up exactly as he wishes it.
+48	I still can't believe it. I can't imagine Prince Marth harboring an ambition like that.
+49	Then are you saying Lord Hardin is lying!?
+50	Do you really think he would resort to such dirty tricks!?
+51	That's enough, Roche!! I misjudged you. If you want to betray us, suit yourself.
+52	Zagaro, Birak, let's go. If we dawdle, they'll pass right by us.
+53	Ah, wait! I can't betray you all. Fine... I'm coming too.
+54	Hardin's trusted Knights of Aurelis! Must we really fight them...?
+55	Prince, please wait. A message has just come in from an envoy of the King of Aurelis.
+56	The King of Aurelis has no wish to fight...
+57	(Bottom screen scrolls) He wishes to speak with the prince in the village over there.
+58	What? What does that mean? Aren't the Wolf Knights acting under Aurelis's orders?
+59	I'm not sure, but... depending on how the talks go, we may be able to make the Wolf Knights withdraw.
+60	Understood. If we can avoid a pointless battle, that's best of all. Let's hurry to the village!
+61	Oh, Prince Marth, how good it is to meet you.
+62	You're the King of Aurelis, aren't you? Why are you here, of all places?
+63	I've come to stop my country's army. I must apologize to you as well, Prince.
+64	I believed Hardin's words and followed Archanea, but it seems that was a mistake.
+65	My country has decided to remain neutral. I will have the knights return to Aurelis as well.
+66	I understand, King of Aurelis. I don't wish to fight you any further either.
+67	Please forgive me for taking the lives of so many of your knights.
+68	Oh! You truly are everything the rumors say.
+69	My body is weak, and I have no children of my own. And my brother Hardin, whom I relied on, has ended up like this.
+70	Prince Marth, please, in my place, watch over Aurelis. I wish to entrust everything to you.
+71	As a token of this, let me give you this gem.
+72	King of Aurelis, what about Hardin...?
+73	Don't trouble yourself over my brother.
+74	Having been born a knight, dying in battle cannot be helped — that was my brother's fate...
+75	I am Wolf, captain of the Aurelis cavalry. I'll have your head!
+76	Lord Hardin...
+77	You there... why do you invade another country? Have you been seized by ambition!?
+78	Lord Hardin...
+79	As long as we stand here, we won't let you reach Pales. Go home, if you don't want to die!
+80	Lord Hardin...
+81	I'm Roche, of the Aurelis cavalry. I don't want to fight, but I can't betray my comrades. Forgive me...
+82	Lord Hardin...
+83	Kris, it seems we've made it over the pass. Pales should be close now.
+84	It's thanks to you. I'm always being helped by you.
+85	No, not at all. I just spoke my mind, ignorant as it was.
+86	That's plenty.
+87	When I'm lost in my own heart, having you there gives me confidence. That's the thing I'm most grateful for.
+88	Prince, according to information just in, it seems a coup has broken out in Pales.
+89	Apparently knights and citizens who opposed Emperor Hardin's ways rose up in revolt.
+90	What! So what happened to them?
+91	Unfortunately, it seems they were defeated and captured...
+92	It seems many people are being executed every day.
+93	Damn it, Hardin... to think he'd go that far.
+94	All right, we'll rush down to Pales all at once and settle this. Kris, let's go!!
+95	Yes sir!
+96	Kris, it seems we've made it over the pass. Pales should be close now.
+97	It's thanks to you. I'm always being helped by you.
+98	No, not at all. That was Lord Marth's own decision. I merely voiced one idea.
+99	That's plenty.
+100	When I'm lost in my own heart, having you there gives me confidence. That's the thing I'm most grateful for.
+101	Prince, according to information just in, it seems a coup has broken out in Pales.
+102	Apparently knights and citizens who opposed Emperor Hardin's ways rose up in revolt.
+103	What! So what happened to them?
+104	Unfortunately, it seems they were defeated and captured...
+105	It seems many people are being executed every day.
+106	Damn it, Hardin... to think he'd go that far.
+107	All right, we'll rush down to Pales all at once and settle this. Kris, let's go!!
+108	Yes!
