@@ -3472,3 +3472,149 @@
 任地|にんち|one's posting, assigned post
 お出まし|おでまし|appearance, coming (honorific)
 実現|じつげん|realization, coming true
+あいにく|あいにく|unfortunately, inconveniently
+いつまでも|いつまでも|forever, endlessly
+さすらう|さすらう|to wander, to roam
+さっき|さっき|a little while ago, just now
+すっかり|すっかり|completely, entirely
+たっぷり|たっぷり|plenty, amply
+つかむ|つかむ|to grasp, to seize
+とどまる|とどまる|to stay, to remain
+のんびり|のんびり|leisurely, carefree
+ぱーっと|ぱーっと|extravagantly, in a big flashy way
+ひたすら|ひたすら|single-mindedly, solely
+やれやれ|やれやれ|oh boy, good grief (interjection)
+ゆっくり|ゆっくり|slowly, leisurely
+わだかまり|わだかまり|grudge, lingering resentment
+一員|いちいん|a member
+一杯|いっぱい|a lot, full
+万人|ばんにん|everyone, all people
+下りる|おりる|to come down, to descend
+丸で|まるで|as if, entirely (like)
+亡い|ない|dead, deceased (archaic/literary)
+交友|こうゆう|friendship, association
+今夜|こんや|tonight
+代|だい|generation, era, reign
+仲良い|なかよい|on good terms, close (friends)
+何処|どこ|where (archaic/literary kanji form)
+余所に|よそに|disregarding, with no concern for
+使い果たす|つかいはたす|to use up, to exhaust
+僕#servant|しもべ|servant, retainer
+元通り|もとどおり|back to normal, as before
+入れ替える|いれかえる|to replace, to swap
+兼ねる|かねる|to combine with, to serve double duty as
+凄い|すごい|amazing, incredible
+出会い|であい|encounter, meeting
+別れ|わかれ|parting, farewell
+到底|とうてい|(not) at all, by any means
+努める|つとめる|to endeavor, to strive
+勉学|べんがく|study, learning
+勿論|もちろん|of course
+半身|はんしん|half of the body, one's other half
+厳格|げんかく|strict, severe
+取りつかれる|とりつかれる|to be possessed, to be obsessed by
+各国|かっこく|each country, every nation
+名声|めいせい|fame, renown
+団|だん|group, corps
+固辞|こじ|firm refusal
+報われる|むくわれる|to be rewarded, to be repaid
+大分|だいぶ|considerably, quite a bit
+大海|たいかい|the open sea
+天使|てんし|angel
+完結|かんけつ|conclusion, completion
+定か|さだか|certain, clear
+実感|じっかん|real feeling, sense of reality
+宮廷|きゅうてい|royal court, palace
+容易い|たやすい|easy, simple
+小舟|こぶね|small boat
+屋|や|shop (suffix)
+平凡|へいぼん|ordinary, mediocre
+平穏|へいおん|peaceful, calm
+弔い|とむらい|mourning, condolence
+当分|とうぶん|for the time being, for now
+影|かげ|shadow
+後々|のちのち|for a long time afterward, in the future
+後見|こうけん|guardianship, patronage
+復帰|ふっき|return, reinstatement
+心残り|こころのこり|regret, lingering attachment
+忙しい|いそがしい|busy
+性に合う|しょうにあう|to suit one's nature
+恋|こい|romantic love
+懸命|けんめい|with all one's might, strenuous
+戦勝祝い|せんしょういわい|victory celebration
+手伝い|てつだい|help, assistance
+投じる|とうじる|to throw oneself into
+放浪|ほうろう|wandering, vagrancy
+教わる|おそわる|to be taught, to learn from someone
+教育|きょういく|education
+敵う|かなう|to match, to be a match for
+族|ぞく|tribe, clan
+時節|じせつ|season, occasion, the times
+暫く|しばらく|for a while
+最期|さいご|one's final moments, death
+有事|ゆうじ|emergency, time of crisis
+有数|ゆうすう|prominent, leading, one of the few
+本望|ほんもう|one's heart's desire, long-cherished wish
+正に|まさに|exactly, indeed
+歴戦|れきせん|battle-hardened, veteran
+母親|ははおや|mother
+気まぐれ|きまぐれ|capricious, whimsical
+汚名|おめい|disgrace, stigma
+派手|はで|flashy, showy
+流れ着く|ながれつく|to drift ashore, to wash up
+浴びる|あびる|to bathe in, to be showered with
+海|うみ|sea, ocean
+消す|けす|to extinguish, to erase, to make disappear
+滅多に|めったに|rarely, seldom
+漕ぎ出す|こぎだす|to row out, to set out rowing
+漸く|ようやく|finally, at last
+潰える|ついえる|to collapse, to come to nothing
+無くす|なくす|to lose, to eliminate, to get rid of
+無縁|むえん|unrelated, having nothing to do with
+父|ちち|father
+猟師|りょうし|hunter
+生徒|せいと|student
+留学|りゅうがく|studying abroad
+病|やまい|illness, disease
+真っ当|まっとう|honest, legitimate
+真人間|しんにんげん|decent person, honest person
+稼業|かぎょう|trade, occupation
+立ち向かう|たちむかう|to confront, to face up to
+精|せい|spirit, energy, vitality
+純白|じゅんぱく|pure white
+結成|けっせい|formation (of a group)
+聞かせる|きかせる|to let someone hear, to tell
+肩|かた|shoulder
+自由奔放|じゆうほんぽう|free-spirited, unrestrained
+自警|じけい|self-vigilance, self-defense
+興味|きょうみ|interest
+花嫁|はなよめ|bride
+荒廃|こうはい|devastation, ruin
+落命|らくめい|loss of life, death
+血腥い|ちなまぐさい|bloody, gory
+複雑|ふくざつ|complicated, complex
+覇王|はおう|hegemon, conquering king
+親しみやすい|したしみやすい|approachable, easy to get along with
+親子|おやこ|parent and child
+訪れ|おとずれ|visit, arrival
+設立|せつりつ|establishment, founding
+誉れ|ほまれ|honor, glory
+誓い合う|ちかいあう|to vow to each other
+諸国|しょこく|various countries
+貯まる|たまる|to accumulate, to pile up (money)
+貯金|ちょきん|savings
+賑やか|にぎやか|lively, bustling
+赴く|おもむく|to proceed to, to head for
+辞める|やめる|to quit, to resign
+迷い|まよい|hesitation, doubt
+連合|れんごう|union, coalition
+逸話|いつわ|anecdote
+遂に|ついに|finally, at last
+遊び人|あそびにん|playboy, man of leisure
+遠い|とおい|far, distant
+酷い|ひどい|terrible, cruel
+重い|おもい|heavy
+領|りょう|territory, domain
+飲み明かす|のみあかす|to drink through the night
+飲む|のむ|to drink
+魔道学院|まどうがくいん|academy of magic

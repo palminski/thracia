@@ -1,0 +1,79 @@
+1	He suddenly quit the order of knights and went back to being a fickle man of leisure. They say he led a free and unfettered life.
+2	He stays with the royal order of knights, serving under Marth. He later becomes one of the continent's foremost paladins.
+3	As one of Altea's paladins, she is said to have stayed loyal to the Altean royal family to the very end.
+4	For some reason he quits the order of knights and heads for the Archanean palace of Pales. He later joins the Archanean Free Knights.
+5	He stays in Altea and joins the Temple Knights. Young as he is, he works hard as a knight.
+6	At Marth's order, he becomes captain of the Grust garrison.
+7	After the battle, he fell ill...
+8	To Marth's worry, she's nowhere to be seen after the battle. Maybe she's become a delinquent...
+9	While caring for her sister, she devotes her strength to Macedon's reconstruction.
+10	He returns to Macedon and becomes a hunter once more. He lives quietly in the forest.
+11	She returns to the kingdom of Talys and takes up woodcutting. It seems to suit her better than a bloody war did.
+12	She works at the academy of magic in Pales. Perhaps she has someone she likes, as she's grown very beautiful lately.
+13	Keeping complicated feelings locked in her heart, she simply works, single-mindedly.
+14	He returns to the kingdom of Talys and takes up woodcutting. He seems to never neglect his training, so he can fight anytime.
+15	Together with Lena, she looks after orphans at a monastery in Macedon.
+16	He spends his days as irresponsibly as ever in Macedon.
+17	He spends his remaining years at a monastery in Altea. It's said he would occasionally help train apprentice knights.
+18	He too vanished after the battle.
+19	She goes to study at the academy of magic in Pales, aiming for a life as a sister.
+20	Under King Marth's patronage, he devotes himself to his studies in Altea.
+21	After the battle, he left without telling anyone...
+22	He joins the Archanean Free Knights. He later returns to Talys and lives with his mother. He's managed to save up quite a bit of money...
+23	After the battle, she finally had the wedding day with Marth she'd dreamed of. Clad in a pure white dress, she looked, they say, as beautiful as an angel.
+24	She doesn't return to Talys, and disappears. Some say she's out somewhere chopping wood, others say she crossed the sea to another land.
+25	After the battle, it seems he went back to a life of banditry once more.
+26	He stays with the Altean order of knights, devoting his strength to training the knights of the future.
+27	He returns to his home village and leads an ordinary, peaceful life with nothing to do with fighting.
+28	He too vanished after the battle. There are rumors he still goes around using Navarre's name.
+29	He returns to Khadein as High Priest, and devotes all his strength to rebuilding the city of magic.
+30	After the battle, she disappears. Some say she lives happily with her younger sister; others say she fell in a later battle.
+31	After the battle, she disappears. There are rumors she found a lover, but nothing further is known.
+32	Despite everyone's expectations, he once again departed like the wind.
+33	After the battle, she too departed like the wind.
+34	After Jagen's passing, he becomes captain of the Altean royal order of knights.
+35	He cast aside his dragonstone and departed to parts unknown.
+36	After returning to his homeland of Grust, he devotes his strength to its reconstruction. He's always seeking a new romance, but no word has come of any success.
+37	After the battle, he forms the Archanean Free Knights and protects people from bandits.
+38	She gives up the Macedonian throne and works at a monastery. She's said to have restored her bond with her brother, becoming close siblings once more, as in the old days.
+39	Even after the battle, he wanders from country to country, as if searching for something he's lost.
+40	He starts an academy of magic in Pales and teaches young people. With his approachable personality, he was beloved by his students.
+41	He is appointed High Priest of Khadein and works toward rebuilding the city of magic. With his strict personality, he earned his students' respect.
+42	After the battle, he receives an unimaginably large reward from Prince Marth. But it seems he gambled it all away in no time.
+43	After the battle, he receives an unimaginably large reward from Prince Marth. He apparently used that money to open a weapon shop.
+44	After the battle, he returns to his own domain in Archanea and devotes himself to its reconstruction.
+45	He lives helping out his lover Anna run her shop. It's said he hopes to travel to a distant continent together with her someday.
+46	This time he's truly turned over a new leaf, and it seems he's working honestly in Altea.
+47	She wanders from country to country, helping the weak. She even stopped by Grust, and is said to have helped with its reconstruction.
+48	She wanders from country to country, helping the weak. Their legend is told in many a village.
+49	She wanders from country to country, helping the weak. It's said she later reunited with General Camus, but this is not certain.
+50	After the battle, he disappears. Perhaps the wandering life simply suits him, as he never stayed in one place.
+51	One day, all alone, she is said to have rowed out to the open sea in a small boat. Whether she returned to her distant homeland or drifted ashore somewhere else entirely is unknown.
+52	After the battle, he too vanished again. All that remains is the strange tale of a man who could change his form.
+53	She lives happily in Pales, surrounded by everyone.
+54	After the battle, for some reason she says farewell to Abel and disappears without a trace.
+55	Though urged to return to the Archanean army, he firmly declines. In Archanea's remote frontier, he worked for reconstruction as one of the common people.
+56	He leaves the country, chasing after Est, who vanished after the battle. What became of him afterward is unknown.
+57	Though urged to return to the Archanean army, he firmly declines. He's said to have later formed a small vigilante group in Archanea's remote frontier.
+58	He joins the Archanean Free Knights and works for the people. Word has it that he finally took a wife not long ago...
+59	She devotes herself to Marth in Altea, as if atoning for her sins.
+60	She's said to have become a member of a vigilante group in Archanea's remote frontier. She never served the state, always remaining among the common people.
+61	She refuses Marth's request, gives up Gra's throne, and returns to Pales. She now lives as an ordinary girl.
+62	After the battle, he settled down in Pales. As a battle-hardened soldier, he was someone people could rely on in a crisis.
+63	After the battle, he returns to his home in Macedon and lives happily with his family.
+64	After the battle, he departs for Aurelis. Some say it's to mourn Hardin...
+65	After the battle, he departs for Aurelis. He later cast aside his grudge against Altea and came to form friendships there.
+66	After the battle, he departs for Aurelis. Carrying the late Hardin's old ideals in his heart, he kept fighting on as one of the Wolfguard.
+67	After the battle, he departs for Aurelis. As if seeking a place to die, he threw himself into fierce battles...
+68	He joins the Archanean Free Knights and works for the people. He never lost the sense of justice in his heart.
+69	She returns to her village in Grust, spending her days hard at physical labor.
+70	It's said that after the battle, he ruled over his homeland of Macedon as one of the common people — or that he became a conquering king on another continent entirely.
+71	After the battle, she vanished once again. It's said she never again appeared before the people after that.
+72	Together with Lena, she looks after orphans at a monastery in Macedon. Her kindness healed the hearts of many orphaned children.
+73	At the monastery, she looks after children who lost their parents. The young children are said to have adored her like an older sister.
+74	After the battle, she entrusts everything of Archanea to Marth, and disappears.
+75	She helps found the academy of magic in Pales. She later marries, and lives out happy days...
+76	Not much is told of him in history. But his name and memory live on forever in the hearts of the comrades who fought alongside him.
+77	He becomes the 5th King of Altea. As leader of the United Kingdom of Archanea, he devotes his strength to rebuilding the ravaged nations.
+78	Not much is told of him in history. Some say he died shielding Marth in a later battle; others say he remained with Marth ever after...
+79	He becomes the 5th King of Altea. He devotes his strength to rebuilding the ravaged nations, but must then face a war against the Dark Dragon that breaks out once again...
