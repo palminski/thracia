@@ -52,12 +52,14 @@ NAMES = {
     "トーマス": "tomas", "フロスト": "frost", "ウルフ": "wolf",
     "サムソン": "samson", "オレルアン王": "aurelis king",
     "ボア": "boah", "ガーネフ": "gharnef", "ミディア": "midia", "ユミル": "ymir", "ナギ": "nagi",
+    "マリア": "maria", "メディウス": "medeus", "カミュ": "camus", "ルーベン": "ruben",
     # ダール: a one-off ch07 bandit boss (2 lines, dies calling the player
     # "murderer") - NOT the pirate Darros, who is a different character
     # (ダロス, confirmed via his wiki bio). No wiki match for ダール itself;
     # falls back to placeholder.svg like the other unresolved one-offs.
     # ライデン (ch12), ミシェラン (ch16), ザガロ/ビラク/ロシェ (ch18),
-    # ネーリング (ch19): no wiki match found either; same fallback.
+    # ネーリング (ch19), グーベル (akaneia1), バーム (akaneia3), ブルザーク
+    # (akaneia4): no wiki match found either; same fallback.
     # アストリア: a one-off flashback character (ch07, a loyal retainer
     # mentioned/seen only in a memory scene), no wiki match found - falls
     # back to placeholder.svg like リュッケ/ローロー/クライネ/ガイル/トラース.
