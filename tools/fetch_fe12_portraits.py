@@ -25,7 +25,7 @@ NAMES = {
     "ジェイガン": "jagen", "マルス": "marth", "ライアン": "ryan",
     "カイン": "cain", "シーダ": "caeda",
     "リフ": "wrys", "ジョルジュ": "jeorge", "アテナ": "athena", "ゴードン": "gordin", "エリス": "elice",
-    "マリク": "merric", "フレイ": "frey", "ニーナ": "nyna", "オグマ": "ogma", "ドーガ": "dolph",
+    "マリク": "merric", "フレイ": "frey", "ニーナ": "nyna", "オグマ": "ogma", "ドーガ": "draug",
     "セシル": "cecil", "ル－ク": "luke",   # ル－ク: a one-off wiki typo for ルーク (different dash char)
     "エスト": "est", "ハーディン": "hardin 01",
     "アラン": "arran", "ユベロ": "jubelo", "ユミナ": "yuliya", "ラング": "lang",
@@ -39,7 +39,7 @@ NAMES = {
     # unmapped, falls back to placeholder.svg like ローロー/クライネ.
     "リカード": "rickard",
     "カシム": "castor", "シリウス": "sirius", "バーツ": "barst",
-    "ウェンデル": "wendell", "サムトー": "samson", "ナバール": "navarre", "ノルン": "norne",
+    "ウェンデル": "wendell", "サムトー": "samuel", "ナバール": "navarre", "ノルン": "norne",
     "シーザ": "caesar", "ラディ": "radd",
     "フィーナ": "phina", "バヌトゥ": "bantu",
     "エッツェル": "etzel", "ヨーデル": "yodel", "ロジャー": "roger", "エルレーン": "arlen",
@@ -47,11 +47,16 @@ NAMES = {
     "エレミヤ": "eremiya", "ジェイク": "jake", "チキ": "tiki",
     "ダロス": "darros", "ベルフ": "belf", "ロベルト": "roberto",
     "チェイニー": "xane", "ベック": "beck",
+    "アベル": "abel", "エイベル": "abel",   # エイベル: a one-off wiki alt-spelling of アベル
+    "トムス": "dolph", "ウィロー": "willow", "シーマ": "sheena", "シーマ:": "sheena",   # シーマ:: a one-off wiki typo (missing closing bracket)
+    "トーマス": "tomas", "フロスト": "frost", "ウルフ": "wolf",
+    "サムソン": "samson", "オレルアン王": "aurelis king",
     # ダール: a one-off ch07 bandit boss (2 lines, dies calling the player
     # "murderer") - NOT the pirate Darros, who is a different character
     # (ダロス, confirmed via his wiki bio). No wiki match for ダール itself;
     # falls back to placeholder.svg like the other unresolved one-offs.
-    # ライデン (ch12): no wiki match found either; same fallback.
+    # ライデン (ch12), ミシェラン (ch16), ザガロ/ビラク/ロシェ (ch18): no
+    # wiki match found either; same fallback.
     # アストリア: a one-off flashback character (ch07, a loyal retainer
     # mentioned/seen only in a memory scene), no wiki match found - falls
     # back to placeholder.svg like リュッケ/ローロー/クライネ/ガイル/トラース.
