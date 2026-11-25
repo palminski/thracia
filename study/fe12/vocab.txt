@@ -3618,3 +3618,86 @@
 飲み明かす|のみあかす|to drink through the night
 飲む|のむ|to drink
 魔道学院|まどうがくいん|academy of magic
+一時|いっとき|a moment, a passing time (as in 一時の感情)
+一路|いちろ|directly, straight (toward a goal)
+介抱|かいほう|nursing, tending to (someone sick/injured)
+保護|ほご|protection
+先発|せんぱつ|going ahead, an advance party
+刃向かう|はむかう|to defy, to resist, to turn against
+北東|ほくとう|northeast
+囚人用|しゅうじんよう|for prisoners, prisoner-use
+団結|だんけつ|unity, solidarity
+地下牢|ちかろう|underground dungeon, prison cell
+壊滅|かいめつ|annihilation, destruction
+夢中|むちゅう|infatuated, absorbed
+女官|じょかん|court lady, lady-in-waiting
+布令|ふれい|proclamation, decree
+幽閉|ゆうへい|confinement, imprisonment
+後続|こうぞく|following, succeeding
+御意|ぎょい|as you wish, your will (archaic deferential)
+情熱|じょうねつ|passion
+感情|かんじょう|emotion, feeling
+支度|したく|preparation
+正規軍|せいきぐん|regular army
+深追い|ふかおい|pursuing too far, chasing too long
+清楚|せいそ|neat and simple, modest and pure
+権利|けんり|right (entitlement)
+檻|おり|cage
+程度|ていど|degree, extent
+粉砕|ふんさい|crushing, smashing
+素手|すで|bare hands
+総員|そういん|all members, everyone (in a unit)
+総攻撃|そうこうげき|full-scale attack
+罪人|ざいにん|criminal, sinner
+臆病|おくびょう|cowardice, timidity
+装備|そうび|equipment
+谷間|たにあい|valley
+貴方|あなた|you (polite, often used romantically)
+馬車|ばしゃ|carriage, cart
+鬼神|きしん|demon god, fierce god
+黒騎士団|くろきしだん|the Black Knight order
+破綻|はたん|collapse, breakdown
+悔い|くい|regret (noun)
+接する|せっする|to come into contact with, to be adjacent to
+白い|しろい|white
+薔薇|ばら|rose (the flower)
+気取る|きどる|to put on airs; to notice, to sense (something is amiss)
+月日|つきひ|the passage of time, days and months
+業を煮やす|ごうをにやす|to lose one's patience, to become exasperated
+熟す|じゅくす|to ripen, to mature (of a situation)
+捕まえる|つかまえる|to catch, to capture
+出立|しゅったつ|departure, setting out
+しびれを切らす|しびれをきらす|to lose patience, to grow impatient
+連れ帰る|つれかえる|to bring (someone) back, to take home
+出発|しゅっぱつ|departure
+すべて|すべて|all, everything
+見かけ|みかけ|appearance, outward look
+機|き|opportunity, the right moment
+きっかけ|きっかけ|a chance, an opportunity, a trigger
+まだ|まだ|still, not yet
+もういい|もういい|that's enough, never mind, forget it
+言いつける|いいつける|to instruct, to order; to tell on (someone)
+何としても|なんとしても|no matter what, by all means
+食い止める|くいとめる|to hold back, to check (an advance)
+ただし|ただし|however, but, provided that
+どこ|どこ|where
+追いかける|おいかける|to chase after, to pursue
+逃げのびる|にげのびる|to escape safely, to flee to safety
+思いのほか|おもいのほか|more than expected, unexpectedly
+これほど|これほど|to this extent, this much
+既に|すでに|already
+見せしめ|みせしめ|a warning example, an object lesson
+みじめ|みじめ|miserable, pitiful
+出向く|でむく|to go (to a place), to head out (to attend to something)
+みずから|みずから|oneself, personally
+忌々しい|いまいましい|annoying, infuriating, cursed
+万に一つ|まんにひとつ|one in ten thousand, the slimmest chance
+押し込める|おしこめる|to shove into, to confine, to cram into
+呼びかける|よびかける|to call out to, to appeal to
+数ヵ月|すうかげつ|several months
+少年|しょうねん|boy
+後にする|あとにする|to leave (a place) behind, to depart from
+おっかない|おっかない|scary, frightening (colloquial)
+言い渡す|いいわたす|to pronounce, to declare, to hand down (an order/sentence)
+苦戦|くせん|a hard fight, a struggle
+もがく|もがく|to struggle, to writhe

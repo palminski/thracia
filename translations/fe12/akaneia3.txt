@@ -1,0 +1,199 @@
+1	This takes place several days after Pales, the royal capital of Archanea, had fallen.
+2	A man and woman appeared in the town below Pales Castle.
+3	The man's name was Rickard; the woman's, Lena.
+4	Whoa! So this is Pales Castle, the so-called thousand-year palace? What a huge castle~.
+5	With a castle like this, there must be tons of treasure, right, Lena?
+6	...Rickard, can't we just stop doing this?
+7	Ehh!? But come on, we're righteous thieves, after all,
+8	risking our lives to steal, all so we can give money to the poor~.
+9	B-but...
+10	That said, this castle's so huge, and there are tons of guards on watch, so we can't just sneak in easily.
+11	So here's the thing, Lena. I'm gonna go find us a bodyguard, so just wait here a bit, okay?
+12	I'll be right back!
+13	Ah, please come back soon!
+14	Come on now, I just want you to patch me up a little.
+15	L-let go of me! I'm waiting for someone.
+16	Ah, come on. It's just a little.
+17	N-no! Let go!
+18	Hey, you... let that woman go.
+19	What's it to you? This ain't your business!
+20	...I see. Then it can't be helped.
+21	H-hey, hold on... you're joking, right?
+22	N-no way, you're... Navarre...! H-help me!
+23	......
+24	So your name is Navarre? I'm... Lena. Thank you so very much.
+25	...This area's dangerous. Be careful.
+26	Ah, Mr. Navarre! Please wait a moment.
+27	U-um... would you be willing to be our bodyguard?
+28	A bodyguard, you say?
+29	Yes. For reasons of our own, we're looking for someone who could become our bodyguard.
+30	...But I don't come cheap.
+31	M-money, well, Rickard will manage somehow... oh, um... are you really that expensive?
+32	We don't have much on hand... but we desperately need the manpower to save the villagers...
+33	......Fine, then. Tell me the details.
+34	Oh! Thank you so much, Mr. Navarre!
+35	Hey! Are you all right?
+36	The wound's shallow, hang in there.
+37	W-water...
+38	Water, huh? Here you go!
+39	Glug glug glug glug glug glug glug.
+40	Pbbhaaa!
+41	Ugh, that's gross. Hey, you okay?
+42	Haa... thank you. My name's Castor. And you?
+43	I'm Rickard.
+44	If you collapse in a place like this, you'll die. What on earth happened to you?
+45	At my home, I've got little siblings and a sick mother, and I really need money.
+46	I heard there might be someone in this city willing to hire me, so I made it here without eating or drinking anything, but...
+47	Hmm, I see.
+48	Oh, then why don't you join up with me! If things go well, I'll pay you well.
+49	Really!? Then I'll come along too!
+50	Rickard! Rickard!
+51	Huh? It's Lena! Lena........ Eh?
+52	U-um, who's that guy next to you?
+53	Rickard, this is Mr. Navarre. He saved me from a dangerous situation.
+54	......
+55	Whoaaa, he looks kinda scary!
+56	Oh, right, Lena. I found a companion too.
+57	I'm Castor, a hunter. Rickard here helped me out too.
+58	Nah, "helped" is way too strong a word~.
+59	Heh. Rickard, I'd misjudged you.
+60	I didn't really know much about the work thieves do,
+61	I thought they were all people who only did bad things, but you're different, aren't you.
+62	To save people, money is absolutely necessary, isn't it?
+63	W-well, yeah. S-something like that, I guess. Hahaha...
+64	M-my mom's sick, and I need money...
+65	You two...
+66	If you're lying... I'll cut out your tongues myself.
+67	A-ahahahaha... anyway, we've got our people together. Now let's hold a strategy meeting!
+68	This here's the floor plan of Pales Castle.
+69	My, Rickard, when did you get this?
+70	Huh!? T-this is... um, a traveler gave it to me.
+71	Rickard, stick out your tongue.
+72	Hieee! N-no, wait, um...
+73	I was just passing by the next room and it happened to be lying there, so I borrowed it for a bit.
+74	Oh, Rickard. Taking it without permission isn't right.
+75	That'll just get you mistaken for a thief.
+76	I'll go apologize for it later, so please don't do that anymore, all right?
+77	Yeah, I won't do it again. I promise.
+78	Rickard, hurry up and explain the plan.
+79	Huh? Oh, right, right.
+80	First, there's a wall here. I'll climb over it and open the gate.
+81	Then, once we get here, Mr. Navarre takes the lead.
+82	And me and Castor follow right behind,
+83	and we finish off whoever Mr. Navarre fails to cut down. That's the plan.
+84	I doubt anyone would survive my blade, but...
+85	Hieh! Scary, scary.
+86	Well, once we find the treasure, that's where I really get to show off.
+87	...Don't forget that I'm always watching.
+88	C-come on, Mr. Navarre! You think I'd skim off the top or something?
+89	Yeah, I do.
+90	Ugh. Ughh~ I'm working so hard trying to save people who are suffering,
+91	and yet even my own companions don't trust me... how pitiful can I get... waaaahh!
+92	Oh, Rickard! Don't cry...
+93	Mr. Navarre, that's too harsh. Rickard's feelings get hurt so easily...
+94	Waaahh! Lenaaa!
+95	Rickard, it's all right. I believe in you.
+96	Hmm, hmm... I see... so that's how you get people to trust you...
+97	...Rickard, get away from the sister.
+98	Y-yikes! Fine, fine!
+99	So, anyway, continuing from before, Lena, please follow along at the very back, okay?
+100	I'm coming along too?
+101	Well, if you don't come with us, there won't be anyone to heal our wounds when push comes to shove.
+102	Besides, Mr. Navarre says he won't come along either if you're not there.
+103	I don't recall saying any such thing...
+104	No, no, I just know these things~
+105	Mr. Navarre, you're actually the type who's soft on women, aren't you?
+106	See, you've got the sign of woman-trouble showing at the corner of your eye.
+107	You really are something... the way nonsense just pours out of your mouth like that.
+108	Hm? Castor, what are you doing?
+109	Taking notes on our conversation or something?
+110	Ah, no, this is... um, just for reference, I thought.
+111	...Are you planning to copy this guy and become a con artist too?
+112	Oh come on! I'm cheerful and cute, so people laugh and forgive me no matter what I do, but,
+113	it wouldn't suit Castor at all if he copied me~.
+114	Um... what's everyone whispering about?
+115	Ahaha. It's nothing, Lena.
+116	Well then, I'm gonna catch a little sleep, so good niiight.
+117	...What a glib fellow. Sister, I'm going to rest as well.
+118	All right. Good night, Mr. Navarre.
+119	It seems even the Crimson Swordsman Navarre has been thoroughly talked into things by Rickard's sweet-talking.
+120	Is that so? To me it looks more like Rickard's the one being bullied...
+121	Ahaha. You're a kind person, Sister. Well, I'll rest a bit too. What about you?
+122	I'll stay here a little longer.
+123	I see. ...But you shouldn't blame yourself too much.
+124	......Is helping people really such a difficult thing to do...
+125	Am I about to commit a sin...?
+126	Oh, God! Watch over us...
+127	Whoaa, there's treasure just sitting here waiting~.
+128	This is irresistible for a thief~. It really is Pales Castle, after all~.
+129	If I don't put my heart into opening these treasure chests, it'll be morning before I know it~.
+130	I won't let you through here. Don't take it personally.
+131	I'm a hired man too, gotta do the job. Come on, let's get started!
+132	Hey there! Miss!
+133	What is it? Don't go running around here, kid. It's dangerous.
+134	I ain't a kid. I'm a thief.
+135	Hey, won't you join up with us?
+136	What was that?
+137	I'm a thief, so opening treasure chests is a piece of cake for me.
+138	So you'd never be short on money. What do you say?
+139	Hey, kid. That story better be true.
+140	I told you, I ain't a kid. Well, if you don't trust me, I'll just go ask someone else.
+141	Hmm, sounds like an interesting story. I might just go along with it.
+142	But if you betray me, you'll regret it. Got it?
+143	That's fine. Then it's settled. I'll give you 500 gold up front, and the rest as a success bonus. How about that?
+144	500 gold? Heh, that's just about right. All right. I'll become your ally too.
+145	...So that's how it is, Pop.
+146	I see, sounds like an interesting deal.
+147	All right, I got it. I'll go along with you too.
+148	I knew you'd say that, Pop.
+149	Ho, you know me well. That's my one and only daughter for you.
+150	Life's a gamble where you win or lose it all. More than a sure bet,
+151	it's more fun when you don't know which way it'll fall.
+152	Hieee, no way~...
+153	Ahh... is this... a punishment...?
+154	I've... gone dull... have I...
+155	Mom... I'm sorry...
+156	What the hell are you?! Trying to snatch our treasure out from under us?!
+157	M-my treasure... dammi— ugh...
+158	Lord Camus! We've received word that thieves have broken into the royal palace!
+159	What? Attacking the royal palace's treasury — they're fearless, I'll give them that. All right, capture them all!
+160	Seize them! There they are! This way!
+161	Waah! L-let go of me, cut it ouuut!
+162	Ahh...!
+163	L-Lena!
+164	...Hah, who are you?!
+165	I am Camus of Gruenia. I've been entrusted with the keeping of Pales.
+166	You're the thieves who broke into Pales? Hmm... there's a sister among you too.
+167	Sister, what happened here? Why would you do such a thing?
+168	Are you General Camus?
+169	It's true, we broke in wanting the treasure here. But it was for the sake of the people of Archanea.
+170	Don't you know?
+171	How much the people of holy Archanea are suffering under the Dolhr army...
+172	Ever since the Dolhr army invaded,
+173	this Archanea has changed beyond recognition.
+174	Many people have had their homes burned, lost their land, and can't even eat properly.
+175	General Camus! Are you really all right with that?!
+176	Sister, I too feel pained at Archanea's miserable situation.
+177	But I am a soldier. As long as my homeland Gruenia's army is under Dolhr's command, I must obey the Emperor's orders.
+178	General Camus! Are you nothing but a pawn of Dolhr, then?
+179	If that's how you see it... it can't be helped.
+180	Please wait!
+181	General Camus, you're not truly a pawn of the Dolhr army, are you?
+182	You defied Emperor Medeus's orders and gave me my honor and freedom as a princess.
+183	In your heart, you must hate the Dolhr army too...
+184	...Perhaps so. But what can I possibly do about it...!
+185	Just let these people go, that's all I ask.
+186	Here, Sister, the treasure you obtained — I give it to you.
+187	Please, share it among those in need.
+188	You're Princess Nyna, aren't you? Oh, thank you so much! Now we can save the poor.
+189	General Camus, I beg you. Let these people go somewhere safe.
+190	Haha, if it's an order from Princess Nyna, then it can't be helped.
+191	Keep going straight this way and you should be able to leave the village. Now, go!
+192	Lucky! See ya, so long!
+193	General Camus, thank you so much. Please give my regards to Princess Nyna as well. I'll never forget this debt of gratitude for as long as I live.
+194	Lena, hurry, hurry~! Let's go~!
+195	Well then, take care!
+196	......
+197	Camus, the Black Knight of Gruenia.
+198	Although his homeland was allied with the Dolhr army, he himself did not think well of Dolhr.
+199	Was sheltering Nyna without killing her a small act of resistance against Dolhr... or was it something else...?

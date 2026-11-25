@@ -1,0 +1,168 @@
+1	Two years had passed since Pales, the so-called thousand-year palace, had been brought under the control of Camus, the Black Knight of Gruenia.
+2	Dolhr's Emperor Medeus had ordered Camus to seize control of Pales,
+3	but Camus, defying Medeus's command, had continued to shelter Princess Nyna within Pales.
+4	But Medeus, growing impatient with Camus, finally gave an order to his subordinate.
+5	Vulzark. You understand, don't you. I absolutely need Nyna. Capture her without killing her, and bring her to me.
+6	Leave it to me.
+7	However, if General Camus should prove to be a traitor, what should I do?
+8	If Camus resists, you may kill him. There's no need to hold back.
+9	As you command...
+10	Lord Camus!
+11	Word has come in that Dolhr's General Vulzark has set out this way.
+12	...I see. It seems Emperor Medeus has finally lost his patience.
+13	I was prepared for this... now then... what shall I do...
+14	Someone! Bring the princess here.
+15	General Camus, has something happened?
+16	Princess Nyna, it seems Medeus's imperial guard will arrive at Pales shortly.
+17	...The Dolhr army!? Whatever for?
+18	Of course, it's to take Nyna back to Dolhr — as a hostage against Archanea.
+19	No! I refuse! I won't go to a place like Dolhr!
+20	I know. Let's escape Pales right now.
+21	To the north, Duke Hardin of Aurelis still holds his power there. He should be able to protect you, Princess.
+22	Come, let's set out before it's too late. Princess, please prepare to depart.
+23	...Yes. But Camus. Will you be all right?
+24	If you do something like this, won't you put yourself in danger?
+25	Heh. What are you saying, now of all times... I knew that from the start.
+26	Then — have you finally made up your mind?
+27	Camus, if you'll abandon your country for me, then I...!
+28	Nyna. That's not it.
+29	I fear neither the Dolhrian Empire nor Medeus, but the kingdom of Gruenia is everything to me.
+30	I cannot betray it.
+31	But then... why are you...
+32	If you help me, you'll become a criminal.
+33	And still you say you'll stay in Gruenia? That way, you'll be killed!
+34	I once told you, Princess — that I would gladly give you my life whenever it was needed. That time has simply come.
+35	Camus...! No! I don't want to be saved at the cost of sacrificing you!
+36	Haha, Nyna, you're still a child.
+37	Think back to the day we first met, two years ago. You said it yourself, Nyna.
+38	That someday, surely, you would command the great army of the Archanean League and stand against the Dolhr army.
+39	That's what you've been desperately working toward these past two years, haven't you.
+40	The people call you the White Rose of Archanea, Nyna.
+41	Because though you appear modest and pure, the passion hidden within you gives courage to all who come near you.
+42	The time is ripening. Given just the right spark, the people will unite and stand against Dolhr.
+43	Would you throw away all that effort, swept away by a momentary feeling?
+44	Were you really so weak a person, Nyna?
+45	...Camus...
+46	I understand. I'll do as you say. But please remember just this much.
+47	For me, my feelings for you are everything!
+48	This isn't some fleeting feeling. I've gone on thinking of you all this time...
+49	At first I hated you, but even that was just me forcing myself...
+50	The truth is, I was head over heels for you from the moment we first met!
+51	I'm not some strong person. I was able to keep trying because you were there...! Because you were there, I've gone on living...!
+52	...Princess. That's enough. I understand...
+53	Belf, I leave Nyna in your care. Tell the ladies-in-waiting to hurry the preparations.
+54	Yes sir. Understood.
+55	Now, Princess Nyna. Let's get you ready!
+56	...Yes.
+57	Lord Camus! We Black Knights will accompany you as well!
+58	With our Black Knight order, we can crush Dolhr's forces easily. Please, give the order!
+59	No, that won't do.
+60	If I mobilize the regular army, the alliance between Gruenia and Dolhr will collapse.
+61	And if that happens, the young Prince Yubelo and the others held hostage will be killed,
+62	and Gruenia will be burned to the ground by Medeus. That alone, I cannot allow!
+63	Then, at the very least, please take the three of us with you.
+64	We'll desert the army. We won't cause trouble for our homeland, Gruenia.
+65	...I see...
+66	Thank you. I'm sorry for dragging even you into this...
+67	What are you saying. Now, Lady Nyna's preparations are complete as well. Let us go, Lord Camus.
+68	Good, then let's go! Don't let anyone else notice!
+69	Lord Vulzark! Princess Nyna has escaped from Pales.
+70	What did you say!?
+71	General Camus is with her as well. Along with that, it's said several knights are accompanying them.
+72	Camus, that bastard. So he's betrayed us after all. And where did they head?
+73	They say they're heading due north.
+74	Heading for Aurelis, is it. Right, order the whole army to head north!
+75	Whoever catches up first, join the fight. Before Nyna can flee into Aurelis, bring her back no matter what!
+76	You're Camus of Gruenia, you traitor! There's no escape now — surrender immediately!
+77	Gah... we were so close to Aurelis, and yet they've caught up with us.
+78	Nyna, we'll hold them off here. Go on ahead to Aurelis!
+79	Camus...! Please. If we're to flee, come with me too.
+80	At least until we reach Aurelis, I want to be with you.
+81	Nyna...
+82	Raiden, Belf, Roberto! We'll cross the mountains while protecting Nyna.
+83	There are many bandits in this area... if any dare to resist, cut them down. But don't chase them too far.
+84	Our objective is to deliver Nyna safely to Hardin in Aurelis. Understood!
+85	Yes sir!
+86	Nyna. Keep going and pass through the valley, flee to the fort in the northeast. That's the border of Aurelis.
+87	Camus...
+88	Don't worry, we'll protect the princess's person. Now, hurry!
+89	You there! Don't let your guard down. Though few in number, the enemy are the elite of the Gruenian Black Knight order.
+90	What's more, the Black Knight Camus is even equipped with the legendary weapon known as the lance Gradivus.
+91	I'll begin my advance as soon as the following units have gathered,
+92	so you lot, go ahead and chase down the enemy!
+93	If things go well, we might just manage to capture the slow-footed Nyna.
+94	Hey, hey, did you hear? They say a huge army's come attacking from the south!
+95	I'm gettin' outta here. I couldn't stand it if the treasure I finally got my hands on got taken from me.
+96	If you lot are gonna run too, now's the time! See ya!
+97	Hey! Can you still not capture them!?
+98	They seem to be struggling more than expected. The soldiers are terrified, saying Camus's strength is like that of a demon god.
+99	Then I'll strike him down myself! Give the order for a full assault to the whole army! And issue a proclamation to the mountain bandits as well!
+100	Tell them whoever captures Camus and the others will be given gold!
+101	Yes sir!
+102	That's strange...! No matter how many I cut down, the enemy doesn't seem to thin out.
+103	Are reinforcements coming up from behind...?
+104	But I can't afford to retreat. I still have this Gradivus!
+105	As long as I have this lance, I cannot allow myself to fall back!
+106	You're being pursued by Dolhr, aren't you... then please, take this. It should help you escape safely.
+107	I too am a citizen of Archanea... an ally of Lady Nyna. Now, please hurry...
+108	Camus, are you all right?
+109	There's no need to worry about me. Nyna, you mustn't stay here any longer.
+110	We'll hold the enemy back. Don't worry about me — hurry on ahead!
+111	Camus...
+112	Nyna, it's all right. I won't die — don't worry!
+113	Nyna... please stay safe...
+114	Ahh... Camus......
+115	I have no regrets... Lord Camus... please... go on ahead...
+116	To have been able to fight alongside you... I'm proud of that... Lord Camus...
+117	Lord Camus... I... this is as far as I go...
+118	You fool, defying Lord Medeus! Writhe in agony and die!
+119	I-impossible... a mere human... what... power...
+120	...All right, it seems I made it in time. Everyone, attack the Dolhr army! I'll go rescue Lady Nyna myself!
+121	You must be Lady Nyna. I am Hardin, younger brother of the king of Aurelis.
+122	Having heard word of this, I've come to receive you, Princess.
+123	There's no need to worry any longer. I, Hardin, will protect you with my life, Lady Nyna.
+124	You are... Aurelis's... Duke Hardin, aren't you.
+125	I am Nyna... please... take care of...
+126	Lady Nyna! Please, stay with me!
+127	Hey, someone! Bring a priest! And water! Hurry! Hurry up!
+128	[Branching starts from here]
+129	Camus, you truly are the Black Knight that Gruenia takes pride in. An entire battalion was wiped out for the sake of just one man.
+130	I never imagined it would come to this. Truly, an unbelievable strength.
+131	But that's all over now. Your sword is already broken, and your lance is lost. However strong you are, Camus, you can't fight with bare hands.
+132	...Indeed... it seems... I'm at my limit...
+133	If you surrender quietly, I won't treat you badly. It's time to give up.
+134	...Understood, do as you like. ...My duty is done...
+135	Good, seize Camus!
+136	Yes sir!
+137	Right, you've got him. Then shove him into a prisoner's cage and have a cart drag it along.
+138	Let everyone see him the whole way to Dolhr, as a warning example for traitors.
+139	Of course, he won't need any clothes! Just give him enough food to keep him from dying.
+140	Let everyone laugh at the pitiful sight of the hero Camus, wahahahaha!
+141	Nyna... I wonder if you made it safely to Aurelis.
+142	Nyna... forgive this cowardly man. Nyna... I......
+143	Camus... you truly are the Black Knight that Gruenia takes pride in.
+144	!Medeus......!
+145	Be proud, Camus. Your fighting is what brought even me all the way out here.
+146	An entire battalion was wiped out for the sake of just you alone, and even Vulzark was struck down.
+147	That I myself would have to deal with this personally... the last time I was made to feel that was because of that cursed Anri.
+148	But that too is over now. Your sword is already broken, your lance lost. Even you, Camus, cannot fight bare-handed.
+149	...Indeed... it seems... I'm at my limit...
+150	With me standing right before you, there's no longer even a one-in-ten-thousand chance...
+151	It's time to give up. Surrender quietly.
+152	...Understood, do as you like. ...My duty is done...
+153	Soldiers, seize Camus.
+154	Yes sir!
+155	Shove him into a prisoner's cage and have a cart drag it along.
+156	Let everyone see him the whole way to Dolhr, as a warning example for traitors.
+157	Of course, he won't need any clothes. Just give him enough food to keep him from dying.
+158	Let everyone laugh at the pitiful sight of the hero Camus...
+159	Nyna... I wonder if you made it safely to Aurelis.
+160	Nyna... forgive this cowardly man. Nyna... I......
+161	Around the time Princess Nyna was being nursed back to health by Hardin's own hand,
+162	Camus, shoved into a prisoner's cage, was on his harsh and grueling journey to Dolhr.
+163	Afterward, Camus had every right stripped from him by Medeus,
+164	and came to be imprisoned in a dungeon in Dolhr.
+165	Princess Nyna, taken under the protection of Hardin of Aurelis,
+166	called out across the entire continent for the rebirth of the Archanean League and the fight against the Empire.
+167	And then, several months later. One boy, answering Nyna's call, left his island behind.
+168	That boy's name was Marth...
