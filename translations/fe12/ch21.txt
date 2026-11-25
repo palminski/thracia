@@ -1,0 +1,148 @@
+1	Guided by the great sage Gotoh,
+2	Marth and the others made their way to the <Valley of the Wyverns>, located in northern Macedon.
+3	It was an untamed land where wild wyverns soared and barbarian tribes held sway.
+4	But there was no time to stop and rest.
+5	The fate of the world now rested in Marth's hands!
+6	Prince Marth, word has come in. According to the people living nearby…
+7	A young dragon knight, gravely wounded and near death, apparently appeared in that village a little while ago…
+8	A dragon knight? Who could it possibly be?
+9	I don't know. But... that man bore wounds so deep it's a wonder he's even alive, and yet…
+10	He was apparently calling out Prince Marth's name, as if in delirium…
+11	...! Let's go to the village. I want to find out who that person is. I have to meet them…
+12	Emperor Hardin of Archanea has fallen. The long war has come to an end here.
+13	But the sisters who were abducted — Gharnef's trickery — their whereabouts are still unknown.
+14	But Lord Gotoh has shown us where we must go. Those men are at the Altar of the Dragon, where the Earth Dragons sleep.
+15	As you heard, we must seal away the Earth Dragons no matter what.
+16	If countless Earth Dragons were to awaken, this world would become a living hell…
+17	But fortunately, the Sealing Shield was completed once it gained the Dark Orb. With it, Prince Marth will surely be able to seal the Earth Dragons.
+18	Gharnef should be at the Altar of the Dragon, along with the abducted sisters. Let us head for the Altar of the Dragon.
+19	Jagen, whereabouts is this? Macedon? Or Dolhr?
+20	This is right on the border, actually. They say this area is where Macedon's wyverns are bred.
+21	However, since ferocious barbarian tribes rule here,
+22	even Macedonian soldiers apparently never set foot deep into the interior.
+23	So this is the Valley of the Wyverns…
+24	Even from what we've scouted, there are great numbers of wyverns and barbarians gathered in packs.
+25	Prince Marth, your orders. I'll go on ahead and sweep away the enemy.
+26	Understood. Let's go then, Chris.
+27	What happened to my sisters... I have a terrible feeling about this.
+28	Jagen, whereabouts is this? Macedon? Or Dolhr?
+29	This is right on the border, actually. They say this area is where Macedon's wyverns are bred.
+30	However, since ferocious barbarian tribes rule here,
+31	even Macedonian soldiers apparently never set foot deep into the interior.
+32	So this is the Valley of the Wyverns…
+33	Even from what we've scouted, there are great numbers of wyverns and barbarians gathered in packs.
+34	This will be like the Path of Anri... no, the fighting here is sure to be even harsher than that. Prince Marth, please be careful.
+35	Understood. Let's go then, Chris.
+36	What happened to my sisters... I have a terrible feeling about this.
+37	Ohhh, Marth!
+38	You're...!
+39	...!? Who are you?! One of the barbarians?
+40	It's alright, Chris. He's Ymir, a comrade from the last war.
+41	A kind and brave man who fought alone to protect the villagers.
+42	I'm Ymir. Heard Marth was fightin', so I came too.
+43	I see... Forgive me, Sir Ymir! That was quite rude of me.
+44	I don't mind none. Guess my face is a bit scary, that's true.
+45	What's your name, then?
+46	Yes, sir! I'm Chris, a royal guard of Altea.
+47	Chris! That's a heck of a name. Look forward to workin' with ya.
+48	Yes, sir!
+49	Ohhh, Marth!
+50	You're...!
+51	Who are you?! Prince Marth, please stand back.
+52	It's alright, Chris. He's Ymir, a comrade from the last war.
+53	A kind and brave man who fought alone to protect the villagers.
+54	I'm Ymir. Heard Marth was fightin', so I came too.
+55	I-I see... My apologies, Sir Ymir. Please forgive my rudeness.
+56	I don't mind none. Guess my face is a bit scary, that's true.
+57	What's your name, then?
+58	Yes. I am Chris, a royal guard of Altea.
+59	Chris! That's a heck of a name. Look forward to workin' with ya.
+60	Yes.
+61	Beyond the mountain, there's a low hill called the Altar of the Dragon.
+62	Lately, they say eerie growls can be heard from around there.
+63	The old folks are afraid that demons have come back to life.
+64	You lot better not go anywhere near there either.
+65	This is the Valley of the Wyverns. Don't set foot any further than this.
+66	You'll be burned alive by terrifying dragons.
+67	……………
+68	Brother...? Could it be... are you here...?
+69	...Minerva, is it...
+70	...! Those wounds...! How could... I need to treat them right away!
+71	It's useless... this wound is beyond saving.
+72	More importantly... call for Prince Marth. There's something I must hand over to him.
+73	The prince will be here soon. Brother, stay with me! I'll treat your wounds right now—
+74	Heh... of all people, to be saved by you, of all people...
+75	Gh... hff...!
+76	Brother!
+77	Minerva... I have a request. When I die... give this tome to Prince Marth.
+78	This is as far as I go... the rest... is up to you...
+79	Ah... Brother...
+80	...! That's not like you at all, talking like a weakling! Since when have you become so weak?
+81	Always strong and proud... relying on no one, carving your own path alone... weren't you that kind of man, Brother?
+82	I won't accept it! You can give it to him yourself, without relying on your little sister's help.
+83	Heh... well said...
+84	So, Brother... you mustn't die here. Please, live...
+85	Prince Michalis!? Why are you here, of all places?
+86	And you're badly wounded. What on earth happened?!
+87	...Marth... I've been waiting... for you...
+88	Eh!?
+89	...This...
+90	...! This is the Starlight tome — you're giving this to me?!
+91	That's right... against him... Gharnef, only this spell will work. I took it from him...
+92	From Gharnef!? Where is he?
+93	The Altar of the Dragon...
+94	Heh... how pathetic... that a man like me... should fall to the likes of Gharnef...
+95	Marth... I beg you... I won't last much longer.
+96	Tell Minerva... in my place... to save... Maria... tell her that...
+97	Michalis!
+98	Prince... I leave Maria to you... guh.
+99	So this is the Altar of the Dragon... the place where the Earth Dragon tribe was sealed away by the Divine Dragon Naga...
+100	Medeus could no longer bear the way humans scorned the Manaketes.
+101	And so, he gathered the other dragon tribes, formed the Dolhrian Empire, and sought to destroy humanity.
+102	The first time, Anri struck him down; the second time, you did.
+103	But the Earth Dragon tribe, with their immense life force, cannot be destroyed so easily... even now, he sleeps in this altar.
+104	He'll revive again!?
+105	No, however much he may be of the Earth Dragon tribe,
+106	once he falls asleep, he shouldn't wake for a hundred years.
+107	The next time Medeus awakens, he will become a terrifying Dark Dragon...
+108	No... wait... could it be... I see... that's why Gharnef...
+109	Eh, what's wrong, Lord Gotoh!?
+110	Prince Marth. I've finally understood the reason the sisters were taken away.
+111	Gharnef intends to use them to bring about Medeus's revival.
+112	They say that to hasten a dragon's awakening, the life force of a pure, noble woman is required.
+113	Knowing this, Gharnef took the sisters away.
+114	Then you're saying my sisters are all somewhere inside this altar?
+115	Indeed... Marth, we must hurry. The sisters are in danger.
+116	Medeus is... trying to revive once again!!
+117	Sir Ymir, my apologies for earlier.
+118	It's fine. I don't mind none. A look like mine is a rare sight, after all.
+119	This outfit's real warm, though. Can't figure why nobody else wears it.
+120	Is it warm?
+121	Yep, warm even in winter.
+122	Say, wanna try puttin' this on?
+123	It's a hat made from beast hide. Put it on and you'll see right away.
+124	This is... quite a fine hat.
+125	Bet it'd suit ya. Wanna give it a try?
+126	[Branch — choosing "Yes"]
+127	Yes, I'd love to try it on.
+128	Ohh! Glad to hear ya say that.
+129	It'll suit ya for sure. No doubt about it.
+130	[Branch — choosing "No"]
+131	No, I'll have to pass.
+132	That so... shame, but can't help it.
+133	I'm sorry. After you went to the trouble of offering...
+134	It's fine, it's fine. I don't mind none.
+135	Brother……
+136	Brother... why... why did it come to this...
+137	I... I truly never wanted to fight against you...!
+138	I just wanted things like before... together with you and Maria...
+139	Brother...... bro... ther......!
+140	...Your tears... how long has it been since I last saw them...
+141	Eh...? Ah, Brother!? Don't tell me...
+142	Dying while being pitied by my own sister isn't a tale I much care for...
+143	The man you know... isn't one to die in a place like this. Isn't that right, Minerva?
+144	Brother...! Oh, Brother!
+145	Hmph, don't misunderstand, Minerva. You and I are still enemies... that hasn't changed.
+146	I simply couldn't bear to watch your pathetic state, so I'm lending a hand — nothing more.
+147	Heh, that's a relief. Sounds like you're back to your usual self, Brother.
+148	Understood. Until the Dark Dragon is defeated, I'll borrow your strength, Brother.

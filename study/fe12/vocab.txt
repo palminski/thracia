@@ -2863,3 +2863,217 @@
 光る|ひかる|to shine, to glitter
 蛮行|ばんこう|outrage, brutal act
 間違い|まちがい|mistake, error
+聖都|せいと|holy capital, sacred city
+内乱|ないらん|civil war, internal strife
+捕える|とらえる|to catch, to capture
+倍する|ばいする|to double
+埋め尽くす|うめつくす|to fill up completely
+流れる|ながれる|to flow, to pass (of time)
+両国|りょうこく|both countries
+先頃|さきごろ|recently, the other day
+撤退|てったい|withdrawal, retreat
+狼騎士団|ろうきしだん|the Wolf Knights
+一部|いちぶ|a part, some
+長|おさ|leader, chief, head
+現状|げんじょう|present situation, status quo
+暗黒司祭|あんこくしさい|Dark Pontifex
+最早|もはや|already, by now (too late)
+生還|せいかん|safe return, survival
+同志|どうし|comrade, fellow member
+やり切れない|やりきれない|unbearable, more than one can stand
+迂闊|うかつ|careless, thoughtless
+集結|しゅうけつ|massing, assembly (of troops)
+迎え入れる|むかえいれる|to welcome in, to take in
+長引く|ながびく|to drag on, to be prolonged
+最強|さいきょう|strongest
+名高い|なだかい|famous, renowned
+最高司令官|さいこうしれいかん|supreme commander
+伯爵|はくしゃく|count, earl
+見かねる|みかねる|to be unable to stand by and watch
+神様|かみさま|god
+わたしたち|わたしたち|we, us
+気の毒|きのどく|pitiable, a shame
+引き裂く|ひきさく|to tear apart
+むごい|むごい|cruel, brutal
+飢える|うえる|to starve, to hunger
+嘆かわしい|なげかわしい|lamentable, deplorable
+許し|ゆるし|permission, forgiveness
+詫び|わび|apology
+あなた方|あなたがた|you (plural, polite)
+反対|はんたい|opposition
+私たち|わたしたち|we, us
+禁じる|きんじる|to forbid, to prohibit
+禁|きん|prohibition, ban
+連れ戻す|つれもどす|to bring back, to retrieve
+俺たち|おれたち|we (informal, male)
+覚ます|さます|to wake up, to open (one's eyes)
+間もない|まもない|not long since
+悪人|あくにん|villain, evil person
+善悪|ぜんあく|good and evil
+見分ける|みわける|to distinguish, to tell apart
+別人|べつじん|a different person
+見て見ぬふりをする|みてみぬふりをする|to pretend not to see, to turn a blind eye
+度|たび|time, occasion (each time)
+乱心|らんしん|madness, derangement
+目を背ける|めをそむける|to look away, to avert one's eyes
+耳をふさぐ|みみをふさぐ|to block one's ears, to shut out
+言い聞かせる|いいきかせる|to tell oneself, to convince oneself
+お方|おかた|that person (honorific)
+誤る|あやまる|to make a mistake, to err
+おれたち|おれたち|we (informal, male)
+貴様ら|きさまら|you (plural, derogatory)
+万歳|ばんざい|long live, hurrah
+ふさわしい|ふさわしい|fitting, suitable
+閉じこもる|とじこもる|to shut oneself in
+酒|さけ|alcohol, sake
+失意|しつい|despair, disappointment
+おかす|おかす|to commit (an error, a crime)
+復活|ふっかつ|revival, resurrection
+もつ|もつ|to hold, to last
+そなたら|そなたら|you (plural, archaic)
+足元|あしもと|one's feet, one's footing
+苦労|くろう|trouble, hardship
+手足|てあし|limbs, hands and feet
+宝物|たからもの|treasure
+嘆く|なげく|to lament, to grieve
+亡骸|なきがら|corpse, remains
+胸|むね|chest, breast, heart
+虫酸が走る|むしずがはしる|to make one's skin crawl, to turn one's stomach
+泣き叫ぶ|なきさけぶ|to cry and scream, to wail
+見物|みもの|a sight worth seeing, a spectacle
+生易しい|なまやさしい|easy, simple (usu. with negative)
+覆う|おおう|to cover
+見本|みほん|example, sample, model
+恩知らず|おんしらず|ingratitude, an ingrate
+利く|きく|to work, to function, to be effective
+歪む|ひずむ|to be warped, to be twisted, to be distorted
+偽善者|ぎぜんしゃ|hypocrite
+味わう|あじわう|to taste, to experience
+恐怖|きょうふ|fear, terror
+判明|はんめい|becoming clear, coming to light
+放る|ほうる|to throw, to abandon, to leave alone
+慰め|なぐさめ|comfort, consolation
+おめおめ|おめおめ|shamelessly, disgracefully
+すばらしい|すばらしい|wonderful, splendid, magnificent
+内部|ないぶ|interior, inside
+付近|ふきん|vicinity, nearby area
+焼く|やく|to burn, to set fire to
+あっさり|あっさり|readily, easily, simply
+おぞましい|おぞましい|horrific, dreadful
+ほほえむ|ほほえむ|to smile
+孤児院|こじいん|orphanage
+戦災|せんさい|war damage, wartime disaster
+犠牲者|ぎせいしゃ|victim
+住人|じゅうにん|resident, inhabitant
+瀕死|ひんし|near death, dying
+竜騎士|りゅうきし|dragon knight, wyvern rider
+うわ言|うわごと|delirious talk, raving
+地獄|じごく|hell
+幸い|さいわい|fortunately, luckily
+産地|さんち|place of production, place of origin
+奥地|おくち|interior, remote region
+踏み入れる|ふみいれる|to step into, to set foot in
+掃討|そうとう|mopping-up, clean sweep
+小高い|こだかい|slightly elevated, hilly
+丘|おか|hill
+うなり声|うなりごえ|a growl, a groan
+焼き殺す|やきころす|to burn to death
+弱音|よわね|a weak complaint, a whine
+気高い|けだかい|noble, lofty
+頼る|たよる|to rely on, to depend on
+開く|ひらく|to open (here: to carve open a path)
+厚意|こうい|kindness, good will
+行い|おこない|conduct, deed, act
+我慢|がまん|patience, endurance, self-restraint
+目論む|もくろむ|to scheme, to plot
+汚れる|けがれる|to be defiled, to become impure
+生命力|せいめいりょく|life force, vitality
+侮る|あなどる|to look down on, to make light of, to underestimate
+姉上|あねうえ|elder sister (honorific)
+移動|いどう|movement, relocation
+立ち止まる|たちどまる|to stop, to halt
+深手|ふかで|a deep wound, a serious injury
+負う|おう|to bear, to suffer (an injury), to carry
+書|しょ|document, writing, book
+絶大|ぜつだい|immense, tremendous
+地竜族|ちりゅうぞく|the Earth Dragon tribe
+岩山|いわやま|rocky mountain
+天空|てんくう|the heavens, the sky
+階段|かいだん|stairs, staircase
+らせん状|らせんじょう|spiral-shaped, helical
+岩肌|いわはだ|bare rock surface
+うなり|うなり|a groan, a growl, a roar
+地竜王|ちりゅうおう|Earth Dragon King
+整える|ととのえる|to prepare, to put in order
+魔竜族|まりゅうぞく|demonic dragon-folk, corrupted dragon tribe
+ひそむ|ひそむ|to lurk, to hide, to be concealed
+ファルシオン|ファルシオン|Falchion (the legendary holy sword)
+脱ぐ|ぬぐ|to take off, to remove (clothing)
+とおり|とおり|as, in the way that
+神竜|しんりゅう|Divine Dragon
+奪い去る|うばいさる|to steal away, to plunder
+野生|やせい|wild, untamed
+百年|ひゃくねん|one hundred years
+早める|はやめる|to hasten, to speed up
+冬|ふゆ|winter
+皮|かわ|hide, skin, leather
+さげすむ|さげすむ|to despise, to look down on
+暗黒皇帝|あんこくこうてい|Dark Emperor
+歴史|れきし|history
+黄金|おうごん|gold
+都|みやこ|capital city
+一日|いちにち|one day
+滅び去る|ほろびさる|to perish completely, to vanish
+解放者|かいほうしゃ|liberator
+口々に|くちぐちに|one after another, each in their own words
+親衛隊|しんえいたい|royal guard, bodyguard corps
+込める|こめる|to put into, to imbue
+旗|はた|flag, banner
+かかげる|かかげる|to hoist, to raise (a flag)
+持たせる|もたせる|to have someone carry, to let someone hold
+玉座|ぎょくざ|throne
+様方|さまがた|honorific plural of 様 (ladies, everyone)
+成す|なす|to accomplish, to achieve
+今一度|いまいちど|once more, again
+念を押す|ねんをおす|to make sure, to remind firmly
+地に落ちる|ちにおちる|to fall to the ground, to be disgraced
+正気|しょうき|sanity, right mind
+手にする|てにする|to get one's hands on, to obtain
+目を覚ます|めをさます|to wake up, to come to one's senses
+腐る|くさる|to rot, to go bad
+死に様|しにざま|the manner of one's death
+臣下|しんか|vassal, subject
+分際|ぶんざい|one's standing (usu. derogatory, "mere")
+見下げる|みさげる|to look down on, to despise
+相変わらず|あいかわらず|as always, unchanged
+憎い|にくい|hateful, hated
+子孫|しそん|descendant
+まつりあげる|まつりあげる|to set someone up (as a figurehead)
+つけあがる|つけあがる|to get carried away, to become impudent
+恐ろしさ|おそろしさ|terror, fearsomeness
+画面|がめん|screen
+封印の盾|ふういんのたて|the Sealing Shield
+まやかし|まやかし|deception, trick
+ひきあげる|ひきあげる|to pull back, to withdraw
+なりすます|なりすます|to impersonate, to pose as
+まいる|まいる|to come, to go (humble)
+通す|とおす|to let through, to show in
+場面|ばめん|scene
+転換|てんかん|change, switch
+吸い込む|すいこむ|to suck in, to absorb
+先程|さきほど|a short while ago, earlier
+姉上たち|あねうえたち|(my) sister and the others
+気がかり|きがかり|worry, concern
+永い|ながい|long, eternal
+はいあがる|はいあがる|to crawl up, to claw one's way up
+焼き尽くす|やきつくす|to burn up completely, to incinerate
+彼奴ら|きゃつら|those guys (rough, derogatory)
+山岳|さんがく|mountains
+営む|いとなむ|to run, to operate (a business)
+表向き|おもてむき|outwardly, ostensibly
+名ばかり|なばかり|in name only
+施設|しせつ|facility
+あやしげ|あやしげ|suspicious-looking
+教え|おしえ|teaching, doctrine
+施す|ほどこす|to administer, to bestow, to give
+地下道|ちかどう|underground passage, tunnel

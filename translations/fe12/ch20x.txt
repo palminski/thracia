@@ -1,0 +1,93 @@
+1	Chris, Prince Marth, this way. Please watch your step…
+2	It's dark. With visibility like this... we'll have trouble if it comes to a fight.
+3	The Order's children have grown up in this darkness the whole time… with no will or heart of their own, just moving their limbs as they're ordered, like puppets…
+4	Katarina…
+5	But I'm... not like that anymore.
+6	Chris... I want to be of use to you. This feeling, at least, is mine alone.
+7	It's not something someone ordered into me… It's my own heart… my treasure.
+8	Let's go, Chris.
+9	Chris, Prince Marth, this way. Please watch your step…
+10	It's dark… With visibility like this... we'll likely have trouble if it comes to a fight.
+11	The Order's children have grown up in this darkness the whole time… with no will or heart of their own, just moving their limbs as they're ordered, like puppets…
+12	Katarina…
+13	But I'm... not like that anymore.
+14	Chris... I want to be of use to you. This feeling, at least, is mine alone.
+15	It's not something someone ordered into me… It's my own heart… my treasure.
+16	Let's go, Chris.
+17	Prince Marth, this way, it seems. Please watch your step.
+18	It's dark. So this is the kind of place Katarina and the others lived in…
+19	……
+20	Fighting in this darkness will be difficult… Prince Marth, please be careful.
+21	We've learned something about the assassins' organization.
+22	It seems those men were lackeys of Hardin and Gharnef.
+23	We cannot leave those assassins who keep targeting Prince Marth unchecked.
+24	Even without my saying so, I imagine you already intend to… but let us settle things with the assassins here.
+25	The Altean army, here?
+26	My, that worthless doll betrayed me, did she… I never imagined she'd slip free of my control.
+27	But you don't know, do you? There are plenty of dolls here even better than you.
+28	Now then, my dear children. Some wicked grown-ups have come here.
+29	Darkness is our friend. Even if the enemy can see nothing, we can see perfectly well.
+30	Give them a taste… of fear.
+31	The Altean army, here?
+32	My, how wonderful.
+33	Now then, my dear children. Some wicked grown-ups have come here.
+34	Darkness is our friend. Even if the enemy can see nothing, we can see perfectly well.
+35	Give them a taste… of fear.
+36	Honestly, my children… they really are nothing but worthless trash.
+37	To think they couldn't even dispose of the likes of these.
+38	It seems I'll have to show them an example myself.
+39	Lady Eremiya…
+40	Oh my, it's the broken doll. Ungrateful trash, or should I say traitorous trash — which do you prefer?
+41	I'm surprised you dare show your face before me so shamelessly, Aine.
+42	Seeing you again is painful… so very painful. I'd almost rather die here…
+43	But if it's to be of use to Chris, I won't run away…
+44	A worthless doll, talking as if she were human… The only word you're allowed to say is "yes."
+45	I'll make sure that mouth can't even do that, right now.
+46	My... children…
+47	Prince Marth, we've secured the interior.
+48	Now Prince Marth won't be targeted by assassins any longer.
+49	I understand. Thank you.
+50	According to the villagers nearby…
+51	That woman, Eremiya, was apparently originally a kind-hearted priestess who saved orphans of war.
+52	But after the orphanage was burned down in the war and the children were all killed… she became like a different person, they say.
+53	So she, too, was a victim of the war. That doesn't erase her crimes… but it's a story with no salvation.
+54	But at least, this way, there won't be any more victims like Katarina.
+55	You're right. That's at least some small comfort.
+56	Well then, let's go, Chris! We still have things we need to do.
+57	Yes, sir!
+58	Prince Marth, the battle is over.
+59	Now Prince Marth won't be targeted by assassins any longer.
+60	I understand. Thank you.
+61	According to the villagers nearby…
+62	That woman, Eremiya, was apparently originally a kind-hearted priestess who saved orphans of war.
+63	But after the orphanage was burned down in the war and the children were all killed… she became like a different person, they say.
+64	So she, too, was a victim of the war. That doesn't erase her crimes… but it's a story with no salvation.
+65	But at least, this way, there won't be any more victims like Katarina.
+66	You're right. That's at least some small comfort.
+67	Well then, let's go, Chris! We still have things we need to do.
+68	Yes, Prince Marth.
+69	…Hmph…
+70	…So you were defeated after all… Eremiya.
+71	Lord Gharnef…
+72	I'm... sorry... I failed... to carry out your orders...
+73	Now, now, there's no need to apologize. The ritual to revive the Dark Dragon will begin soon…
+74	You and your underlings served their purpose in capturing the sisters who will be the sacrifices.
+75	Kukuku. It seems casting my spell on you was worthwhile after all…
+76	...? You cast... a spell on me...?
+77	Yes. You don't remember? No wonder — I took that memory from you with my magic as well.
+78	Long ago, you... grieved, didn't you. Clutching the bodies of the orphans who died in the war to your chest.
+79	Wondering what you should have done for these children so that they might go on living…
+80	I... didn't want those children... to die...
+81	And so, I taught you. A way to make the children strong.
+82	It was a somewhat twisted method, but just as you wished, the children grew strong.
+83	Well? Is it coming back to you now?
+84	That's right, I... to those children...
+85	Kuku... seeing hypocrites like you and Marth makes my skin crawl.
+86	You, in despair over the orphans' deaths, fell under my spell all too easily.
+87	And just as I taught you, you began gathering the children and putting them through horrific training.
+88	The sight of the children crying and screaming… and you, smiling as you watched… fofo, it was quite a sight to behold.
+89	Ah… ahh…… aaahhh……
+90	…My… my children… aaaaah…!
+91	Fofo… rest easy, Eremiya. Your despair is nothing — a mere trifle.
+92	This world will soon be covered in true despair…
+93	Look forward to it, Marth. Fofofo…
