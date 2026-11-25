@@ -1,0 +1,154 @@
+1	Using Gotoh's great Warp, Marth and his companions were instantly transported to the outskirts of Altea,
+2	and at last began the battle to liberate their homeland.
+3	But the Archanean army's commander, General Abel,
+4	ordered the Knights of Gra to charge in, buying time,
+5	while he himself prepared a shockingly underhanded scheme,
+6	lying in wait to crush the Altean army in one stroke.
+7	With their beloved homeland before them once more, Marth and his companions' battle begins anew.
+8	"Retake the royal capital, Anri!! Let us reclaim our homeland!"
+9	Prince Marth's voice rang out across the clear Altean sky.
+10	His journey, filled with hardship, was at last about to reach one of its goals.
+11	Lord Marth, it's time for the war council.
+12	Kris, than— eh?
+13	Th-that hairstyle...?
+14	Lord Xane gave it to me.
+15	He said it's a hair ornament that makes the wearer stronger.
+16	I had to change my hairstyle too, but if it means I can get stronger...
+17	...Xane's doing, as I thought. What a troublesome fellow...
+18	What did you say!? Abel is on the enemy's side...!?
+19	Indeed... unfortunately, it seems to be an undeniable fact.
+20	Lord Marth, Sir Jagen, what's happened?
+21	Kris. Let me tell you about Abel as well.
+22	Before you joined us, Abel was an Altean knight who fought alongside Cain.
+23	But he's retired from knighthood now, and was living in Altea together with Est...
+24	The enemy Archanean army occupying Altea... they say Abel has joined their ranks.
+25	!! You mean he's sided with the enemy?
+26	So it seems. But... I can hardly believe it.
+27	Sir Jagen. I've never met Lord Abel myself, but...
+28	I can't believe that a man who served Lord Marth as an Altean knight would betray his homeland without reason.
+29	There must be some circumstance behind this.
+30	Mm, true enough... Abel wouldn't betray Lord Marth otherwise.
+31	I think so too. Jagen, Kris, let me go talk with Abel myself.
+32	If I go, I'm sure Abel will tell me the reason.
+33	What did you say!? Abel is on the enemy's side...!?
+34	Indeed... unfortunately, it seems to be an undeniable fact.
+35	Lord Marth, Sir Jagen, what's happened?
+36	Kris. Let me tell you about Abel as well.
+37	Before you joined us, Abel was an Altean knight who fought alongside Cain.
+38	But he's retired from knighthood now, and was living in Altea together with Est...
+39	The enemy Archanean army occupying Altea... they say Abel has joined their ranks.
+40	!! You mean he's sided with the enemy?
+41	So it seems. But... I can hardly believe it.
+42	Sir Jagen. I've never met Lord Abel myself, but...
+43	I can't believe that a man who served Lord Marth as an Altean knight would betray his homeland without reason.
+44	There must be some circumstance behind this.
+45	Mm, true enough... Abel wouldn't betray Lord Marth otherwise.
+46	I think so too. Jagen, Kris, let me go talk with Abel myself.
+47	If I go, I'm sure Abel will tell me the reason.
+48	It was a harsh journey, but we have crossed Anri's Way.
+49	At the Ice Dragon Temple, Lord Marth received the Lightsphere from Lord Gotoh.
+50	With this, we can now stand against the Darksphere that Hardin holds. Now is the time to reclaim our homeland.
+51	I'm sorry, Abel... it's all because of me...
+52	General, the remnants of the Altean army, whose whereabouts had long been unknown, have returned.
+53	I see... heh heh. That's convenient. Let's draw them in and finish them off in one blow.
+54	Understood. But what shall we do about that man?
+55	The Paladin Abel, is it.
+56	If he should betray us, no matter! Kill the hostage girl!!
+57	He's a man who once left the army behind — surely he won't swear loyalty to the prince again, not at this point.
+58	Heh heh... I wonder how they'll fight with Abel turned against them... this should be worth watching...
+59	Prince Marth, I have been waiting for you. So you have returned.
+60	!! You're Dolph!
+61	Why would you, a general of Archanea, come to me...?
+62	I have already cast aside my generalship and left Emperor Hardin's service.
+63	There is no justice in Archanea now. Justice lies with you, with Altea. That is why I have come here.
+64	I see. Then will you fight alongside us as well, Lord Dolph?
+65	Indeed. I shall prove my trustworthiness through this battle.
+66	Welcome, Prince, it's wonderful that you've come. We've been waiting to give you this.
+67	However, this village and the neighboring one aren't on good terms, and when they learned the prince had come here, the neighboring village shut its gates.
+68	Don't worry about it. This village can offer you something far better than that neighboring one anyway.
+69	*Right village: Obtained a Dew of Strength. *Left village: Obtained a Dracoshield.
+70	It seems a great many enemies are hiding in the fort. Don't let your guard down.
+71	Oh my, you two... wherever have you been?
+72	No one knew where you'd gone for so long — everyone was terribly worried.
+73	The kingdom of Gra may be standing against Altea, but...
+74	I bet they're really just being dragged along by their ally, Archanea.
+75	After the castle fell, Lady Elice was forcibly taken away somewhere by an eerie priest in a black robe...
+76	Oh... Princess Elice... please, be safe...
+77	Ever since the imperial army occupied us, every day has been dreadful.
+78	But we believed. We believed Lord Marth would surely come back to us.
+79	That he would save us from this suffering...
+80	After all, our Lord Marth is the warrior of light chosen by the gods... the Star Lord!
+81	There are enemy spies around here.
+82	Watch yourself! They'll come pouring out of the fort.
+83	The mercenary company guarding the castle is made up of Archanea's finest.
+84	It's such a waste to have them as enemies — if only they'd join our side.
+85	My prince... please forgive me... I don't want to lose Est...
+86	Est...
+87	Abel!? Why would you...
+88	I can't believe you would betray our country!!
+89	Lord Marth...
+90	Please forgive me... Est is held captive... if I don't fight... she'll be killed.
+91	...But now that I've met you face to face, my prince... I... can't. I can't fight anymore.
+92	Est... I'm sorry. Forgive me!!
+93	Abel... I'm sorry. It must have been so hard for you.
+94	Est!! Thank goodness, you're safe.
+95	Yeah, Lord Marth saved me.
+96	So it's all right now. I'm fine, really.
+97	I see... damn those Archaneans... but how can I ever apologize enough to Lord Marth...
+98	I'm sorry... it's all my fault.
+99	No, Est! None of this is your fault!!
+100	Those bastards... I won't forgive them... I'll make them pay for everything they've done!!
+101	Damn! To think you could break through such a great army... are you people even human?
+102	For my Archanea to be defeated... guh.
+103	That was a brutal battle. Is everyone all right?
+104	There's no need to worry. They had been longing for this day to come.
+105	Sir Jagen is right. Reclaiming our homeland of Altea was the wish of every one of us Altean knights.
+106	But still, so many innocent people were killed by Archanea.
+107	I don't know what I could possibly say to apologize to them...
+108	Because I was too unreliable, I've put everyone through such suffering...
+109	Maybe protecting a kingdom is simply beyond me.
+110	Lord Marth...
+111	Lord Marth, do you remember? The words you spoke to us on the very first day I came for knight training.
+112	Kris...... Of course I do. Back then, I......
+113	I can't do anything on my own. So I need all of you to grow strong as knights, and help me.
+114	Back then, I wished to become a strength for you, Lord Marth. I wanted to be your sword.
+115	You don't need to carry everything alone, Lord Marth.
+116	Give your pain, your suffering... to us.
+117	I will always stand with you, Lord Marth.
+118	Kris......
+119	Now then, my prince, take heart!!
+120	We still have Altea Castle to reclaim.
+121	No doubt a great many enemies await us there, but this is our castle — we know how to fight here.
+122	Now then, Lord Marth! Let us go!!
+123	That was a brutal battle. Is everyone all right?
+124	There's no need to worry. They had been longing for this day to come.
+125	Sir Jagen is right. Reclaiming our homeland of Altea was the wish of every one of us Altean knights.
+126	But still, so many innocent people were killed by Archanea.
+127	I don't know what I could possibly say to apologize to them...
+128	Because I was too unreliable, I've put everyone through such suffering...
+129	Maybe protecting a kingdom is simply beyond me.
+130	Lord Marth...
+131	Lord Marth, do you remember? The words you spoke to us on the very first day I came for knight training.
+132	Kris...... Of course I do. Back then, I......
+133	I can't do anything on my own. So I need all of you to grow strong as knights, and help me.
+134	Back then, I wished to become a help to you, Lord Marth. I wanted our hearts to be one.
+135	You don't need to carry everything alone, Lord Marth.
+136	Give your pain, your suffering... to us.
+137	I will always stand with you, Lord Marth.
+138	Kris......
+139	Now then, my prince, take heart!!
+140	We still have Altea Castle to reclaim.
+141	No doubt a great many enemies await us there, but this is our castle — we know how to fight here.
+142	Now then, Lord Marth! Let us go!!
+143	By the way, Kris, about that hair ornament... how was it? Did fighting with it on make you any stronger?
+144	No, it was exactly the same as always.
+145	I figured... Kris, I think Xane must have tricked you.
+146	D-do you really think so...?
+147	What will you do? Go back to your old hairstyle?
+148	[Choose "Yes"]
+149	Yes. I'll do that.
+150	Yeah, I think that's for the best.
+151	[Choose "No"]
+152	No. I'll keep it like this. If I keep this hairstyle up, maybe I really will get stronger.
+153	Oh, you still believe it, huh...
+154	W-well, if that's what you want to do, I suppose that's fine too.

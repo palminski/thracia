@@ -1,0 +1,123 @@
+1	(Lower screen: map, inside Altea Castle) (Before Altea Castle) This was a battle fiercer than any they had ever experienced.
+2	But Altea had been liberated. Their homeland had been set free.
+3	All that's left is this castle... if we can just retake Altea Castle, where I was born and raised...
+4	Everyone, thank you... thank you, truly, for believing in me...
+5	A single tear glistened on Marth's cheek.
+6	And in the eyes of the girl who gently wiped it away, tears welled up without end...
+7	Kris. We have finally returned, to this very Altea Castle...
+8	Yes.
+9	It's a strange feeling. From the first time I came to this castle until now, it feels both long and short...
+10	That's true. When you appeared on the day of knight training, you were still a youth who knew nothing of real battle.
+11	And now...
+12	You've grown enough to be called the strongest warrior on the continent.
+13	Kris, with you at our side, reclaiming our homeland is certain. I'm counting on you.
+14	You've gained more than enough experience as an Altean knight.
+15	Kris, your efforts will decide whether we succeed in reclaiming our homeland. I'm counting on you.
+16	And now... hmm, perhaps you haven't changed all that much.
+17	Kris, you'll need to gain a good deal more experience from here on. I'm counting on you.
+18	Kris, I hear Astoria is among the enemies inside Altea Castle.
+19	Are you and Astoria close, Jeorge?
+20	Yeah, we've known each other a long time now.
+21	He's not a bad guy... but hearing that Altea had betrayed them seems to have gotten his blood boiling.
+22	Once he took on the pursuit mission, he kept doggedly chasing us all this time. Once he's like that, reasoning with him doesn't work.
+23	But now that he's on garrison duty inside the castle, he might actually listen. Let me try talking some sense into him.
+24	But isn't that dangerous?
+25	We've known each other a long time, so I know his personality well. Leave this one to me.
+26	We have taken back Altea. It's been a long road to get here...
+27	After vowing to reclaim our homeland, attacked as it was by Archanea, we couldn't make it back directly...
+28	With no way to defeat Emperor Hardin of Archanea, we fled to Khadein...
+29	In search of the Lightsphere, we followed Anri's Way and received the Orb from Lord Gotoh at the Ice Dragon Temple...
+30	And at last, we have returned to Altea.
+31	Soon our vow will be fulfilled. All that remains is to reclaim Altea Castle.
+32	Unbelievable... even bandits have slipped in here.
+33	Don't tell me... could the Earth Orb have been stolen!?
+34	My prince, a suspicious band of thieves is fleeing north. Let's send pursuers before it's too late.
+35	Lord Marth, if necessary, I'll take it back myself. Just give the order!
+36	Unbelievable... even bandits have slipped in here.
+37	Don't tell me... could the Earth Orb have been stolen!?
+38	My prince, a suspicious band of thieves is fleeing north. Let's send pursuers before it's too late.
+39	Lord Marth, if you'll allow it, I'll go. Please give the order.
+40	Prince Marth. Please wait.
+41	You're... Mishelan! Did you come here together with Dolph?
+42	Yes. Both Dolph and I have come to lend you our strength, my prince. There is no justice in Archanea now.
+43	For the sake of the justice I myself believe in, my prince, I ask to be allowed to fight alongside you.
+44	Lord Willow, let us open the doors and sortie as well!
+45	No, wait. We must not move yet.
+46	Once the treasure chest in the vault is opened, word will reach me. That's when we move.
+47	Whether it's thieves or the Altean army who opens that chest, they'll be forced to turn their attention to it.
+48	That's the opening we'll strike at. Heh heh heh... this is what it means to fight as a clever man would.
+49	Mark my words! We strike the moment that treasure chest opens!
+50	The chest has been opened, you say?
+51	Then open the doors! Heh heh, I can't wait to see them scramble in a panic!
+52	Astoria, how've you been.
+53	The traitor Jeorge, huh. What business could you have with me now.
+54	Now hold on, Astoria. There's no chance of winning if you keep fighting any longer.
+55	You want me... to surrender...
+56	Don't be absurd! I'll fight even if I'm the last man standing. I am a soldier of Archanea!!
+57	For what... for whom are you fighting? For Emperor Hardin?
+58	No! Not for a man like him.
+59	For Lady Nyna... for Archanea's sake!!
+60	But did Lady Nyna herself tell you to fight?
+61	Do you really think Lady Nyna would want a battle like this?
+62	That's... I haven't been able to see Lady Nyna in a while.
+63	I'm told she's ill, and can't see anyone.
+64	But... as long as Hardin is the king of Archanea, there's nothing to be done about it.
+65	To disobey his orders would be to betray our country. It would be to betray Lady Nyna.
+66	Astoria. Lady Nyna has already entrusted the Fire Emblem to Prince Marth.
+67	Do you understand... what that means?
+68	Wh-what did you say!! What do you mean by that, Jeorge.
+69	Are you saying Lady Nyna is asking Prince Marth for help?
+70	There's no other way to look at it.
+71	Listen, Astoria, come with us, if only to find out the truth of it yourself...
+72	If you die here, in a place like this, what will become of Midia?
+73	Live, for her sake too. Live, and see with your own eyes what's really happening now.
+74	Hmph... it's a shame, but I suppose there's no helping it. But, Jeorge.
+75	If this war really did begin from Prince Marth's own ambition, just as Hardin says,
+76	I will never forgive you! Don't you forget that!!
+77	Heh heh heh... now you'll learn... the terror of my dark arts...
+78	Emperor Hardin, forgive me...
+79	Lord Marth. The enemies inside the castle have been dealt with.
+80	Altea has finally been returned to our hands.
+81	I see, thank goodness. But still no sign of my sister, is there...
+82	My prince... can you hear my voice?
+83	It seems Princess Elice was taken away by Gharnef.
+84	Wh-what, Lord Gotoh, is that true!?
+85	He has ordered the priests of darkness to begin seeking out noble sisters.
+86	It seems Lena, and your sister Elice as well, were both taken away by Gharnef...
+87	So that's what happened...
+88	But what could he possibly intend to do, taking my sister and the others away?
+89	That, I do not know. But something ill is clearly afoot.
+90	We can safely assume Gharnef is behind this entire chain of events.
+91	Lord Gotoh! Where is he now?
+92	It's certain that Gharnef has his sights set on Queen Nyna. I'd guess Pales, most likely.
+93	Understood. I'll head to Pales.
+94	I want to save Hardin from the Darksphere's control.
+95	And I must defeat the dark priest Gharnef, and rescue my sister and the others... the stolen sisters!!
+96	Lord Marth. The battle has come to an end.
+97	Altea has finally been returned to our hands.
+98	I see, thank goodness. But still no sign of my sister, is there...
+99	My prince... can you hear my voice?
+100	It seems Princess Elice was taken away by Gharnef.
+101	Wh-what, Lord Gotoh, is that true!?
+102	He has ordered the priests of darkness to begin seeking out noble sisters.
+103	It seems Lena, and your sister Elice as well, were both taken away by Gharnef...
+104	So that's what happened...
+105	But what could he possibly intend to do, taking my sister and the others away?
+106	That, I do not know. But something ill is clearly afoot.
+107	We can safely assume Gharnef is behind this entire chain of events.
+108	Lord Gotoh! Where is he now?
+109	It's certain that Gharnef has his sights set on Queen Nyna. I'd guess Pales, most likely.
+110	Understood. I'll head to Pales.
+111	I want to save Hardin from the Darksphere's control.
+112	And I must defeat the dark priest Gharnef, and rescue my sister and the others... the stolen sisters!!
+113	Kris, we won't be able to stay here at Altea Castle much longer.
+114	This place held precious memories for you too, didn't it.
+115	It was here, during squire training, that you first met Katarina...
+116	I-I'm sorry. I was in a hurry...
+117	Oh, could it be that you're also here at Altea Castle, aiming to become an Altean knight?
+118	............
+119	!! Lord Marth...... please be careful.
+120	Kris?
+121	I sense the enemy, just as I did back then. They may already be close by...
+122	Lord Marth! Enemy attack! Those assassins are attacking!
+123	!! Prepare to repel them, right away.

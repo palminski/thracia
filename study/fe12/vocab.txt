@@ -2677,3 +2677,189 @@
 込み上げる|こみあげる|to well up, to surge up (of emotion)
 情が移る|じょうがうつる|to grow attached to, to become fond of (over time)
 目覚める|めざめる|to wake up, to awaken
+頭に血が上る|あたまにちがのぼる|to get angry, for blood to rush to one's head
+怪しい|あやしい|suspicious
+痛む|いたむ|to hurt, to ache
+一連|いちれん|a series (of events)
+王妃|おうひ|queen, queen consort
+思い知らせる|おもいしらせる|to make (someone) realize, to teach a lesson
+抱え込む|かかえこむ|to take on more than one can handle, to shoulder alone
+絡む|からむ|to be entangled with, to be connected to
+苦難|くなん|hardship, suffering
+苦しむ|くるしむ|to suffer
+迎撃|げいげき|to intercept, to repel (an attack)
+郊外|こうがい|outskirts, suburbs
+高貴|こうき|noble, high-born
+好都合|こうつごう|convenient, fortunate
+心を同じくする|こころをおなじくする|to share the same heart, to be of one mind
+授かる|さずかる|to be granted, to be bestowed
+残党|ざんとう|remnants (of a defeated force)
+しずく|しずく|a droplet
+手段|しゅだん|method, means
+所在|しょざい|whereabouts
+しわざ|しわざ|a deed, a doing (often mischievous)
+スパイ|スパイ|spy
+澄み切る|すみきる|to be perfectly clear (of the sky, etc.)
+精鋭|せいえい|elite (troops)
+性格|せいかく|personality, character
+成否|せいひ|success or failure
+宝箱|たからばこ|treasure chest
+達する|たっする|to reach, to attain
+頼りない|たよりない|unreliable
+付き合う|つきあう|to associate with, to go along with
+敵襲|てきしゅう|enemy attack
+転移|てんい|teleportation, relocation
+閉ざす|とざす|to close, to shut (a gate/door)
+突撃|とつげき|a charge, an assault
+隣|となり|next door, neighboring
+同時に|どうじに|at the same time, simultaneously
+懐かしい|なつかしい|dear, nostalgic
+引き込む|ひきこむ|to draw in, to lure in
+響き渡る|ひびきわたる|to resound, to ring out
+宝物庫|ほうもつこ|treasure vault
+間もなく|まもなく|soon, before long
+見もの|みもの|a sight worth seeing, something worth watching
+民家|みんか|a private house, a residence
+面識|めんしき|acquaintance
+ロード|ロード|lord (title, loanword)
+ワープ|ワープ|warp (teleportation, as a spell/staff)
+口|くち|mouth
+感傷|かんしょう|sentimentality, sentiment
+勝ち|かち|victory, win
+以外|いがい|other than, except
+クズ|くず|trash, worthless scum
+奥底|おくそこ|depths, bottom (of one's heart)
+たいそう|たいそう|very, greatly
+恥ずかしい|はずかしい|embarrassing, ashamed
+組織|そしき|organization
+演技|えんぎ|acting, performance
+白い目|しろいめ|cold, disapproving look
+一息|ひといき|a breath, a short rest
+暇|ひま|free time, leisure
+なのに|なのに|and yet, despite that
+傷つける|きずつける|to wound, to hurt
+上げる|あげる|to raise, to lift
+償い|つぐない|atonement, compensation
+悔いる|くいる|to regret
+元凶|げんきょう|root cause, source of the trouble, culprit
+併合|へいごう|annexation, merger
+返却|へんきゃく|return (of something)
+支援|しえん|support, assistance
+熱狂的|ねっきょうてき|fanatical, enthusiastic
+支持|しじ|support, backing
+こぞって|こぞって|all together, unanimously
+志願|しがん|volunteering (for military service)
+宿敵|しゅくてき|old enemy, longtime rival
+出陣|しゅつじん|setting out to battle
+破れる|やぶれる|to be torn, to be shattered (of a dream)
+気力|きりょく|energy, will to fight
+逃げまどう|にげまどう|to run about in a panic
+先王|せんおう|the former king
+固い|かたい|hard, solid, firm
+新兵|しんぺい|new recruit, raw soldier
+固さ|かたさ|hardness, firmness
+高さ|たかさ|height
+寄せつける|よせつける|to let (something) come close
+戦|いくさ|battle, war
+やや|やや|slightly, a little
+混成|こんせい|mixed, composite
+なるべく|なるべく|as much as possible
+敵国|てきこく|enemy nation
+決戦|けっせん|decisive battle
+肯定|こうてい|affirmation, approval
+解き放つ|ときはなつ|to set free, to release
+迷惑|めいわく|trouble, annoyance
+見届ける|みとどける|to see through to the end, to make sure of
+ゴミ|ごみ|trash, garbage
+無残|むざん|cruel, tragic, pitiless
+ヤツ|やつ|guy, fellow (casual/derogatory)
+決意|けつい|resolve, determination
+第二|だいに|second
+夫人|ふじん|wife, lady
+素人|しろうと|amateur, layperson
+好き勝手|すきかって|doing as one pleases
+捨て駒|すてごま|sacrificial pawn
+これ以上|これいじょう|any further than this
+見て見ぬふり|みてみぬふり|to turn a blind eye
+差し上げる|さしあげる|to give (humble)
+復讐|ふくしゅう|revenge
+敵意|てきい|hostility
+やり直す|やりなおす|to redo, to start over
+生まれかわり|うまれかわり|reincarnation
+心おきなく|こころおきなく|without reservation
+立ち去る|たちさる|to leave, to depart
+引き止める|ひきとめる|to stop (someone), to detain
+我が|わが|my, our (formal)
+敗戦|はいせん|defeat (in war)
+見込みちがい|みこみちがい|miscalculation, misjudgment
+無意味|むいみ|meaningless
+大軍|たいぐん|large army
+街道|かいどう|highway, road
+沿い|ぞい|along (a road/river)
+集中的|しゅうちゅうてき|concentrated, intensive
+布陣|ふじん|battle formation
+外れる|はずれる|to come off, to deviate
+峠|とうげ|mountain pass
+配置|はいち|placement, deployment
+恐れ|おそれ|fear, risk, concern
+最短|さいたん|shortest
+突破|とっぱ|breakthrough
+制覇|せいは|conquest, domination
+乗り越える|のりこえる|to overcome
+聞きつける|ききつける|to hear of, to catch wind of
+年老いる|としおいる|to grow old
+心得|こころえ|knowledge, skill, understanding
+市街|しがい|city streets, urban area
+駆け抜ける|かけぬける|to dash through
+祈る|いのる|to pray
+細い|ほそい|thin, narrow
+山道|やまみち|mountain path
+むなしい|むなしい|empty, futile, vain
+中ほど|なかほど|the middle, halfway point
+思わぬ|おもわぬ|unexpected
+南下|なんか|heading south
+狼|おおかみ|wolf
+激戦|げきせん|fierce battle
+偉業|いぎょう|great achievement, great feat
+合わさる|あわさる|to be joined, to be combined
+うまく|うまく|skillfully, well
+配下|はいか|subordinate, under one's command
+いとう|いとう|to mind, to dislike, to be reluctant (to do)
+匹敵|ひってき|rivaling, comparable to
+目前|もくぜん|right before one's eyes, imminent
+最小限|さいしょうげん|minimum
+何とか|なんとか|somehow, one way or another
+狭い|せまい|narrow
+隊列|たいれつ|formation, column (of troops)
+思いのまま|おもいのまま|as one pleases, at will
+見そこなう|みそこなう|to misjudge (someone)
+グズグズ|ぐずぐず|dawdling, dallying
+通り過ぎる|とおりすぎる|to pass by
+守り切る|もりきる|to defend to the end, to hold the line
+伸び切る|のびきる|to be stretched to the limit
+腹心|ふくしん|trusted aide, confidant
+使者|ししゃ|envoy, messenger
+中立|ちゅうりつ|neutrality
+帰す|かえす|to send back
+印|しるし|mark, token, sign
+騎兵隊長|きへいたいちょう|cavalry captain
+首|くび|neck, head
+とりつく|とりつく|to be possessed by, to cling to
+騎兵隊|きへいたい|cavalry
+無知|むち|ignorance
+何より|なにより|more than anything
+市民|しみん|citizen
+反旗を翻す|はんきをひるがえす|to revolt, to raise the flag of rebellion
+駆け下りる|かけおりる|to run down
+一案|いちあん|one idea, one proposal
+口にする|くちにする|to mention, to put into words
+溢れる|あふれる|to overflow, to well up
+さらう|さらう|to abduct, to carry off
+隙|すき|an opening, a chance, a weak point
+すべ|すべ|a way, a means (often in the negative, 'no way to...')
+手遅れ|ておくれ|too late (to be of use)
+とめどなく|とめどなく|endlessly, without stopping
+ぬぐう|ぬぐう|to wipe away
+光る|ひかる|to shine, to glitter
+蛮行|ばんこう|outrage, brutal act
+間違い|まちがい|mistake, error
