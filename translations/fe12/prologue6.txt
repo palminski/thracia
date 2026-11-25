@@ -115,8 +115,8 @@
 115	First, the soldiers here will be your opponents. If you can defeat all of them, I'll fight you myself.
 116	Now then, let's hold today's mock battle. From here, we'll provide instructors suited to your results and aptitude so far.
 117	The Seventh Platoon's opponent is...
-118	Altean general knight Dolph. I'll be your opponent.
-119	Sir Dolph is a general knight with solid defense. Kris, he's a formidable opponent.
+118	Altean general knight Draug. I'll be your opponent.
+119	Sir Draug is a general knight with solid defense. Kris, he's a formidable opponent.
 120	First, my subordinates here will be your opponents. If you want to fight me, show me you can defeat all of them.
 121	Huff, puff... m-made it in time. Hey, where's this Kris person, the captain?
 122	I'm Kris. And you?

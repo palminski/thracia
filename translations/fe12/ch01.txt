@@ -57,7 +57,7 @@
 57	Sir! Everyone is full of motivation.
 58	Hm.
 59	As for the strength of this expedition... I'm but an old man now, no longer fit to fight on the front lines.
-60	You new knights, along with the paladin Arran, Dolph, and Gordin. These will be our main strength.
+60	You new knights, along with the paladin Arran, Draug, and Gordin. These will be our main strength.
 61	Of them, the greatest strength will be the paladin Arran. Let me introduce him to you.
 62	Royal guard Chris, this is the first time we've spoken directly. I am Arran.
 63	I'm Chris. It's an honor to fight alongside the esteemed paladin Arran.

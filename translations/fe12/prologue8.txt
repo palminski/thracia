@@ -147,7 +147,7 @@
 147	I'm sure we'll meet again before long. Until then, don't go dying on me.
 148	Still, to think there'd be an assassin... we'll need to tighten the castle's defenses even further from now on.
 149	Kris, I'd really like to consult with you about it later too.
-150	Yes, Sir Dolph.
+150	Yes, Sir Draug.
 151	Kris, I'm heading back to the city of magic, Khadein.
 152	I want to ask you to look after Lord Marth too. He's an important person to me as well...
 153	Yes! I will protect him without fail.

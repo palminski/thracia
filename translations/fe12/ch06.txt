@@ -76,7 +76,7 @@
 76	Hm!? Who are you? I have no business with women or children...
 77	...is what I'd like to say, but (quite a cute one, this girl) — what business do you have with me?
 78	......You're not Navarre!! Who, who are you?
-79	Tch, guess the game's up. I'm a cheap mercenary named Samson.
+79	Tch, guess the game's up. I'm a cheap mercenary named Samuel.
 80	Apparently I resemble some famous swordsman named Navarre, so people often mistake me for him.
 81	So, since it got annoying, I just started going along with being "Navarre," and that's how I ended up hired here.
 82	But honestly, I can't bring myself to like that General Lang either. If you're fine with me, I'll lend you my strength.
@@ -86,8 +86,8 @@
 86	You truly mean to go through with this?
 87	Well, fine then. I always figured you and I would have to settle this sooner or later.
 88	Ah... a lie! ...It's a lie, I mean.
-89	I'm... I'm Samson. Have you forgotten me, Ogma?
-90	Samson!? The Samson who was a gladiator in Norda?
+89	I'm... I'm Samuel. Have you forgotten me, Ogma?
+90	Samuel!? The Samuel who was a gladiator in Norda?
 91	Yes. Back when I was a slave gladiator, you helped me out so many times.
 92	Even that time we all tried to escape, you alone took the blame and got captured in our place...
 93	.........
