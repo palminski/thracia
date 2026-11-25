@@ -1,0 +1,34 @@
+1	Chris, the Dark Pontifex Gharnef, who lies ahead, is an enemy with terrifying magical power.
+2	Chris, you...
+3	You have an extremely strong defense against magic. In this battle, I'll have to rely on you. If you're with me... there's a chance of victory.
+4	Lord Marth... I'm honored. I'll give it my all.
+5	You have strong defense against magic. But even you would be in danger before Gharnef. Please, be very careful.
+6	Yes, Lord Marth. Thank you.
+7	Unfortunately, you have almost no defense against magic...
+8	I-indeed...
+9	It's too dangerous for you to stand before Gharnef. Please, by all means, be careful.
+10	Lord Jagen, in the throne room beyond, he's there... the Dark Pontifex Gharnef is here!
+11	Chris, listen well. Ordinary attacks won't work on Gharnef.
+12	The Mafu tome that Gharnef wields seals away our attacks.
+13	Only the Starlight tome can defeat Gharnef.
+14	If you don't have Starlight, there'll be no choice but to avoid fighting Gharnef and seize the throne instead...
+15	This Dragon's Altar... I sense an ominous presence here.
+16	The Dark Pontifex Gharnef intends to resurrect the dark dragon Medeus here.
+17	We must rescue the kidnapped sisters... let's go, Chris.
+18	You've come, boy. Getting in my way again, are you? This time, I won't forgive you!!
+19	Gharnef, give our sisters back! What have you done with them all!
+20	Fuofuofuo... those sisters were made into sacrifices for the dark dragon's resurrection. They won't ever return to how they were.
+21	The Earth Dragon King Medeus will soon be reborn in his true form. The sisters were needed as sacrifices for that.
+22	But they couldn't endure that suffering, and their souls shattered... Even I can do nothing about it now.
+23	However, thanks to that, the dark dragon has awakened. Even the power of the Sealing Shield can't reach him now.
+24	Unfortunate, but this is the end for you. Marth... die here!!!
+25	Fuofuofuo... know the power of my dark magic, Mafu...
+26	Marth, your sword cannot defeat me... Shatter and scatter, along with your Sealing Shield!!
+27	I won't fall here, not like this. Get out of my way, Gharnef!
+28	Fuofuofuo... first, I'll let you taste my Mafu...
+29	Come, Dark Pontifex Gharnef. I won't let someone like you kill Lord Marth!
+30	Fuofuofuo... first, I'll let you taste my Mafu...
+31	I will never let Lord Marth die. Never...!
+32	Heh heh... it's already too late... the world is finished... guh
+33	Lord Marth, there's a staircase leading further up!!
+34	Lord Marth, this way. It seems there's a staircase leading further up.

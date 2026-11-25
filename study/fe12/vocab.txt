@@ -3078,3 +3078,166 @@
 施す|ほどこす|to administer, to bestow, to give
 地下道|ちかどう|underground passage, tunnel
 散る|ちる|to fall, to scatter (of petals, or poetically of death)
+逃す|にがす|to let get away, to miss (a chance)
+防御力|ぼうぎょりょく|defensive power
+勝機|しょうき|chance of victory, opportunity to win
+対する|たいする|to face, to be set against, to concern
+のみ|のみ|only, merely
+まがまがしい|まがまがしい|ominous, inauspicious
+生まれ変わる|うまれかわる|to be reborn
+あやつら|あやつら|those guys, those fellows (derogatory)
+もろとも|もろとも|together with, along with
+遅い|おそい|slow, late
+傍ら|かたわら|beside, nearby; while (doing something)
+一生懸命|いっしょうけんめい|with all one's might, as hard as possible
+惑わす|まどわす|to deceive, to mislead, to confuse
+やっつける|やっつける|to beat, to defeat, to finish off
+暗黒地竜|あんこくちりゅう|Dark Earth Dragon
+抗う|あらがう|to resist, to defy
+末裔|まつえい|descendant
+屈する|くっする|to yield, to submit
+肉|にく|meat, flesh
+卑しい|いやしい|lowly, base, vulgar
+底|そこ|bottom, depths
+思い違い|おもいちがい|misunderstanding, wrong idea
+しっかり|しっかり|firmly, steadily; (as command) get a hold of yourself, pull yourself together
+兄様|あにさま|elder brother (honorific/affectionate)
+取り柄|とりえ|redeeming quality, merit
+笑顔|えがお|smiling face, smile
+姉様|あねさま|elder sister (honorific/affectionate)
+届く|とどく|to reach, to arrive
+苦しみ|くるしみ|suffering, pain, agony
+万策|ばんさく|every possible means
+姫様|ひめさま|princess (honorific)
+役割|やくわり|role, duty
+決まる|きまる|to be decided
+絶つ|たつ|to sever, to cut off, to end
+参戦|さんせん|joining a battle, entering a war
+取り計らう|とりはからう|to arrange, to see to, to make arrangements
+不幸|ふこう|unhappiness, misfortune
+背負う|せおう|to carry on one's back, to bear, to shoulder
+末路|まつろ|one's final years, a tragic end
+占い|うらない|fortune-telling, divination
+おばあさん|おばあさん|grandmother, old woman
+一生|いっしょう|a lifetime, one's whole life
+大金持ち|おおがねもち|very wealthy person
+人生|じんせい|life, one's life
+極める|きわめる|to master fully, to take to the extreme
+ひっそり|ひっそり|quietly, silently
+余生|よせい|one's remaining years, the rest of one's life
+百|ひゃく|hundred
+百歳|ひゃくさい|100 years old
+気づかう|きづかう|to be considerate of, to be concerned for (someone)
+我|われ|I, me (archaic, masculine)
+二度|にど|twice, a second time
+師|し|master, teacher
+命#order|めい|order, command
+周囲|しゅうい|surroundings, the area around
+得体|えたい|one's true identity/nature (usu. in 得体の知れない, "unidentifiable, mysterious")
+災い|わざわい|calamity, disaster
+とっくに|とっくに|a long time ago already, long since
+きわどい|きわどい|risky, close (e.g. a close fight)
+恩義|おんぎ|debt of gratitude, obligation
+的外れ|てきはずれ|off the mark, irrelevant
+思い込み|おもいこみ|(mistaken) assumption, preconception
+図星|ずぼし|exactly right, hitting the mark
+女心|おんなごころ|a woman's heart, a woman's feelings
+冷静|れいせい|calm, composed
+失態|しったい|blunder, disgraceful mistake
+性|しょう|nature, disposition (as in 性に合う)
+合う|あう|to suit, to match, to fit
+禁忌|きんき|taboo, forbidden thing
+怪物|かいぶつ|monster
+紋様|もんよう|pattern, design
+供物|くもつ|offering
+死者|ししゃ|the dead, a deceased person
+修業|しゅぎょう|training, practice
+屈辱|くつじょく|humiliation
+影響|えいきょう|influence, effect
+責任|せきにん|responsibility
+失せる|うせる|to disappear, to vanish ("get lost" as a command)
+答える|こたえる|to answer
+一応|いちおう|for now, just in case, more or less
+なぜ|なぜ|why
+偽り|いつわり|lie, falsehood
+源|みなもと|source, origin
+だます|だます|to deceive, to trick
+禍々しい|まがまがしい|ominous, sinister, ill-omened
+邪法|じゃほう|forbidden sorcery, black art
+惨め|みじめ|miserable, wretched
+勘違い|かんちがい|misunderstanding, mistaken impression
+追い求める|おいもとめる|to pursue, to chase after
+回る|まわる|to go around, to make the rounds
+言い方|いいかた|way of saying, manner of speaking
+関わる|かかわる|to be involved with, to have to do with
+放り出す|ほうりだす|to throw out, to toss aside, to abandon
+うまくいく|うまくいく|to go well, to turn out fine
+終結|しゅうけつ|conclusion, end (of a conflict)
+落ち着き|おちつき|calm, composure
+勢力|せいりょく|power, influence, force
+人知れず|ひとしれず|unbeknownst to others, secretly
+うごめく|うごめく|to squirm, to stir
+元々|もともと|originally, from the start
+凶悪|きょうあく|vicious, fiendish
+集団|しゅうだん|group, mass
+女子供|おんなこども|women and children
+仕切る|しきる|to take charge, to run (things)
+一旦|いったん|once, for the time being
+悪者|わるもの|villain, bad guy
+うっとうしい|うっとうしい|annoying, oppressive, gloomy
+つきまとう|つきまとう|to cling to, to follow around, to pester
+台詞|せりふ|line, dialogue
+人助け|ひとだすけ|helping people
+説明|せつめい|explanation
+面倒くさい|めんどうくさい|troublesome, bothersome
+見物#watch|けんぶつ|to watch, to look on (as entertainment)
+絵|え|picture, drawing
+並ぶ|ならぶ|to line up, to be lined up
+美術品|びじゅつひん|work of art
+宝石|ほうせき|jewel, gem
+絵画|かいが|painting
+調度品|ちょうどひん|furnishings, fixtures
+先に|さきに|ahead, before, first
+柔らかい|やわらかい|soft
+なでる|なでる|to stroke, to pat
+上々|じょうじょう|excellent, splendid
+使い物|つかいもの|something usable (as in 使い物になる, "to be of use")
+手駒|てごま|one's own pawn, a piece to use as one likes
+因縁|いんねん|fate, connection, twist of fate
+生い立ち|おいたち|upbringing, personal history
+親|おや|parent
+婚約|こんやく|engagement (to be married)
+祝福|しゅくふく|blessing, congratulations
+にぎわう|にぎわう|to be bustling, lively
+折|おり|occasion, moment, time
+周辺|しゅうへん|surrounding area, vicinity
+もちこたえる|もちこたえる|to hold out, to hold one's ground
+買いかぶり|かいかぶり|overestimation, overrating
+振るう|ふるう|to wield, to brandish
+交わす|かわす|to exchange
+ふざける|ふざける|to joke around, to mess around
+ふり|ふり|pretense, an act, a show (of something)
+とりつくろう|とりつくろう|to put up a front, to gloss over appearances
+ごたく|ごたく|idle talk, claptrap
+子分|こぶん|underling, right-hand man, follower
+鈍る|なまる|to become dull, to lose one's edge
+行き倒れる|いきだおれる|to collapse from exhaustion or hunger
+食い物|くいもの|food (casual)
+恵む|めぐむ|to give, to bestow charity
+ガキ|ガキ|kid, brat (slang)
+降参|こうさん|surrender, giving up
+引き返す|ひきかえす|to turn back
+どく|どく|to get out of the way, to step aside
+一緒に|いっしょに|together
+斬る|きる|to cut down, to slash (with a blade)
+興|きょう|interest, amusement (as in 興が失せる, "to lose interest")
+ツキ|ツキ|luck (colloquial)
+タダ働き|ただばたらき|working for free, unpaid labor
+博打|ばくち|gambling
+くらます|くらます|to vanish, to give someone the slip
+死体|したい|corpse, dead body
+世|よ|the world (as in この世)
+血肉|けつにく|flesh and blood
+根っこ|ねっこ|root (fig. one's true nature)
+化け物|ばけもの|monster
+結婚|けっこん|marriage
