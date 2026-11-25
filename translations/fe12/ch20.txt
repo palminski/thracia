@@ -1,0 +1,154 @@
+1	(The Dark Emperor vs. the Altean Army) Saint Archanea, the greatest kingdom on the continent.
+2	Pales, the golden capital boasting 600 years of history.
+3	And yet it fell, in the space of a single day, before the onslaught of the Altean allied army.
+4	The people of Archanea welcomed them as liberators, and spared no effort to help.
+5	And one after another, they spoke of their hatred for Hardin and his royal guard, still within the castle.
+6	The people call Hardin the Dark Emperor.
+7	In that name was bound up the hatred of all those Hardin had killed.
+8	If it could be avoided, they would rather not fight, but now, as things stand...
+9	Marth raises Anri's banner high, and gives his final order.
+10	Go forth, heroes of Altea! This battle ends here.
+11	All forces, storm Pales Castle!!
+12	Prince, we're storming into the castle!
+13	But please don't forget that Hardin is protected by the Orb of Darkness.
+14	To fight him, the Orb of Light is absolutely necessary!!
+15	Be sure to have whoever fights him carry it.
+16	All that remains of Archanea's conquest now is Pales Castle itself.
+17	Emperor Hardin must be waiting on his throne. Now is the moment of reckoning.
+18	Many now wish for Lord Marth to defeat Hardin and liberate Archanea.
+19	But it seems Lord Marth still intends only to help him, to free Hardin from the Orb of Darkness after all.
+20	And we must defeat Gharnef, and save the princesses who were taken away.
+21	There are many duties left to fulfill. Kris, I'm counting on what you can do!
+22	Kris, let me remind you once more.
+23	To fight Hardin, you'll need the Orb of Light.
+24	Whoever fights him must be sure to carry the Orb of Light.
+25	Understood, Lord Jagen.
+26	Midia. Even you have betrayed me, it seems even Archanea's paladins have fallen far.
+27	What nonsense!! You're not yourself. You've lost your senses.
+28	Where have you taken Lady Nyna?! Give the queen back!!
+29	Nyna, you say! That woman betrayed me.
+30	All I wanted was to crush Gruenia, that's all I needed.
+31	But then that brat had to go and get his hands on the Emblem...
+32	I'll kill anyone who defies me. Midia, you too!!
+33	My life, you can take it anytime. But, Hardin...
+34	Just how many people do you think have suffered for your petty jealousy?
+35	Open your eyes, for once!
+36	Petty jealousy, you call it... heh... call it whatever you like.
+37	This world is rotten. Nothing but worthless people in it.
+38	What value does a world like this have? Perhaps it would be better off destroyed.
+39	Well, Midia, just sit back and watch. Watch that brat, Prince Marth, meet his end!!
+40	Marth, is it? A mere vassal daring to invade Pales, what a contemptible fool.
+41	So much for Altea's Prince of Light, fallen this low.
+42	Hardin! You've been controlled by the Orb of Darkness, and lost your true heart!!
+43	Please, come back to your senses!
+44	Heh heh heh... still as naive as ever, Marth.
+45	The reason I attacked Altea was because I hated you.
+46	In the last war, just for being a descendant of Anri,
+47	Nyna entrusted you with the Emblem and set you up as our leader.
+48	The Prince of Light, ha! Don't be a fool!
+49	The likes of you would have died long ago without my help. Don't get too full of yourself, Marth!!
+50	I've hated you since back then.
+51	I held myself back for Nyna's sake, but I always knew that sooner or later, I'd have to settle things with you.
+52	This Orb has nothing to do with it!
+53	Hardin... is it really true... that you felt that way about me... I never knew...
+54	Heh... that's exactly why I call you a brat.
+55	Marth! Come to me. I'll run you through with this spear, the Gradivus!!
+56	On this small continent, I alone am hero enough!
+57	You rebel soldiers... did you come all this way just to die!? I'll make you feel the terror of the Gradivus!!
+58	So you've come, Marth!! Just as you wished, I'll run you clean through!
+59	Hardin!!
+60	I have no business with the likes of you... bring Marth before me!!
+61	Dark Emperor Hardin... I am the one who will face you!
+62	I have no business with the likes of you... bring Marth before me!!
+63	Lord Hardin... it is my duty to strike you down. Prepare yourself.
+64	Marth... my prince...
+65	At last, I... have awoken... from a long dream...
+66	Prince... forgive me... I was fighting a terrible demon within myself.
+67	But, I was too weak... I resisted with everything I had... but I couldn't win...
+68	So, I wanted to die by your hand, my prince... now, at last, I am saved...
+69	Prince... please... Nyna... take care of Nyna...
+70	Please... tell her...
+71	That I... loved you... until the very end... please... forgive me...
+72	Lord Marth, the battle is over. Victory belongs to the Altean army.
+73	Yeah, finally, at last...
+74	Lord Marth. Please look, the princesses are over there as well...
+75	Sister! And Lady Nyna too, Rena, Maria, everyone, you're all safe.
+76	Marth, thank you for coming. I'm so happy...
+77	Gh...!!
+78	(The screen flashes with light)
+79	Curse you, you carry the Sealing Shield... damn, my deception has been broken!
+80	Fall back, priests of darkness. If it comes to this, we must hasten the Dark Dragon's revival!
+81	Gharnef...!
+82	So that's the Dark Pontifex Gharnef...
+83	It seems his underlings were impersonating the princesses.
+84	Hm, I wonder what he's up to. Something about the Dark Dragon's revival... then my sister and the others really are with Gharnef...
+85	Prince, forgive the interruption, but Lord Gotoh has arrived.
+86	What, Lord Gotoh!? Show him in at once!!
+87	(Scene change)
+88	Marth, well done. You've gathered all five Orbs, haven't you.
+89	Thanks to your strength, the long-lost Sealing Shield has finally been completed.
+90	Yes! The five Orbs were drawn into the Royal Shield as if by magic...
+91	This is the Sealing Shield, then.
+92	But, Lord Gotoh, what should I do from here?
+93	Judging by Gharnef earlier, it does seem my sister and the others are held captive by him.
+94	I can't stop worrying about my sister and the rest.
+95	Hmm... I understand how you feel...
+96	But, before anything else, we must seal away the Earth Dragon.
+97	They will soon awaken from their long sleep.
+98	Clawing up from the depths of the earth, they will burn the people to ashes and turn this world into hell.
+99	Go, Marth. Bury the awakened Earth Dragon back into darkness!!
+100	Kris, new information about those assassins has come in from within the castle.
+101	It seems they really were taking commissions for assassination from Hardin and Gharnef after all.
+102	The head of the organization is apparently a woman called Eremiya.
+103	Eremiya... where is she now?
+104	Right here in Archanea. She seems to be running an orphanage in the remote mountains.
+105	An orphanage?
+106	Hah, that's just on the surface. But it seems to be an orphanage in name only.
+107	They say she shuts the orphans away underground, where no light reaches, and teaches them some suspicious doctrine...
+108	...... Lord Marth. Let me go. I'll crush that organization myself.
+109	I understand, Kris. I can't stand by and let that situation continue any longer either.
+110	...Please wait.
+111	Katarina!? You were listening.
+112	To reach Lady Eremiya, you have to pass through a hidden underground passage... I'll guide you there.
+113	But......
+114	Let me go. I'll be fine, I promise.
+115	I don't think this will make up for what I've done. But I want to do what I can while I'm still alive.
+116	Kris, new information about those assassins has come in from within the castle.
+117	It seems they really were taking commissions for assassination from Hardin and Gharnef after all.
+118	The head of the organization is apparently a woman called Eremiya.
+119	Eremiya... where is that woman now?
+120	Right here in Archanea. She seems to be running an orphanage in the remote mountains.
+121	An orphanage?
+122	Hah, that's just on the surface. But it seems to be an orphanage in name only.
+123	They say she shuts the orphans away underground, where no light reaches, and teaches them some suspicious doctrine...
+124	...... Lord Marth. Let me go. I'll finish this myself.
+125	I understand, Kris. I can't stand by and let that situation continue any longer either.
+126	...Please wait.
+127	Katarina!? You were listening.
+128	To reach Lady Eremiya, you have to pass through a hidden underground passage... I'll guide you there.
+129	But......
+130	Let me go. I'll be fine, I promise.
+131	I don't think this will make up for what I've done. But I want to do what I can while I'm still alive.
+132	Kris, new information about those assassins has come in from within the castle.
+133	It seems they really were taking commissions for assassination from Hardin and Gharnef after all.
+134	The head of the organization is apparently a woman called Eremiya.
+135	Eremiya... where is she now?
+136	Right here in Archanea. She seems to be running an orphanage in the remote mountains.
+137	An orphanage?
+138	Hah, that's just on the surface. But it seems to be an orphanage in name only.
+139	They say she shuts the orphans away underground, where no light reaches, and teaches them some suspicious doctrine...
+140	...... Lord Marth. Let me go. I'll crush that organization myself.
+141	I understand, Kris. I can't stand by and let that situation continue any longer either.
+142	Let's go, to the assassins' stronghold.
+143	Kris, new information about those assassins has come in from within the castle.
+144	It seems they really were taking commissions for assassination from Hardin and Gharnef after all.
+145	The head of the organization is apparently a woman called Eremiya.
+146	Eremiya... where is that woman now?
+147	Right here in Archanea. She seems to be running an orphanage in the remote mountains.
+148	An orphanage?
+149	Hah, that's just on the surface. But it seems to be an orphanage in name only.
+150	They say she shuts the orphans away underground, where no light reaches, and teaches them some suspicious doctrine...
+151	...... Lord Marth. Let me go. I'll finish this myself.
+152	I understand, Kris. I can't stand by and let that situation continue any longer either.
+153	Let's go, to the assassins' stronghold.
+154	Epilogue

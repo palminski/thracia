@@ -1,0 +1,157 @@
+1	(Pales city streets) Imperial Year 3, Month 2...
+2	Archanea's holy capital, Pales, lay in a stretch of time strange in its stillness.
+3	Archanea, torn apart by civil war,
+4	had seen many capable knights, including the paladin Midia, taken captive.
+5	But even so, with a fighting force twice the size of Altea's,
+6	they had filled the streets of Pales to overflowing.
+7	Nearly a year had passed since the Gruenia expedition,
+8	and now, at last, the final battle that would decide the fate of both nations was about to begin.
+9	Kris, new information has come in about the Wolf Knights who withdrew recently.
+10	It seems some of them have joined up with the Archanean army.
+11	Wolf, the leader of the Wolf Knights... that man is among the enemy too.
+12	Then, we'll have to fight them again...?
+13	Indeed. It would be best if we could persuade them... but as things stand, with no way to do that, we may have no choice but to fight.
+14	Those men are strong. Kris, be very careful.
+15	We have marched on the Archanean royal capital of Pales with three goals in mind.
+16	To save Hardin from the Orb of Darkness. To save the abducted Sister. And to defeat the Dark Pontifex Gharnef.
+17	I hear there was recently a rebellion in Pales. Knights and citizens who opposed Hardin's ways rose up, apparently...
+18	But they were defeated, and it's said Hardin had them executed.
+19	To think Hardin has truly changed so much...
+20	Lord Marth came all this way hoping to save Hardin... but perhaps it's already too late...
+21	How many would forgive Hardin, I wonder, and how many would wish for his return from the Orb of Darkness...
+22	That Hardin has taken the lives of so many innocent people is a fact that cannot be undone.
+23	It's hard to bear, thinking of the days when he was our comrade...
+24	Archanea truly is something, what a force. We can't afford to get careless and approach them.
+25	Emperor Hardin appears to have massed the whole of Archanea's army for this battle.
+26	Still, the hearts of the people have turned from Hardin, and they now welcome us as an army of liberation.
+27	That, if nothing else, should give us heart.
+28	In any case, this is the final battle. It may drag on a bit, but please proceed carefully.
+29	Kris, our enemy is Archanea's royal capital army, the strongest and greatest force on the continent, by reputation.
+30	But I know it. I know your strength, Kris. Your power is second to none.
+31	Yes, sir! Leave it to me!
+32	Let's go, everyone!
+33	Archanea truly is something, what a force. We can't afford to get careless and approach them.
+34	Hardin appears to have massed the whole of Archanea's army for this battle.
+35	Still, the hearts of the people have turned from Hardin, and they now welcome us as an army of liberation.
+36	That, if nothing else, should give us heart.
+37	In any case, this is the final battle. It may drag on a bit, but please proceed carefully.
+38	Kris, our enemy is Archanea's royal capital army, the strongest and greatest force on the continent, by reputation.
+39	But strangely, I'm not afraid. As long as you're with me, Kris, I believe we'll be all right.
+40	Let's go, everyone!
+41	Lord Hardin used to be such a kind man. And then, all of a sudden, he turned into a frightening demon...
+42	Ah... if I keep talking like this, they'll kill me too.
+43	The paladin Lady Midia is Archanea's pride.
+44	That lady is the daughter of Count Owen, who was once Archanea's supreme commander.
+45	This uprising too, she couldn't bear to watch us suffer, so she rose up for our sake.
+46	Hey, you, won't you do something to help Lady Midia?
+47	I thought once Lady Nyna and Lord Hardin were wed, the world would finally know peace, but to think it would come to this.
+48	Oh, god... whatever are we supposed to do...
+49	Poor Lady Midia, it's such a pity.
+50	She'd only just left knighthood to settle down with Astoria, and now they've been torn apart again.
+51	Still such a young girl, and such a cruel thing to happen to her. Hey, you, can't you do something about it...
+52	The Archanean army has changed too. The soldiers are nothing but bloodthirsty thugs now.
+53	Whatever will become of this country?
+54	Ah, it's a lamentable thing.
+55	Everyone who defies Emperor Hardin has been killed...
+56	A demon has possessed the Emperor, I tell you...
+57	I'm Roche of the Knights of Aurelis, Prince Marth.
+58	I had the Aurelis king's permission, and was waiting here for you, my prince.
+59	I'm truly sorry about what happened at the pass.
+60	It may be rude of me to say this as an apology, but I'll join the allied army and fight as well.
+61	It's just, the rest of the Wolf Knights have all sided with the Archanean army. I doubt persuasion would work on them.
+62	If only Birak were here... Birak, at least, might listen to what I have to say.
+63	Lord Roche of the Wolf Knights was always against this war with you Alteans.
+64	But Lord Roche, he fought you at the pass, and, he died there, didn't he.
+65	We don't hold it against you. That's just what war is, I suppose...
+66	Please, take this. We only wish for this war to end as soon as possible...
+67	So, the Altean army means to attack Lord Hardin's Pales after all.
+68	The king forbade us from interfering... but to protect Lord Hardin, we'll fight even if it means breaking that order!
+69	Birak! Why are you here? The king told us not to interfere in this war.
+70	Have you decided to join the Altean army too, like me?
+71	Roche, I've come to bring you back.
+72	Why would you side with Altea of all people? Aren't we Lord Hardin's men?
+73	Open your eyes, you're being deceived.
+74	Birak, that's not true.
+75	I haven't been with the Altean army long, but even so, there's something I've come to understand.
+76	They're not the villains Lord Hardin makes them out to be.
+77	Roche...
+78	Birak, please. I don't want to fight you all. Especially not you, Birak...
+79	......
+80	Hey, Roche... out of all us brothers, you were always the kindest one.
+81	And because you were kind, you had a heart that could tell good from evil.
+82	I can't fight you either, Roche. If you, my brother, say so, I want to believe you.
+83	Roche, I'm on your side, from now on too.
+84	Birak...!
+85	Zagaro, wait! It's me, it's Birak!
+86	What's going on, Birak? Don't tell me even you've joined the Altean army?
+87	Hear me out, Zagaro. I... I don't know. I don't know what I should do.
+88	I loved Lord Hardin. Fighting for his sake was all I wanted.
+89	But... he's changed. It's like he's become an entirely different person...
+90	......
+91	I always wanted, for as long as I could, to remain Lord Hardin's man. That's why I kept turning a blind eye.
+92	I tried to remember the Lord Hardin of old, the man we used to love.
+93	But every time, I realize all over again just how much the Hardin of today has changed...
+94	I don't understand anymore. Zagaro... what am I supposed to do?
+95	Birak...
+96	Ah... it's the same for me. I've noticed Lord Hardin's madness too, but I kept looking away, kept my ears shut.
+97	I kept telling myself that someday he'd go back to being the man he used to be.
+98	Roche sided with the Altean army. I can't fight him.
+99	Zagaro, you come too. I don't know what's right anymore. But I don't want to fight you.
+100	Understood...
+101	Knowing of Lord Hardin's madness, I did nothing. I have to make up for that.
+102	Wolf! Wait!
+103	Zagaro! What is this?! Don't tell me even you have betrayed Lord Hardin!
+104	That's not it! It's precisely because I care about Lord Hardin that I'm doing this!
+105	Lord Hardin, as he is now, isn't right, you must know that too!
+106	Even so, I don't care! I'll die alongside Lord Hardin! That's the vow I made!
+107	Even if the rest of you betray him, even if I'm the only one left, I won't abandon that man!
+108	Even if that goes against Lord Hardin's own wishes?
+109	What!?
+110	Wolf, do you remember the words Lord Hardin said to you, the day you became leader of the Wolf Knights?
+111	......!
+112	"If I should ever lose my way, set me right with your own hands." That's what he told you.
+113	I couldn't forget it if I tried. They're Lord Hardin's own words...
+114	But, are you saying now is that time, that we have to strike down Lord Hardin himself...?
+115	Just remember the Lord Hardin of that day, the one we swore our loyalty to.
+116	However hard it may be... there's only one answer.
+117	Even I didn't want to admit it, until now. But...
+118	Say no more, Zagaro!
+119	What a thing... it would have been easier to have died back at Adria Pass...
+120	I am the leader of the Wolf Knights. The order I received from Lord Hardin, I must carry out.
+121	Even if it means striking Lord Hardin down...
+122	As long as we stand here, we won't let you reach Pales. Go home, if you don't want to die!
+123	Lord Hardin...
+124	You there, why do you invade another country? Have you been seized by ambition!?
+125	Lord Hardin...
+126	I'm Wolf, captain of the Aurelis cavalry. I'll have your head!
+127	Lord Hardin...
+128	Ngh... how could this be. To think our Archanea would fall. But as long as I remain, I won't let you into the castle!
+129	Long live the Emperor... guh...
+130	Bishop Boah!? You're badly hurt... whatever happened.
+131	Hmm... what a terrible thing this is... perhaps the Archanean royal family truly is cursed.
+132	Two years ago... you knew, I'm sure, that the wedding of Lord Hardin and Lady Nyna took place.
+133	Archanea had to welcome a king in order to rebuild the nation.
+134	The two who were fitting for that role were Hardin, the younger brother of the Aurelis king, and Marth, Prince of Altea...
+135	The princess asked to wait a little longer, but when I pressed her, no matter what,
+136	Prince Marth was told it would be wrong, as it would grieve Princess Caeda, so in the end, it was decided to be Lord Hardin...
+137	Please, wait. I understand that Archanea needed a king.
+138	But, Lady Nyna...
+139	You mean the Gruenia knight Sir Camus. But that is something that must never be spoken of, something unforgivable.
+140	Even for me it was painful, but for the sake of the country, it could not be helped.
+141	But, Lord Hardin was overjoyed.
+142	More than the Archanean throne, it seemed being chosen by Lady Nyna made him happier still.
+143	I knew what was in Hardin's heart too.
+144	He would spare nothing, not even his own life, for Lady Nyna's sake.
+145	But Lord Hardin soon realized that Lady Nyna's heart did not belong to him.
+146	And so he suffered... he shut himself in his chambers, drowned himself in drink, and would see no one.
+147	It was into that opening in his heart that Gharnef appeared.
+148	In his despair, the Duke's heart was swiftly seized by the Orb of Darkness,
+149	and from that day on, he became a changed man.
+150	In my concern for the country, I committed an unforgivable mistake. Forgive me, Lord Marth...
+151	Such a thing happened... then whatever became of Lady Nyna?
+152	Lord Hardin handed Lady Nyna over to Gharnef.
+153	Gharnef said he needed the blood of a noble Sister to revive the Dark Dragon...
+154	Lord Marth, I don't have much longer. My Thoron and Libro, I entrust them to you all.
+155	I beg you, please save Lady Nyna.
+156	I no longer care if Archanea itself should perish...
+157	But I pray that Lady Nyna remains safe...
