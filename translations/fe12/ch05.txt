@@ -83,11 +83,11 @@
 83	Got it, Captain Ogma. Just say the word.
 84	If it's your order, I'll go anywhere!
 85	Barst! What are you doing in a place like this!?
-86	Oh, Sedgar, is it. Been a while.
-87	I ain't Sedgar! I'm Macellan!
+86	Oh, Bord, is it. Been a while.
+87	I ain't Bord! I'm Cord!
 88	You knew, and you said it anyway, didn't you.
-89	Just kidding, my bad. Macellan, I'm sorry you came all this way, but...
-90	(If it's Sedgar, this continues straight into the line below.) I've got nothing to do with war anymore. These days I'm just a woodcutter. Don't bother with me.
+89	Just kidding, my bad. Cord, I'm sorry you came all this way, but...
+90	(If it's Bord, this continues straight into the line below.) I've got nothing to do with war anymore. These days I'm just a woodcutter. Don't bother with me.
 91	Don't talk nonsense. Do you know? Prince Marth is fighting again.
 92	To just leave that be would be a disgrace to us Thabes mercenaries. Am I wrong?
 93	......I just want to live quietly, that's all...

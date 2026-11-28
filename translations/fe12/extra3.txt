@@ -29,9 +29,9 @@
 29	...Enough empty talk. Draw your blade.
 30	If you say that's not it... then die here.
 31	Damn... Lady Caeda...!
-32	I'm Sedgar, Captain Ogma's right-hand man. I hope you're ready for this!
+32	I'm Bord, Captain Ogma's right-hand man. I hope you're ready for this!
 33	Gh... sorry... Captain...!
-34	Macellan, Captain Ogma's right-hand man — that's me!
+34	Cord, Captain Ogma's right-hand man — that's me!
 35	Damn it...! Captain... sorry...
 36	Ngh...!
 37	You've gotten dull...

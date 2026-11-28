@@ -3,11 +3,11 @@ Then re-run: python3 tools/build_fe12.py
 Any missing file falls back to img/placeholder.svg.
 
 file name	times used
+主人公.png	512
 マルス.png	480
-主人公.png	441
 ジェイガン.png	272
 カタリナ.png	204
-主人公_f.png	158
+主人公_f.png	87
 シーダ.png	70
 ニーナ.png	64
 ミネルバ.png	58

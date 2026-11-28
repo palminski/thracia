@@ -70,8 +70,8 @@
 70	If you want to proceed safely, it might be better to deliberately take the long way around.
 71	I'll hand this key over to you. If you do use it, please be careful.
 72	<Obtained the drawbridge key>
-73	You're... Sedgar! So you came to Macedon too.
-74	It's been a while, my prince. Has that guy Macellan already joined up with you over there?
+73	You're... Bord! So you came to Macedon too.
+74	It's been a while, my prince. Has that guy Cord already joined up with you over there?
 75	We Talys mercenaries came all this way because we wanted to join the prince's army.
 76	Lady Caeda is our liege, so that makes the prince, who's to become her husband, someone precious to us too.
 77	Prince Marth, I'll protect you even at the cost of my own life.

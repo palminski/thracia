@@ -30,14 +30,21 @@ NAMES = {
     "エスト": "est", "ハーディン": "hardin 01",
     "アラン": "arran", "ユベロ": "jubelo", "ユミナ": "yuliya", "ラング": "lang",
     "ロレンス": "lorenz", "マリーシア": "marisha", "ウォレン": "warren", "カチュア": "catria",
-    "マジ": "macellan", "リンダ": "linde", "ルーメル": "lumel", "サジ": "sedgar",
+    # マジ/サジ: Ogma's two Talys-mercenary sidekicks (self-introduce as
+    # "Ogma's #1 right-hand man" in extra3) - these are NOT Macellan/Sedgar
+    # (two unrelated recurring characters, confirmed wrong via their own
+    # wiki bios: Macellan's JP name is really ミシェラン, Sedgar's is really
+    # ザガロ - see below). マジ/サジ's real identity, confirmed by their
+    # ch02/ch03 self-intro lines matching Cord/Bord's own wiki bio quotes
+    # verbatim, is Cord and Bord respectively.
+    "マジ": "cord", "リンダ": "linde", "ルーメル": "lumel", "サジ": "bord",
     "ジュリアン": "julian", "マチス": "matthis", "レナ": "lena",
-    # リュッケ: a one-off ch03 minor boss (2 lines, "a guard at the castle
-    # gate"), NOT the recurring thief Rickard - that's リカード (different
-    # katakana; confirmed by the ch05 "アニキ/aniki" callback matching
-    # Rickard's own wiki bio). No wiki match found for リュッケ itself; left
-    # unmapped, falls back to placeholder.svg like ローロー/クライネ.
     "リカード": "rickard",
+    # ミシェイル: Michalis (Minerva's brother) - was entirely unmapped
+    # despite appearing across ch02/03/09/21/extra1/final/afterward/
+    # epilogue; prose already correctly says "Michalis" everywhere, only
+    # the portrait mapping was missing.
+    "ミシェイル": "michalis",
     "カシム": "castor", "シリウス": "sirius", "バーツ": "barst",
     "ウェンデル": "wendell", "サムトー": "samuel", "ナバール": "navarre", "ノルン": "norne",
     "シーザ": "caesar", "ラディ": "radd",
@@ -57,14 +64,15 @@ NAMES = {
     # "murderer") - NOT the pirate Darros, who is a different character
     # (ダロス, confirmed via his wiki bio). No wiki match for ダール itself;
     # falls back to placeholder.svg like the other unresolved one-offs.
-    # ライデン (ch12), ミシェラン (ch16), ザガロ/ビラク/ロシェ (ch18),
-    # ネーリング (ch19), グーベル (akaneia1), バーム (akaneia3), ブルザーク
-    # (akaneia4): no wiki match found either; same fallback.
+    # グーベル (akaneia1 one-off boss): still no wiki match found after a
+    # real search attempt (tried romanizations Gubel/Goobel/Guber/Gobel/
+    # etc., and Japanese-language web search) - left unmapped, falls back
+    # to placeholder.svg.
     # アストリア: a one-off flashback character (ch07, a loyal retainer
     # mentioned/seen only in a memory scene), no wiki match found - falls
-    # back to placeholder.svg like リュッケ/ローロー/クライネ/ガイル/トラース.
+    # back to placeholder.svg like ローロー/クライネ/ガイル/トラース.
     # ガイル/トラース: one-off minor enemy officers (ch04/ch05), no wiki match
-    # found - same treatment as リュッケ/ローロー/クライネ, falls back to
+    # found - same treatment as ローロー/クライネ, falls back to
     # placeholder.svg.
     # 主人公/クリス: the player-named, player-gendered avatar. Default (no
     # branch marker) is the male sprite; build_fe12.py switches to the "_f"

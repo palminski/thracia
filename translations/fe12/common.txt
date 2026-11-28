@@ -4,9 +4,9 @@
 4	I won't let you get away... Prepare yourself! Triangle Attack!!
 5	Attack with Est
 6	Here I gooo!! Triangle Attack!!
-7	Attack with Sedgar
+7	Attack with Bord
 8	The three of us have no equal! Triangle Attack!!
-9	Attack with Macellan
+9	Attack with Cord
 10	I'll show you what I've got! Triangle Attack!!
 11	Attack with Barst
-12	Sedgar, Macellan, you ready? Triangle Attack!!
+12	Bord, Cord, you ready? Triangle Attack!!
