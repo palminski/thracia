@@ -1,17 +1,17 @@
 1	Long ago, there was a war known as the War of Shadows.
 2	The dreadful Dark Dragon Medeus suddenly began his invasion.
-3	The Kingdom of Akaneia, lord of the continent and protector of its people, fought against Medeus's forces, but...
-4	...was utterly helpless before his overwhelming power. The Kingdom of Akaneia fell.
-5	Princess Nyna of Akaneia had no choice but to flee to a neighboring land.
-6	The allied Kingdom of Altea rose up to try to save Akaneia, but...
+3	The Kingdom of Archanea, lord of the continent and protector of its people, fought against Medeus's forces, but...
+4	...was utterly helpless before his overwhelming power. The Kingdom of Archanea fell.
+5	Princess Nyna of Archanea had no choice but to flee to a neighboring land.
+6	The allied Kingdom of Altea rose up to try to save Archanea, but...
 7	...was likewise defeated before Medeus. The king died in battle, and the Kingdom of Altea too fell...
 8	But the young Prince Marth of Altea swore to restore his homeland, and fled into exile in a remote land.
 9	Never forgetting his vow, Prince Marth, some years later, raised an army against the Dark Dragon from the island of Talys.
 10	Starting with Princess Caeda of Talys, many companions gathered to Marth's side.
 11	He also became comrades-in-arms with Duke Hardin, who protected Princess Nyna,
-12	and was entrusted by Princess Nyna with Akaneia's sacred treasure, the "Fire Emblem."
+12	and was entrusted by Princess Nyna with Archanea's sacred treasure, the "Fire Emblem."
 13	Marth became the commander leading the allied army.
-14	Then, having reclaimed Nyna's homeland of Akaneia and Marth's homeland of Altea,
+14	Then, having reclaimed Nyna's homeland of Archanea and Marth's homeland of Altea,
 15	after a long and fierce struggle against the Dark Dragon Medeus's forces...
 16	Marth destroyed the Dark Dragon... and peace returned to the world once more.
 17	That was the event of one year ago.

@@ -34,14 +34,14 @@
 34	Yes, Lord Jagen.
 35	Kris, about the mercenary company guarding the Kashmir Bridge to the northwest...
 36	Yes, sir.
-37	I want you to leave them alone. The mercenary captain is Astoria, Hero of Akaneia.
+37	I want you to leave them alone. The mercenary captain is Astoria, Hero of Archanea.
 38	He wields the sacred sword Mercurius and is one of the mightiest warriors on the continent.
 39	I see... so he's quite the formidable opponent.
 40	That's not the only reason I don't want to fight him. Astoria was our ally in the last war.
 41	He served Lady Nyna, a very earnest man of strong loyalty.
 42	Forgive my rudeness, but there is one thing I wish to say.
 43	I fight under your command within this allied army.
-44	But that is only for the sake of Princess Nyna of Akaneia.
+44	But that is only for the sake of Princess Nyna of Archanea.
 45	If you should ever use Lady Nyna's heart for your own ends... I will show no mercy.
 46	Words won't reach him. At least, not now...
 47	I'd rather not fight him if I can help it. Kris, I want you to avoid fighting him as much as possible too.
@@ -49,21 +49,21 @@
 49	I will fight. No matter how strong the opponent may be.
 50	Kris, about the mercenary company guarding the Kashmir Bridge to the northwest...
 51	Yes.
-52	I want you to leave them alone. The mercenary captain is Astoria, Hero of Akaneia.
+52	I want you to leave them alone. The mercenary captain is Astoria, Hero of Archanea.
 53	He wields the sacred sword Mercurius and is one of the mightiest warriors on the continent.
 54	So he's a formidable opponent.
 55	That's not the only reason I don't want to fight him. Astoria was our ally in the last war.
 56	He served Lady Nyna, a very earnest man of strong loyalty.
 57	Forgive my rudeness, but there is one thing I wish to say.
 58	I fight under your command within this allied army.
-59	But that is only for the sake of Princess Nyna of Akaneia.
+59	But that is only for the sake of Princess Nyna of Archanea.
 60	If you should ever use Lady Nyna's heart for your own ends... I will show no mercy.
 61	Words won't reach him. At least, not now...
 62	I'd rather not fight him if I can help it. Kris, I want you to avoid fighting him as much as possible too.
 63	Yes, understood. But if your life should ever be put in danger, my lord...
 64	I will do anything to protect you, Lord Marth.
 65	We liberated Gruenia and are on our way back to our homeland, but... we've ended up stopping at Rahman Temple.
-66	I believe you've heard already — it's at the request of Lord Wendell, who had been held captive by the Akaneian army.
+66	I believe you've heard already — it's at the request of Lord Wendell, who had been held captive by the Archanean army.
 67	It is said that if even one of the five Orbs is lost, the world will perish,
 68	and that one of them, the Star Orb, is said to have shattered into twelve fragments...
 69	Lord Marth has agreed to help gather them.
@@ -93,7 +93,7 @@
 93	Our duty is to defend this bridge. We are not permitted to move from this spot. Unless the enemy strikes first, that is.
 94	Yes, sir. But I hear the fort's unit is about to sortie...
 95	Those are men Hardin bought with gold. Let them do as they please. They couldn't win either way.
-96	It is we, the Akaneian mercenary company, who will strike down the Altean army.
+96	It is we, the Archanean mercenary company, who will strike down the Altean army.
 97	Lord Marth, be careful! A fire dragon has appeared from the western cave!
 98	The ones guarding the fort are the Astoria mercenary company — a band so fearsome they'd silence a crying child.
 99	"Let sleeping gods lie" — that's the saying, isn't it.

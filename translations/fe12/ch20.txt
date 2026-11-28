@@ -76,7 +76,7 @@
 76	Marth, thank you for coming. I'm so happy...
 77	Gh...!!
 78	(The screen flashes with light)
-79	Curse you, you carry the Sealing Shield... damn, my deception has been broken!
+79	Curse you, you carry the Binding Shield... damn, my deception has been broken!
 80	Fall back, priests of darkness. If it comes to this, we must hasten the Dark Dragon's revival!
 81	Gharnef...!
 82	So that's the Dark Pontifex Gharnef...
@@ -86,9 +86,9 @@
 86	What, Lord Gotoh!? Show him in at once!!
 87	(Scene change)
 88	Marth, well done. You've gathered all five Orbs, haven't you.
-89	Thanks to your strength, the long-lost Sealing Shield has finally been completed.
+89	Thanks to your strength, the long-lost Binding Shield has finally been completed.
 90	Yes! The five Orbs were drawn into the Royal Shield as if by magic...
-91	This is the Sealing Shield, then.
+91	This is the Binding Shield, then.
 92	But, Lord Gotoh, what should I do from here?
 93	Judging by Gharnef earlier, it does seem my sister and the others are held captive by him.
 94	I can't stop worrying about my sister and the rest.

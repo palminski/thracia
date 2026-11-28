@@ -1,12 +1,12 @@
 1	The Seventh Platoon, led by Kris! You've fought well right up to today. As an instructor, I'm glad too!
 2	Frey, Cain, I've heard from both of you. They're an unconventional bunch, but there's no doubt about their skill.
 3	Today's practical training will serve as your final exam. Keep that in mind and get started on your preparations.
-4	Today's lecture continues from last time, on the Akaneian royal family.
+4	Today's lecture continues from last time, on the Archanean royal family.
 5	Today, as a special occasion, Lord Marth will be speaking. Please, Lord Marth.
-6	It's about Akaneia, right?
-7	The Kingdom of Akaneia is the country that stands as liege to us in Altea.
+6	It's about Archanea, right?
+7	The Kingdom of Archanea is the country that stands as liege to us in Altea.
 8	Its only remaining royal is Lady Nyna, and there's been discussion over who should govern the country, but
-9	I hear that Hardin will soon be crowned as Emperor of Akaneia.
+9	I hear that Hardin will soon be crowned as Emperor of Archanea.
 10	...... What sort of person is Lord Hardin?
 11	A wonderful person. In the last war, Hardin was a reassuring ally to us.
 12	He's the younger brother of the king of Aurelis, the land of grasslands, and he fought to protect Princess Nyna when she fled there.
@@ -15,7 +15,7 @@
 15	Sir Hardin...... I'm honored.
 16	Meeting you like this, Sir Hardin, I understood something too.
 17	You and I feel the same way. That we are comrades.
-18	Hardin has the makings of a king. If he's the one to unite Akaneia, I'm sure it'll go well.
+18	Hardin has the makings of a king. If he's the one to unite Archanea, I'm sure it'll go well.
 19	......
 20	Let me introduce myself properly. I'm Cecil, formerly a cadet knight of the Ninth Platoon.
 21	I'll say this clearly up front — if you underestimate me just because I'm a woman, I won't forgive you!

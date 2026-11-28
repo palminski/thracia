@@ -35,7 +35,7 @@
 35	Yes, understood.
 36	Having retaken our homeland of Altea, we now head for the decisive battle against our enemy, Archanea.
 37	In Pales, the capital of Archanea, we will defeat Gharnef, who abducted Lady Elice,
-38	and free Emperor Hardin from the Dark Orb's control.
+38	and free Emperor Hardin from the Darksphere's control.
 39	According to Lord Gato, it seems Gharnef has been gathering noble-born sisters, Lady Elice among them...
 40	His purpose is unclear, but we must rescue her quickly.
 41	But to reach Pales, we'll have to pass through this Kingdom of Gra, which has become Archanea's pawn...

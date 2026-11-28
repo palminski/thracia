@@ -30,7 +30,7 @@
 30	That is the fate of Artemis. This sad fate, bound up with the Fire Emblem...
 31	Seeking the Lightsphere, we have pressed on along the harsh Anri's Way... and at last we have reached the Ice Dragon Temple.
 32	Lord Gotoh should be waiting here for Lord Marth's arrival.
-33	But to think that if even one of the five Orbs for the Earth Dragons' Sealing Shield is missing, the seal will be broken...
+33	But to think that if even one of the five Orbs for the Earth Dragons' Binding Shield is missing, the seal will be broken...
 34	At this point, it makes sense that if Lord Wendell's Orb were lost, the world would be destroyed, as they say.
 35	Prince Marth, can you hear me? Come to the central chamber. I shall be waiting there.
 36	《If you have collected all 12 star shard pieces》
@@ -43,22 +43,22 @@
 43	Wait just a moment...
 44	Marth. This is the Star Orb. I shall entrust this to you as well.
 45	Eh? Lord Gotoh, why give something this important to me?
-46	You are the only one who can complete the Sealing Shield... the shield itself has chosen you.
+46	You are the only one who can complete the Binding Shield... the shield itself has chosen you.
 47	...?
-48	Do you still not understand? That crested shield you carry is the stolen Sealing Shield...
+48	Do you still not understand? That crested shield you carry is the stolen Binding Shield...
 49	It is Archanea's Crest of Flame, the Fire Emblem.
-50	!! This Fire Emblem is the Sealing Shield...
-51	Then, Lord Gotoh... if I obtain all five Orbs, the Sealing Shield will be completed.
+50	!! This Fire Emblem is the Binding Shield...
+51	Then, Lord Gotoh... if I obtain all five Orbs, the Binding Shield will be completed.
 52	Indeed... but it has already been 600 years since the shield was broken...
 53	It is nearly time for the Earth Dragons sealed beneath Macedon to awaken.
 54	Those wicked Earth Dragons, in the hundreds... no, in the thousands, are on the verge of awakening.
 55	I shall entrust Tiki to you as well. Go to the room on the right and you will find her. She should be able to fight even the Earth Dragons.
-56	However, let me say this. If the Sealing Shield is not completed, Tiki too must perish.
+56	However, let me say this. If the Binding Shield is not completed, Tiki too must perish.
 57	Eh...!? Why is that...
-58	That child has not yet finished growing, so without the Sealing Shield, degeneration will begin.
+58	That child has not yet finished growing, so without the Binding Shield, degeneration will begin.
 59	Eventually, she will become a beast and attack people.
 60	That is why, though I thought it pitiful, I decided to put Tiki to sleep.
-61	But once the Sealing Shield is completed, that worry will vanish as well. The shield will protect Tiki.
+61	But once the Binding Shield is completed, that worry will vanish as well. The shield will protect Tiki.
 62	Marth, I entrust Tiki to you. Please save that child from ruin.
 63	《You obtained the Star Orb.》《You obtained the Lightsphere.》
 64	Eh...? Who... who are you...?

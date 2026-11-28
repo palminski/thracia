@@ -20,7 +20,7 @@
 20	Don't worry about Luke. We look forward to working with you, Wrys.
 21	Now then, let's begin practical training. Everyone ready, I trust!
 22	For today's practical, we've arranged for a rather unusual guest to serve as instructor.
-23	General Jeorge, visiting our country from the Kingdom of Akaneia.
+23	General Jeorge, visiting our country from the Kingdom of Archanea.
 24	I came to teach Gordin archery, but when I heard about this I thought it sounded interesting, so I twisted some arms to let myself join in.
 25	Sir Jeorge... he's a master archer known as the greatest bowman on the continent.
 26	Let's do our best, Kris!
@@ -31,7 +31,7 @@
 31	Athena not good at teaching. But with a sword, Athena does not lose.
 32	Lady Athena is a swordswoman of excellent speed - an opponent we must be careful of.
 33	Let's do our best, Kris!
-34	I am Jeorge, bow knight of Akaneia. Shall we have a lesson, then?
+34	I am Jeorge, bow knight of Archanea. Shall we have a lesson, then?
 35	...Splendid...
 36	Now then, let's fight!
 37	...You got me.

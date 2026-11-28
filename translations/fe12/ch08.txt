@@ -1,7 +1,7 @@
 1	[Bottom screen: map, Kashmir Bridge] No sooner had they retaken Rahman Temple than
-2	Marth and the others, fearing pursuit by the Akaneian army, fled to the Kashmir Strait.
+2	Marth and the others, fearing pursuit by the Archanean army, fled to the Kashmir Strait.
 3	But a new enemy assails the Altean army just as it finally reaches the central island.
-4	"The Akaneian army is closing in from the north — at this rate we'll be surrounded!"
+4	"The Archanean army is closing in from the north — at this rate we'll be surrounded!"
 5	A desperate situation! Will Marth and the others manage to break through this crisis?
 6	Huh, Kris, what's with that hat?
 7	Yes, Lord Wendell gave it to me so I wouldn't make my cold worse.
@@ -19,7 +19,7 @@
 19	Y-you tried to persuade him with that...?
 20	Kris, if we ever meet Roger again, I'll try talking to him myself.
 21	At Rahman Temple, nothing was left — not even the Orb.
-22	And yet, even with our homeland Altea right in front of us, the enemy Akaneian army presses in from both ahead and behind.
+22	And yet, even with our homeland Altea right in front of us, the enemy Archanean army presses in from both ahead and behind.
 23	It's a dire situation, but we must somehow escape this crisis.
 24	Prince Marth, are you safe!
 25	Kris! Are you safe too. You've done well protecting Lord Marth all this time.
@@ -41,7 +41,7 @@
 41	Heh heh heh... Prince Marth, it's been a while.
 42	Hardin... why are you attacking my country? Why are you doing this?
 43	Even now I can't believe it. Have you truly changed so much?
-44	Prince. I am the emperor of the Akaneian Empire, ruler of this continent.
+44	Prince. I am the emperor of the Archanean Empire, ruler of this continent.
 45	I show no mercy to anyone who defies me. Prince Marth, even you...
 46	I must crush this filthy world... everything about it is wrong.
 47	Rebels, the game is over. You will die here.
@@ -51,13 +51,13 @@
 51	Hello.
 52	Whoa! Wait, y-you're... Caeda, aren't you.
 53	Mr. Roger, I'm glad. We got to meet again.
-54	Ugh... L-let me say this now, I have no intention of betraying Akaneia.
+54	Ugh... L-let me say this now, I have no intention of betraying Archanea.
 55	Back then, when you asked me "Do you believe in love?" I couldn't help but think it over, but—
 56	I'm not the same person I was back then anymore.
 57	Is that so? But you still seem very kind. That's why I wanted to talk with you again.
 58	Ugh...
-59	Why are you siding with Akaneia?
-60	W-well, the whole world is already under Akaneia's control. It's pointless to resist — nobody can win.
+59	Why are you siding with Archanea?
+60	W-well, the whole world is already under Archanea's control. It's pointless to resist — nobody can win.
 61	I value my own life too. Siding with the strong is how you live longer...
 62	I see.
 63	A-are you disappointed in me?
@@ -68,7 +68,7 @@
 68	Yes. I'll ask Lord Marth myself — to not fight you.
 69	Mr. Roger, I was happy to be able to talk with you again.
 70	W-wait!
-71	...You really are kind, aren't you. There was no girl in Gruenia or Akaneia who was ever as kind to me as you.
+71	...You really are kind, aren't you. There was no girl in Gruenia or Archanea who was ever as kind to me as you.
 72	Listen... I... after all... I'll go with you again.
 73	If you didn't come close, you wouldn't have to die. Poor fools...
 74	Fools...
@@ -76,13 +76,13 @@
 76	Prince Marth! I will bury you with my own hands!
 77	Who are you? I don't recognize your face.
 78	Kris. Lord Marth's Palace Knight.
-79	Emperor Hardin of Akaneia, I never knew who you once were. But this much I understand.
+79	Emperor Hardin of Archanea, I never knew who you once were. But this much I understand.
 80	The you standing before me now is Lord Marth's enemy.
 81	Come, then, Kris, or whatever your name is. No one, whoever they may be, can lay so much as a scratch on me.
-82	Know this: the power of the Dark Orb...
+82	Know this: the power of the Darksphere...
 83	Who are you? I don't recognize your face.
 84	Kris. Lord Marth's Palace Knight.
-85	Emperor Hardin of Akaneia, Lord Marth told me that you were once a wonderful friend to him.
+85	Emperor Hardin of Archanea, Lord Marth told me that you were once a wonderful friend to him.
 86	Why would that same you do something like this?
 87	Kris, or whatever your name is... you, who will die here, have no need to know that.
 88	Mr. Jeorge, please wait!
@@ -97,8 +97,8 @@
 97	Please, Mr. Jeorge!!
 98	I swear loyalty to Lady Nyna, but I cannot bring myself to like Hardin.
 99	He invades other nations by force and executes without question anyone who resists.
-100	The Akaneian army of today is nothing but a gathering of thugs hired with gold. Not a shred of a knight's pride remains in it.
-101	To restore the Akaneia of old once more, I am choosing to turn my bow against my own homeland.
+100	The Archanean army of today is nothing but a gathering of thugs hired with gold. Not a shred of a knight's pride remains in it.
+101	To restore the Archanea of old once more, I am choosing to turn my bow against my own homeland.
 102	Gordin. Please tell that to Prince Marth.
 103	Thank you, Mr. Jeorge!!
 104	Wait, Jeorge. I want to talk with you.
@@ -112,7 +112,7 @@
 112	...Hardin was my friend. But he has changed almost beyond belief.
 113	If he is making a mistake, then I will stop it. Jeorge, I want your help.
 114	...Understood, my prince.
-115	To restore the Akaneia of old once more, I will turn my bow against my own homeland.
+115	To restore the Archanea of old once more, I will turn my bow against my own homeland.
 116	Oh, well, if it isn't Prince Marth. It's been a while.
 117	It seems rather noisy around here — what's happened?
 118	Ah, Bantu! I never expected to meet you in a place like this. Is Tiki doing well?

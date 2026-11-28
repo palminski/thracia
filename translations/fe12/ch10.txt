@@ -70,8 +70,8 @@
 70	Well, listen... Gharnef, along with Priest Miloah, was one of Lord Gotoh's finest disciples.
 71	But Lord Gotoh saw through the weakness in Gharnef's heart,
 72	and entrusted the Aura tome and Khadein to Priest Miloah instead.
-73	Driven mad with jealousy, Gharnef stole the Dark Orb from Lord Gotoh and created Mafu.
-74	As a result... his heart was seized by the Dark Orb.
+73	Driven mad with jealousy, Gharnef stole the Darksphere from Lord Gotoh and created Mafu.
+74	As a result... his heart was seized by the Darksphere.
 75	Jealousy and envy led him to ruin. Arlen, do you understand...?
 76	...Master...
 77	...Master! I'm sorry. I... I was wrong.
@@ -84,25 +84,25 @@
 84	Marth... can you tell who I am...?
 85	Ah, Lord Gotoh! Yes, I can tell... You're speaking to me through the power of sorcery, aren't you.
 86	Lord Gotoh. Why did Hardin change so suddenly?
-87	Hmm... it's the Dark Orb... Hardin has been seized by the Dark Orb...
-88	The Dark Orb? Just what is that?
+87	Hmm... it's the Darksphere... Hardin has been seized by the Darksphere...
+88	The Darksphere? Just what is that?
 89	Light, stars, earth, life, darkness... in this world, there exist five sacred jewels, the Orbs.
-90	The Dark Orb is the sacred jewel that forms a pair with the Light Orb,
+90	The Darksphere is the sacred jewel that forms a pair with the Lightsphere,
 91	and in battle, it dominates an opponent's mind and renders their attacks powerless.
-92	But the Dark Orb amplifies a person's anger and envy, and turns its bearer into a devil.
-93	Somewhere, Hardin obtained the Dark Orb, and... his heart was stolen away by the darkness.
+92	But the Darksphere amplifies a person's anger and envy, and turns its bearer into a devil.
+93	Somewhere, Hardin obtained the Darksphere, and... his heart was stolen away by the darkness.
 94	Why... he was united with Lady Nyna, whom he loved, and should have been happy — envy, of all things...
 95	Prince... people are not so simple a thing...
-96	In any case, the only thing that can overcome the Dark Orb Hardin holds is the Light Orb.
+96	In any case, the only thing that can overcome the Darksphere Hardin holds is the Lightsphere.
 97	If you wish to do something about him, then come to where I am and fetch it.
-98	Huh? Lord Gotoh, is that true!? If I have the Light Orb, I can save Hardin...?
+98	Huh? Lord Gotoh, is that true!? If I have the Lightsphere, I can save Hardin...?
 99	Hmm... if his heart has not been completely dominated, something might be done.
-100	Lord Gotoh! I beg you. Please lend me the Light Orb.
-101	If you come yourself, all the way here to the Ice Dragon Temple where I dwell, I will entrust the Light Orb to you.
+100	Lord Gotoh! I beg you. Please lend me the Lightsphere.
+101	If you come yourself, all the way here to the Ice Dragon Temple where I dwell, I will entrust the Lightsphere to you.
 102	But that will not be an easy thing to do.
 103	Well, Marth. Do you have the courage to walk the path that Anri once traveled?
 104	Yes! I'll go! Please let me go!
-105	I need the Light Orb, no matter what!
+105	I need the Lightsphere, no matter what!
 106	Kris. As the army's tactician, I have watched over your battles and the battles of the whole army up to now.
 107	And if I, having seen that, were to sum up your recent performance in battle in a single word...
 108	Splendid! That one word says it all.
