@@ -5,9 +5,9 @@ Any missing file falls back to img/placeholder.svg.
 file name	times used
 リーフ.png	432
 アウグスト.png	184
-エーヴェル.png	90
+エーヴェル.png	91
 ドリアス.png	78
-レイドリック.png	68
+レイドリック.png	69
 マリータ.png	59
 サイアス.png	56
 オルエン.png	53
