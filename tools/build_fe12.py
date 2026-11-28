@@ -253,16 +253,25 @@ def render_scene(scene, portraits):
         it = items[i]
         if it["t"] == "note":
             fn = {"cond": en.cond}.get(it["kind"], en.direction)
+            paired = False
             if it["kind"] == "cond":
                 if "女性" in it["text"]:
                     prev = items[i - 1] if i > 0 else None
-                    if prev and prev["t"] == "box" and prev["speaker"] in FEMALE_PROTAG and out:
+                    paired = bool(prev and prev["t"] == "box" and prev["speaker"] in FEMALE_PROTAG and out)
+                    if paired:
                         out[-1] = out[-1].replace('<div class="turn ', '<div class="turn branch-m ', 1)
                         force_side = protag_side
                     branch = "f"
                 elif "男性" in it["text"]:
                     branch = None
-            out.append(f'<p class="note note-{it["kind"]}">{esc(tr(fn, it["text"]))}</p>')
+            # skip rendering the note text when it's one half of a clean
+            # branch-m/branch-f pair - the toggle + portrait swap already
+            # make that obvious, so the "if the protagonist is female"
+            # caption would just be redundant. Edge cases that *don't* get
+            # a branch tag (no toggle indicator exists for them) still show
+            # their note as before - it's the only context they have.
+            if not paired:
+                out.append(f'<p class="note note-{it["kind"]}">{esc(tr(fn, it["text"]))}</p>')
             i += 1
             continue
         j = i
