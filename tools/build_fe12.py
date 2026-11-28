@@ -419,8 +419,11 @@ def main():
     translated = sum(1 for slug, _, _ in PAGES if load_translations(slug))
     body = ('<h1><span class="num">Fire Emblem</span>New Mystery of the Emblem Japanese Script'
             '<span class="orig"><span lang="ja">ファイアーエムブレム　新・紋章の謎</span></span></h1>'
-            '<p class="lead">Every chapter\'s dialogue in the original Japanese, transcribed from a '
-            'community wiki (no official script archive exists for this game - see the footer). '
+            '<p class="lead">Every chapter\'s dialogue in the original Japanese. '
+            '<strong>Unlike the other games on this site, no official script archive exists for '
+            'New Mystery of the Emblem</strong> - this is transcribed from a community wiki '
+            '(pegasusknight.com), not a clean master transcription, so coverage and accuracy can '
+            'vary by chapter; see the footer for the source. '
             f'{translated} of {len(PAGES)} pages translated so far.</p>'
             f'<ol class="chapters">{toc_rows}</ol>'
             '<h2 class="idx">Bonus</h2>'
