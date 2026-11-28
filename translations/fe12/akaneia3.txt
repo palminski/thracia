@@ -1,7 +1,7 @@
-1	This takes place several days after Pales, the royal capital of Archanea, had fallen.
-2	A man and woman appeared in the town below Pales Castle.
+1	This takes place several days after Palace, the royal capital of Archanea, had fallen.
+2	A man and woman appeared in the town below Palace Castle.
 3	The man's name was Rickard; the woman's, Lena.
-4	Whoa! So this is Pales Castle, the so-called thousand-year palace? What a huge castle~.
+4	Whoa! So this is Palace Castle, the so-called thousand-year palace? What a huge castle~.
 5	With a castle like this, there must be tons of treasure, right, Lena?
 6	...Rickard, can't we just stop doing this?
 7	Ehh!? But come on, we're righteous thieves, after all,
@@ -65,7 +65,7 @@
 65	You two...
 66	If you're lying... I'll cut out your tongues myself.
 67	A-ahahahaha... anyway, we've got our people together. Now let's hold a strategy meeting!
-68	This here's the floor plan of Pales Castle.
+68	This here's the floor plan of Palace Castle.
 69	My, Rickard, when did you get this?
 70	Huh!? T-this is... um, a traveler gave it to me.
 71	Rickard, stick out your tongue.
@@ -125,7 +125,7 @@
 125	Am I about to commit a sin...?
 126	Oh, God! Watch over us...
 127	Whoaa, there's treasure just sitting here waiting~.
-128	This is irresistible for a thief~. It really is Pales Castle, after all~.
+128	This is irresistible for a thief~. It really is Palace Castle, after all~.
 129	If I don't put my heart into opening these treasure chests, it'll be morning before I know it~.
 130	I won't let you through here. Don't take it personally.
 131	I'm a hired man too, gotta do the job. Come on, let's get started!
@@ -162,8 +162,8 @@
 162	Ahh...!
 163	L-Lena!
 164	...Hah, who are you?!
-165	I am Camus of Gruenia. I've been entrusted with the keeping of Pales.
-166	You're the thieves who broke into Pales? Hmm... there's a sister among you too.
+165	I am Camus of Gruenia. I've been entrusted with the keeping of Palace.
+166	You're the thieves who broke into Palace? Hmm... there's a sister among you too.
 167	Sister, what happened here? Why would you do such a thing?
 168	Are you General Camus?
 169	It's true, we broke in wanting the treasure here. But it was for the sake of the people of Archanea.

@@ -1,5 +1,5 @@
 1	(The Dark Emperor vs. the Altean Army) Saint Archanea, the greatest kingdom on the continent.
-2	Pales, the golden capital boasting 600 years of history.
+2	Palace, the golden capital boasting 600 years of history.
 3	And yet it fell, in the space of a single day, before the onslaught of the Altean allied army.
 4	The people of Archanea welcomed them as liberators, and spared no effort to help.
 5	And one after another, they spoke of their hatred for Hardin and his royal guard, still within the castle.
@@ -8,12 +8,12 @@
 8	If it could be avoided, they would rather not fight, but now, as things stand...
 9	Marth raises Anri's banner high, and gives his final order.
 10	Go forth, heroes of Altea! This battle ends here.
-11	All forces, storm Pales Castle!!
+11	All forces, storm Palace Castle!!
 12	Prince, we're storming into the castle!
 13	But please don't forget that Hardin is protected by the Orb of Darkness.
 14	To fight him, the Orb of Light is absolutely necessary!!
 15	Be sure to have whoever fights him carry it.
-16	All that remains of Archanea's conquest now is Pales Castle itself.
+16	All that remains of Archanea's conquest now is Palace Castle itself.
 17	Emperor Hardin must be waiting on his throne. Now is the moment of reckoning.
 18	Many now wish for Lord Marth to defeat Hardin and liberate Archanea.
 19	But it seems Lord Marth still intends only to help him, to free Hardin from the Orb of Darkness after all.
@@ -37,7 +37,7 @@
 37	This world is rotten. Nothing but worthless people in it.
 38	What value does a world like this have? Perhaps it would be better off destroyed.
 39	Well, Midia, just sit back and watch. Watch that brat, Prince Marth, meet his end!!
-40	Marth, is it? A mere vassal daring to invade Pales, what a contemptible fool.
+40	Marth, is it? A mere vassal daring to invade Palace, what a contemptible fool.
 41	So much for Altea's Prince of Light, fallen this low.
 42	Hardin! You've been controlled by the Orb of Darkness, and lost your true heart!!
 43	Please, come back to your senses!

@@ -1,6 +1,6 @@
-1	Two years had passed since Pales, the so-called thousand-year palace, had been brought under the control of Camus, the Black Knight of Gruenia.
-2	Dolhr's Emperor Medeus had ordered Camus to seize control of Pales,
-3	but Camus, defying Medeus's command, had continued to shelter Princess Nyna within Pales.
+1	Two years had passed since Palace, the so-called thousand-year palace, had been brought under the control of Camus, the Black Knight of Gruenia.
+2	Dolhr's Emperor Medeus had ordered Camus to seize control of Palace,
+3	but Camus, defying Medeus's command, had continued to shelter Princess Nyna within Palace.
 4	But Medeus, growing impatient with Camus, finally gave an order to his subordinate.
 5	Brzak. You understand, don't you. I absolutely need Nyna. Capture her without killing her, and bring her to me.
 6	Leave it to me.
@@ -13,11 +13,11 @@
 13	I was prepared for this... now then... what shall I do...
 14	Someone! Bring the princess here.
 15	General Camus, has something happened?
-16	Princess Nyna, it seems Medeus's imperial guard will arrive at Pales shortly.
+16	Princess Nyna, it seems Medeus's imperial guard will arrive at Palace shortly.
 17	...The Dolhr army!? Whatever for?
 18	Of course, it's to take Nyna back to Dolhr — as a hostage against Archanea.
 19	No! I refuse! I won't go to a place like Dolhr!
-20	I know. Let's escape Pales right now.
+20	I know. Let's escape Palace right now.
 21	To the north, Duke Hardin of Aurelis still holds his power there. He should be able to protect you, Princess.
 22	Come, let's set out before it's too late. Princess, please prepare to depart.
 23	...Yes. But Camus. Will you be all right?
@@ -66,7 +66,7 @@
 66	Thank you. I'm sorry for dragging even you into this...
 67	What are you saying. Now, Lady Nyna's preparations are complete as well. Let us go, Lord Camus.
 68	Good, then let's go! Don't let anyone else notice!
-69	Lord Brzak! Princess Nyna has escaped from Pales.
+69	Lord Brzak! Princess Nyna has escaped from Palace.
 70	What did you say!?
 71	General Camus is with her as well. Along with that, it's said several knights are accompanying them.
 72	Camus, that bastard. So he's betrayed us after all. And where did they head?

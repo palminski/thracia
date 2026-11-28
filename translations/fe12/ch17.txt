@@ -1,4 +1,4 @@
-1	(Portraits: Jiol and Sheena) Marth and the others set out from Altea once more, making for Pales, the capital of Archanea.
+1	(Portraits: Jiol and Sheena) Marth and the others set out from Altea once more, making for Palace, the capital of Archanea.
 2	But standing in their way lay the Kingdom of Gra, an ally nation of Archanea.
 3	In the previous war, Gra sided with the Dolhr Empire; King Jiol died in battle, and the kingdom fell.
 4	Though it was once annexed by Altea,
@@ -34,11 +34,11 @@
 34	I want to avoid needless casualties as much as possible. Kris, please pass that along to everyone.
 35	Yes, understood.
 36	Having retaken our homeland of Altea, we now head for the decisive battle against our enemy, Archanea.
-37	In Pales, the capital of Archanea, we will defeat Gharnef, who abducted Lady Elice,
+37	In Palace, the capital of Archanea, we will defeat Gharnef, who abducted Lady Elice,
 38	and free Emperor Hardin from the Darksphere's control.
 39	According to Lord Gato, it seems Gharnef has been gathering noble-born sisters, Lady Elice among them...
 40	His purpose is unclear, but we must rescue her quickly.
-41	But to reach Pales, we'll have to pass through this Kingdom of Gra, which has become Archanea's pawn...
+41	But to reach Palace, we'll have to pass through this Kingdom of Gra, which has become Archanea's pawn...
 42	Princess Sheena, it seems the Altean army has arrived.
 43	I see... then it's over now.
 44	Samson, I've caused you no end of trouble.
@@ -116,7 +116,7 @@
 116	What if we left the highway and headed for our destination through the mountains instead?
 117	Hmm, I see, the Adria Pass... but wouldn't it be dangerous to cross those rugged mountains with such a large army?
 118	Yes, there's also a risk the enemy has placed an ambush there. It's likely to be a dangerous battle.
-119	But it's also the shortest route. If we can just break through here, we'll be able to reach Pales.
+119	But it's also the shortest route. If we can just break through here, we'll be able to reach Palace.
 120	I've accepted the risk. We even conquered that treacherous Path of Anri. Compared to that...
 121	Jagen, Kris. I'm sure we can overcome this too. Let's go!
 122	Oh... it seems I've finally managed to catch up.

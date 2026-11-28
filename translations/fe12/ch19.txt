@@ -1,9 +1,9 @@
-1	(Pales city streets) Imperial Year 3, Month 2...
-2	Archanea's holy capital, Pales, lay in a stretch of time strange in its stillness.
+1	(Palace city streets) Imperial Year 3, Month 2...
+2	Archanea's holy capital, Palace, lay in a stretch of time strange in its stillness.
 3	Archanea, torn apart by civil war,
 4	had seen many capable knights, including the paladin Midia, taken captive.
 5	But even so, with a fighting force twice the size of Altea's,
-6	they had filled the streets of Pales to overflowing.
+6	they had filled the streets of Palace to overflowing.
 7	Nearly a year had passed since the Gruenia expedition,
 8	and now, at last, the final battle that would decide the fate of both nations was about to begin.
 9	Kris, new information has come in about the Wolf Knights who withdrew recently.
@@ -12,9 +12,9 @@
 12	Then, we'll have to fight them again...?
 13	Indeed. It would be best if we could persuade them... but as things stand, with no way to do that, we may have no choice but to fight.
 14	Those men are strong. Kris, be very careful.
-15	We have marched on the Archanean royal capital of Pales with three goals in mind.
+15	We have marched on the Archanean royal capital of Palace with three goals in mind.
 16	To save Hardin from the Orb of Darkness. To save the abducted Sister. And to defeat the Dark Pontifex Gharnef.
-17	I hear there was recently a rebellion in Pales. Knights and citizens who opposed Hardin's ways rose up, apparently...
+17	I hear there was recently a rebellion in Palace. Knights and citizens who opposed Hardin's ways rose up, apparently...
 18	But they were defeated, and it's said Hardin had them executed.
 19	To think Hardin has truly changed so much...
 20	Lord Marth came all this way hoping to save Hardin... but perhaps it's already too late...
@@ -64,7 +64,7 @@
 64	But Lord Roshea, he fought you at the pass, and, he died there, didn't he.
 65	We don't hold it against you. That's just what war is, I suppose...
 66	Please, take this. We only wish for this war to end as soon as possible...
-67	So, the Altean army means to attack Lord Hardin's Pales after all.
+67	So, the Altean army means to attack Lord Hardin's Palace after all.
 68	The king forbade us from interfering... but to protect Lord Hardin, we'll fight even if it means breaking that order!
 69	Vyland! Why are you here? The king told us not to interfere in this war.
 70	Have you decided to join the Altean army too, like me?
@@ -119,7 +119,7 @@
 119	What a thing... it would have been easier to have died back at Adria Pass...
 120	I am the leader of the Wolf Knights. The order I received from Lord Hardin, I must carry out.
 121	Even if it means striking Lord Hardin down...
-122	As long as we stand here, we won't let you reach Pales. Go home, if you don't want to die!
+122	As long as we stand here, we won't let you reach Palace. Go home, if you don't want to die!
 123	Lord Hardin...
 124	You there, why do you invade another country? Have you been seized by ambition!?
 125	Lord Hardin...

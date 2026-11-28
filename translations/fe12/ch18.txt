@@ -1,6 +1,6 @@
 1	(The Wolf Knights) In order to avoid needless conflict, the Altean army
 2	resolved to cross the central mountain range, which was said to be impossible for a large army to traverse.
-3	Once they passed through the Adria Pass, the city of Pales would lie just beyond.
+3	Once they passed through the Adria Pass, the city of Palace would lie just beyond.
 4	Hurry, we mustn't be noticed by the enemy! Dash through all at once!!
 5	Marth and the others advanced along the narrow mountain road, as if in prayer.
 6	But that wish went unanswered,
@@ -32,7 +32,7 @@
 32	Their loyalty, Kris, rivals even your own.
 33	......!
 34	Be very careful when they appear before you as enemies, Kris.
-35	Pales, our destination, is now right in front of us. By passing through the central mountains, we've kept needless conflict to a minimum.
+35	Palace, our destination, is now right in front of us. By passing through the central mountains, we've kept needless conflict to a minimum.
 36	We will defeat Gharnef and rescue Lady Elice and the other abducted sisters.
 37	And then, we must do something about Hardin, who is under the Darksphere's control.
 38	Wolf, Sedgar, Vyland. Is this really all right...? Should we really be fighting a battle like this?
@@ -41,7 +41,7 @@
 41	Now is our only chance to crush them.
 42	That's right, Roshea, we swore we'd die for Lord Hardin's sake if it came to that, didn't we?
 43	It was Lord Hardin who freed us, the people of the grasslands, from slavery.
-44	If we don't strike the Altean army now, we won't be able to defend Pales.
+44	If we don't strike the Altean army now, we won't be able to defend Palace.
 45	Are you saying it's fine for Lord Hardin to be struck down by them?
 46	That's right! Prince Marth means to destroy Archanea and seize the world for himself.
 47	If we leave him be like this, the whole world will end up exactly as he wishes it.
@@ -76,33 +76,33 @@
 76	Lord Hardin...
 77	You there... why do you invade another country? Have you been seized by ambition!?
 78	Lord Hardin...
-79	As long as we stand here, we won't let you reach Pales. Go home, if you don't want to die!
+79	As long as we stand here, we won't let you reach Palace. Go home, if you don't want to die!
 80	Lord Hardin...
 81	I'm Roshea, of the Aurelis cavalry. I don't want to fight, but I can't betray my comrades. Forgive me...
 82	Lord Hardin...
-83	Kris, it seems we've made it over the pass. Pales should be close now.
+83	Kris, it seems we've made it over the pass. Palace should be close now.
 84	It's thanks to you. I'm always being helped by you.
 85	No, not at all. I just spoke my mind, ignorant as it was.
 86	That's plenty.
 87	When I'm lost in my own heart, having you there gives me confidence. That's the thing I'm most grateful for.
-88	Prince, according to information just in, it seems a coup has broken out in Pales.
+88	Prince, according to information just in, it seems a coup has broken out in Palace.
 89	Apparently knights and citizens who opposed Emperor Hardin's ways rose up in revolt.
 90	What! So what happened to them?
 91	Unfortunately, it seems they were defeated and captured...
 92	It seems many people are being executed every day.
 93	Damn it, Hardin... to think he'd go that far.
-94	All right, we'll rush down to Pales all at once and settle this. Kris, let's go!!
+94	All right, we'll rush down to Palace all at once and settle this. Kris, let's go!!
 95	Yes sir!
-96	Kris, it seems we've made it over the pass. Pales should be close now.
+96	Kris, it seems we've made it over the pass. Palace should be close now.
 97	It's thanks to you. I'm always being helped by you.
 98	No, not at all. That was Lord Marth's own decision. I merely voiced one idea.
 99	That's plenty.
 100	When I'm lost in my own heart, having you there gives me confidence. That's the thing I'm most grateful for.
-101	Prince, according to information just in, it seems a coup has broken out in Pales.
+101	Prince, according to information just in, it seems a coup has broken out in Palace.
 102	Apparently knights and citizens who opposed Emperor Hardin's ways rose up in revolt.
 103	What! So what happened to them?
 104	Unfortunately, it seems they were defeated and captured...
 105	It seems many people are being executed every day.
 106	Damn it, Hardin... to think he'd go that far.
-107	All right, we'll rush down to Pales all at once and settle this. Kris, let's go!!
+107	All right, we'll rush down to Palace all at once and settle this. Kris, let's go!!
 108	Yes!

@@ -89,8 +89,8 @@
 89	That, I do not know. But something ill is clearly afoot.
 90	We can safely assume Gharnef is behind this entire chain of events.
 91	Lord Gotoh! Where is he now?
-92	It's certain that Gharnef has his sights set on Queen Nyna. I'd guess Pales, most likely.
-93	Understood. I'll head to Pales.
+92	It's certain that Gharnef has his sights set on Queen Nyna. I'd guess Palace, most likely.
+93	Understood. I'll head to Palace.
 94	I want to save Hardin from the Darksphere's control.
 95	And I must defeat the dark priest Gharnef, and rescue my sister and the others... the stolen sisters!!
 96	Lord Marth. The battle has come to an end.
@@ -106,8 +106,8 @@
 106	That, I do not know. But something ill is clearly afoot.
 107	We can safely assume Gharnef is behind this entire chain of events.
 108	Lord Gotoh! Where is he now?
-109	It's certain that Gharnef has his sights set on Queen Nyna. I'd guess Pales, most likely.
-110	Understood. I'll head to Pales.
+109	It's certain that Gharnef has his sights set on Queen Nyna. I'd guess Palace, most likely.
+110	Understood. I'll head to Palace.
 111	I want to save Hardin from the Darksphere's control.
 112	And I must defeat the dark priest Gharnef, and rescue my sister and the others... the stolen sisters!!
 113	Kris, we won't be able to stay here at Altea Castle much longer.

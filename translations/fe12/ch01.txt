@@ -7,7 +7,7 @@
 7	Gra and Grust had already fallen.
 8	Altea, Aurelis, Macedon, and Talys bore deep scars,
 9	and even the great nation of Archanea was still in the midst of rebuilding.
-10	In that climate, with the fires of war not yet cooled, a momentous event occurred in the royal capital of Pales.
+10	In that climate, with the fires of war not yet cooled, a momentous event occurred in the royal capital of Palace.
 11	Hardin, the younger brother of the Aurelis king, was wed to Princess Nyna,
 12	and became the 24th king of Archanea.
 13	Having ascended the throne, Hardin
@@ -22,7 +22,7 @@
 22	The wedding of Prince Marth and Princess Caeda had also been announced,
 23	and the people of Altea shared in the joy of seeing the happy couple.
 24	But then... one day, with the wedding drawing near,
-25	a single decree suddenly arrived from the imperial capital, Pales.
+25	a single decree suddenly arrived from the imperial capital, Palace.
 26	<To my dear Prince Marth of Altea,
 27	It appears that a large-scale rebellion has broken out in the kingdom of Grust, which is under Archanean occupation.
 28	I therefore wish to request your kingdom's aid in subduing Grust.

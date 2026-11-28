@@ -1,14 +1,14 @@
-1	In the age of the Dark War... Pales, royal capital of Holy Archanea, the greatest kingdom on the continent,
+1	In the age of the Dark War... Palace, royal capital of Holy Archanea, the greatest kingdom on the continent,
 2	was under fierce assault from the Dolhr army led by the dark dragon Medeus, and found itself in a hopeless situation.
-3	As the footsteps of imperial soldiers drew ever closer within Pales castle... the king of Pales, having exhausted every option, gave a secret order to the priest Boah.
-4	Lady Nyna, even this Pales, the palace called the thousand-year royal seat, has reached its end.
+3	As the footsteps of imperial soldiers drew ever closer within Palace castle... the king of Palace, having exhausted every option, gave a secret order to the priest Boah.
+4	Lady Nyna, even this Palace, the palace called the thousand-year royal seat, has reached its end.
 5	Let us hurry and escape from here.
 6	But, what about Father...? I cannot leave Father behind.
 7	Lady Nyna, this is His Majesty's own command.
-8	If only you can escape safely, Lady Nyna, then there may yet be a chance to restore Pales...
+8	If only you can escape safely, Lady Nyna, then there may yet be a chance to restore Palace...
 9	For the sake of Archanea's future, please, Lady Nyna...
 10	Even if it is Father's own command, I cannot bring myself to be the only one who flees.
-11	I will stay with Father here in Pales castle until the very end.
+11	I will stay with Father here in Palace castle until the very end.
 12	Lady Nyna... please, consider His Majesty's feelings. Every moment counts right now.
 13	No. No matter what you say, I will remain here.
 14	Lord Boah! Lady Nyna! So you were here.
@@ -23,7 +23,7 @@
 23	Best to give up now. Submit quietly to us, and we'll spare your lives, at least.
 24	Mmm... is this the end...?
 25	Lord Boah, where are we?
-26	A room within Pales castle.
+26	A room within Palace castle.
 27	Unfortunately... we've been surrounded by the imperial army. It seems my judgment was too lax.
 28	After being so discourteous as to bring you along against your will, Princess... I am truly sorry.
 29	No. I was the one who acted so childishly.
@@ -61,7 +61,7 @@
 61	I don't want to lose any of you in this battle.
 62	Midia! You're searching for Astria, aren't you?
 63	Please flee without worrying about me.
-64	To leave Pales behind and abandon you here, Lady Nyna, would be the greatest humiliation I, Midia, could ever bear.
+64	To leave Palace behind and abandon you here, Lady Nyna, would be the greatest humiliation I, Midia, could ever bear.
 65	Please, bear with it a little longer. I will surely annihilate the enemy before your eyes.
 66	Lord Boah... how is the battle going?
 67	Hmm... the situation is quite unfavorable. This old body finds the burden heavy.
@@ -152,7 +152,7 @@
 152	I hear the people love you, Princess. To them, you are Archanea's hope.
 153	Ahh...!
 154	Princess Nyna, this unfortunate war has already ended.
-155	I will return to Grust once, but in a few months I will come back to Pales as the commander of the occupation force.
+155	I will return to Grust once, but in a few months I will come back to Palace as the commander of the occupation force.
 156	I am no politician, but seeing this ravaged land pains my heart...
 157	I wish to restore a green and lush Archanea as soon as possible.
 158	Princess Nyna, will you help me? Will you rebuild Archanea together with its people?
@@ -171,9 +171,9 @@
 171	Priest, Midia, everyone, please listen. I have made my decision.
 172	No matter how painful it may be, I will endure to the end, and someday, without fail, I will reclaim our homeland of Archanea from the Empire.
 173	It may be hard for all of you too, but please bear with it.
-174	And one day, surely, let us meet again here in Pales!
+174	And one day, surely, let us meet again here in Palace!
 175	Lady Nyna...
 176	Lady Nyna...!
-177	Thus, Pales, the greatest capital on the continent, came under the rule of the Empire.
+177	Thus, Palace, the greatest capital on the continent, came under the rule of the Empire.
 178	Would the promise Nyna and the others made ever truly come to pass?
 179	To know the answer would require several more years to pass.
