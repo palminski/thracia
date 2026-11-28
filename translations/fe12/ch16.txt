@@ -38,7 +38,7 @@
 38	My prince, a suspicious band of thieves is fleeing north. Let's send pursuers before it's too late.
 39	Lord Marth, if you'll allow it, I'll go. Please give the order.
 40	Prince Marth. Please wait.
-41	You're... Mishelan! Did you come here together with Dolph?
+41	You're... Macellan! Did you come here together with Dolph?
 42	Yes. Both Dolph and I have come to lend you our strength, my prince. There is no justice in Archanea now.
 43	For the sake of the justice I myself believe in, my prince, I ask to be allowed to fight alongside you.
 44	Lord Willow, let us open the doors and sortie as well!

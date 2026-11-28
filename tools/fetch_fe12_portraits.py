@@ -39,7 +39,40 @@ NAMES = {
     # verbatim, is Cord and Bord respectively.
     "マジ": "cord", "リンダ": "linde", "ルーメル": "lumel", "サジ": "bord",
     "ジュリアン": "julian", "マチス": "matthis", "レナ": "lena",
+    # リュッケ: a one-off ch03 minor boss (2 lines, "a guard at the castle
+    # gate") - NOT the recurring thief Rickard (リカード, different katakana;
+    # confirmed by the ch05 "アニキ/aniki" callback matching Rickard's own
+    # wiki bio). Confirmed instead to be Lykke, a Macedonian general boss
+    # from this exact ch03 Minerva-rescue scene (wiki bio quotes the same
+    # scene, citing "Chapter 3").
+    "リュッケ": "lykke",
     "リカード": "rickard",
+    # ザガロ/ビラク/ロシェ (ch18/19): NOT unofficial guesses - these are
+    # Sedgar, Vyland, and Roshea, three of Hardin's Aurelian knights (the
+    # "Coyote's/Wolf Knights"), confirmed by their own wiki bios' stated
+    # Japanese names and by their ch19 dialogue with ウルフ/Wolf (their
+    # canonical companion) about Hardin's Wolf Knights.
+    "ザガロ": "sedgar", "ビラク": "vyland", "ロシェ": "roshea",
+    # ミシェラン (ch16/akaneia1): confirmed to be Macellan (see マジ/サジ note
+    # above) - an old knight who joins alongside Dolph/トムス in ch16,
+    # matching Macellan's wiki bio.
+    "ミシェラン": "macellan",
+    # バーム (akaneia3 bandit boss): confirmed to be Vaam, leader of the
+    # thieves raiding the Archanean palace in Archanea Saga Episode III
+    # (which akaneia3 is a remake of).
+    "バーム": "vaam",
+    # ブルザーク (akaneia4, a prominent Dolhr commander): confirmed to be
+    # Brzak, the Dolhr general sent to hunt down Camus/Nyna - matches
+    # context (chasing Camus, invoking Medeus) and his own wiki bio.
+    "ブルザーク": "brzak",
+    # ライデン (ch12 self-intro alongside Belf/Roberto as former Grust Black
+    # Knights joining Marth; also akaneia4): confirmed to be Reiden, the
+    # third named member of Camus's Sable Order alongside Belf and Roberto.
+    "ライデン": "reiden",
+    # ネーリング (ch19 one-off Archanean general boss): confirmed to be
+    # Nehring, matching his wiki bio exactly (Archanean general, Mystery of
+    # the Emblem Part Two/New Mystery of the Emblem).
+    "ネーリング": "nehring",
     # ミシェイル: Michalis (Minerva's brother) - was entirely unmapped
     # despite appearing across ch02/03/09/21/extra1/final/afterward/
     # epilogue; prose already correctly says "Michalis" everywhere, only

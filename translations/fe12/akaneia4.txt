@@ -2,13 +2,13 @@
 2	Dolhr's Emperor Medeus had ordered Camus to seize control of Pales,
 3	but Camus, defying Medeus's command, had continued to shelter Princess Nyna within Pales.
 4	But Medeus, growing impatient with Camus, finally gave an order to his subordinate.
-5	Vulzark. You understand, don't you. I absolutely need Nyna. Capture her without killing her, and bring her to me.
+5	Brzak. You understand, don't you. I absolutely need Nyna. Capture her without killing her, and bring her to me.
 6	Leave it to me.
 7	However, if General Camus should prove to be a traitor, what should I do?
 8	If Camus resists, you may kill him. There's no need to hold back.
 9	As you command...
 10	Lord Camus!
-11	Word has come in that Dolhr's General Vulzark has set out this way.
+11	Word has come in that Dolhr's General Brzak has set out this way.
 12	...I see. It seems Emperor Medeus has finally lost his patience.
 13	I was prepared for this... now then... what shall I do...
 14	Someone! Bring the princess here.
@@ -66,7 +66,7 @@
 66	Thank you. I'm sorry for dragging even you into this...
 67	What are you saying. Now, Lady Nyna's preparations are complete as well. Let us go, Lord Camus.
 68	Good, then let's go! Don't let anyone else notice!
-69	Lord Vulzark! Princess Nyna has escaped from Pales.
+69	Lord Brzak! Princess Nyna has escaped from Pales.
 70	What did you say!?
 71	General Camus is with her as well. Along with that, it's said several knights are accompanying them.
 72	Camus, that bastard. So he's betrayed us after all. And where did they head?
@@ -79,7 +79,7 @@
 79	Camus...! Please. If we're to flee, come with me too.
 80	At least until we reach Aurelis, I want to be with you.
 81	Nyna...
-82	Raiden, Belf, Roberto! We'll cross the mountains while protecting Nyna.
+82	Reiden, Belf, Roberto! We'll cross the mountains while protecting Nyna.
 83	There are many bandits in this area... if any dare to resist, cut them down. But don't chase them too far.
 84	Our objective is to deliver Nyna safely to Hardin in Aurelis. Understood!
 85	Yes sir!
@@ -143,7 +143,7 @@
 143	Camus... you truly are the Black Knight that Gruenia takes pride in.
 144	!Medeus......!
 145	Be proud, Camus. Your fighting is what brought even me all the way out here.
-146	An entire battalion was wiped out for the sake of just you alone, and even Vulzark was struck down.
+146	An entire battalion was wiped out for the sake of just you alone, and even Brzak was struck down.
 147	That I myself would have to deal with this personally... the last time I was made to feel that was because of that cursed Anri.
 148	But that too is over now. Your sword is already broken, your lance lost. Even you, Camus, cannot fight bare-handed.
 149	...Indeed... it seems... I'm at my limit...

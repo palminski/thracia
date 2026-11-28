@@ -54,53 +54,53 @@
 54	Ah, it's a lamentable thing.
 55	Everyone who defies Emperor Hardin has been killed...
 56	A demon has possessed the Emperor, I tell you...
-57	I'm Roche of the Knights of Aurelis, Prince Marth.
+57	I'm Roshea of the Knights of Aurelis, Prince Marth.
 58	I had the Aurelis king's permission, and was waiting here for you, my prince.
 59	I'm truly sorry about what happened at the pass.
 60	It may be rude of me to say this as an apology, but I'll join the allied army and fight as well.
 61	It's just, the rest of the Wolf Knights have all sided with the Archanean army. I doubt persuasion would work on them.
-62	If only Birak were here... Birak, at least, might listen to what I have to say.
-63	Lord Roche of the Wolf Knights was always against this war with you Alteans.
-64	But Lord Roche, he fought you at the pass, and, he died there, didn't he.
+62	If only Vyland were here... Vyland, at least, might listen to what I have to say.
+63	Lord Roshea of the Wolf Knights was always against this war with you Alteans.
+64	But Lord Roshea, he fought you at the pass, and, he died there, didn't he.
 65	We don't hold it against you. That's just what war is, I suppose...
 66	Please, take this. We only wish for this war to end as soon as possible...
 67	So, the Altean army means to attack Lord Hardin's Pales after all.
 68	The king forbade us from interfering... but to protect Lord Hardin, we'll fight even if it means breaking that order!
-69	Birak! Why are you here? The king told us not to interfere in this war.
+69	Vyland! Why are you here? The king told us not to interfere in this war.
 70	Have you decided to join the Altean army too, like me?
-71	Roche, I've come to bring you back.
+71	Roshea, I've come to bring you back.
 72	Why would you side with Altea of all people? Aren't we Lord Hardin's men?
 73	Open your eyes, you're being deceived.
-74	Birak, that's not true.
+74	Vyland, that's not true.
 75	I haven't been with the Altean army long, but even so, there's something I've come to understand.
 76	They're not the villains Lord Hardin makes them out to be.
-77	Roche...
-78	Birak, please. I don't want to fight you all. Especially not you, Birak...
+77	Roshea...
+78	Vyland, please. I don't want to fight you all. Especially not you, Vyland...
 79	......
-80	Hey, Roche... out of all us brothers, you were always the kindest one.
+80	Hey, Roshea... out of all us brothers, you were always the kindest one.
 81	And because you were kind, you had a heart that could tell good from evil.
-82	I can't fight you either, Roche. If you, my brother, say so, I want to believe you.
-83	Roche, I'm on your side, from now on too.
-84	Birak...!
-85	Zagaro, wait! It's me, it's Birak!
-86	What's going on, Birak? Don't tell me even you've joined the Altean army?
-87	Hear me out, Zagaro. I... I don't know. I don't know what I should do.
+82	I can't fight you either, Roshea. If you, my brother, say so, I want to believe you.
+83	Roshea, I'm on your side, from now on too.
+84	Vyland...!
+85	Sedgar, wait! It's me, it's Vyland!
+86	What's going on, Vyland? Don't tell me even you've joined the Altean army?
+87	Hear me out, Sedgar. I... I don't know. I don't know what I should do.
 88	I loved Lord Hardin. Fighting for his sake was all I wanted.
 89	But... he's changed. It's like he's become an entirely different person...
 90	......
 91	I always wanted, for as long as I could, to remain Lord Hardin's man. That's why I kept turning a blind eye.
 92	I tried to remember the Lord Hardin of old, the man we used to love.
 93	But every time, I realize all over again just how much the Hardin of today has changed...
-94	I don't understand anymore. Zagaro... what am I supposed to do?
-95	Birak...
+94	I don't understand anymore. Sedgar... what am I supposed to do?
+95	Vyland...
 96	Ah... it's the same for me. I've noticed Lord Hardin's madness too, but I kept looking away, kept my ears shut.
 97	I kept telling myself that someday he'd go back to being the man he used to be.
-98	Roche sided with the Altean army. I can't fight him.
-99	Zagaro, you come too. I don't know what's right anymore. But I don't want to fight you.
+98	Roshea sided with the Altean army. I can't fight him.
+99	Sedgar, you come too. I don't know what's right anymore. But I don't want to fight you.
 100	Understood...
 101	Knowing of Lord Hardin's madness, I did nothing. I have to make up for that.
 102	Wolf! Wait!
-103	Zagaro! What is this?! Don't tell me even you have betrayed Lord Hardin!
+103	Sedgar! What is this?! Don't tell me even you have betrayed Lord Hardin!
 104	That's not it! It's precisely because I care about Lord Hardin that I'm doing this!
 105	Lord Hardin, as he is now, isn't right, you must know that too!
 106	Even so, I don't care! I'll die alongside Lord Hardin! That's the vow I made!
@@ -115,7 +115,7 @@
 115	Just remember the Lord Hardin of that day, the one we swore our loyalty to.
 116	However hard it may be... there's only one answer.
 117	Even I didn't want to admit it, until now. But...
-118	Say no more, Zagaro!
+118	Say no more, Sedgar!
 119	What a thing... it would have been easier to have died back at Adria Pass...
 120	I am the leader of the Wolf Knights. The order I received from Lord Hardin, I must carry out.
 121	Even if it means striking Lord Hardin down...
@@ -151,7 +151,7 @@
 151	Such a thing happened... then whatever became of Lady Nyna?
 152	Lord Hardin handed Lady Nyna over to Gharnef.
 153	Gharnef said he needed the blood of a noble Sister to revive the Dark Dragon...
-154	Lord Marth, I don't have much longer. My Thoron and Libro, I entrust them to you all.
+154	Lord Marth, I don't have much longer. My Thoron and Physic, I entrust them to you all.
 155	I beg you, please save Lady Nyna.
 156	I no longer care if Archanea itself should perish...
 157	But I pray that Lady Nyna remains safe...

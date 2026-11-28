@@ -2,9 +2,9 @@
 2	Marth and his companions landed in Macedon to rescue Princess Minerva.
 3	After the War of Shadows, Princess Minerva had taken the lead in Macedon,
 4	exiling the generals who had tormented the people and working to reform the army.
-5	But the powerful General Lyukka, opposed to Minerva's methods,
+5	But the powerful General Lykke, opposed to Minerva's methods,
 6	gathered the exiled officers and soldiers and staged a coup.
-7	Caught off guard, Minerva was captured by Lyukka's faction,
+7	Caught off guard, Minerva was captured by Lykke's faction,
 8	and Macedon was overrun by the rebel army.
 9	They had also sent a powerful order of dragon knights to the border forest, fortifying their defenses.
 10	The core of Macedon's army is its pegasus knights and dragon knights... their mobility and speed are considerable.
@@ -83,13 +83,13 @@
 83	Warren, listen!
 84	Princess Minerva was working hard to build a country that was easy for people to live in.
 85	That's also why she tried to expel the generals and soldiers with bad reputations.
-86	But General Lyukka, upon learning of this, stirred up the soldiers and staged a coup.
+86	But General Lykke, upon learning of this, stirred up the soldiers and staged a coup.
 87	They're trying to make this country their own. Are you really all right with that?
 88	...I see. Even I don't like it when an army acts like it owns the place... Fine, if you're going to go save the princess, I'll help too.
 89	Sorry about this. I bear you no grudge, but this is for my livelihood too. Forgive me!
 90	Tch... what a stupid story this is...
 91	Learn the terror of Macedon's order of dragon knights!
-92	General Lyukka, I leave the rest to you...
+92	General Lykke, I leave the rest to you...
 93	Prince Marth, we found someone unexpected held captive in a room of the fortress.
 94	Huh? ...Isn't that Linde! Why are you in a place like this?
 95	Lord Marth, do you know her?

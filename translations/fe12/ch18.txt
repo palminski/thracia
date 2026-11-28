@@ -35,11 +35,11 @@
 35	Pales, our destination, is now right in front of us. By passing through the central mountains, we've kept needless conflict to a minimum.
 36	We will defeat Gharnef and rescue Lady Elice and the other abducted sisters.
 37	And then, we must do something about Hardin, who is under the Dark Orb's control.
-38	Wolf, Zagaro, Birak. Is this really all right...? Should we really be fighting a battle like this?
-39	Roche! Are you still going on about that?
+38	Wolf, Sedgar, Vyland. Is this really all right...? Should we really be fighting a battle like this?
+39	Roshea! Are you still going on about that?
 40	Look, the Altean army's formation is stretched thin along this narrow mountain road.
 41	Now is our only chance to crush them.
-42	That's right, Roche, we swore we'd die for Lord Hardin's sake if it came to that, didn't we?
+42	That's right, Roshea, we swore we'd die for Lord Hardin's sake if it came to that, didn't we?
 43	It was Lord Hardin who freed us, the people of the grasslands, from slavery.
 44	If we don't strike the Altean army now, we won't be able to defend Pales.
 45	Are you saying it's fine for Lord Hardin to be struck down by them?
@@ -48,8 +48,8 @@
 48	I still can't believe it. I can't imagine Prince Marth harboring an ambition like that.
 49	Then are you saying Lord Hardin is lying!?
 50	Do you really think he would resort to such dirty tricks!?
-51	That's enough, Roche!! I misjudged you. If you want to betray us, suit yourself.
-52	Zagaro, Birak, let's go. If we dawdle, they'll pass right by us.
+51	That's enough, Roshea!! I misjudged you. If you want to betray us, suit yourself.
+52	Sedgar, Vyland, let's go. If we dawdle, they'll pass right by us.
 53	Ah, wait! I can't betray you all. Fine... I'm coming too.
 54	Hardin's trusted Knights of Aurelis! Must we really fight them...?
 55	Prince, please wait. A message has just come in from an envoy of the King of Aurelis.
@@ -78,7 +78,7 @@
 78	Lord Hardin...
 79	As long as we stand here, we won't let you reach Pales. Go home, if you don't want to die!
 80	Lord Hardin...
-81	I'm Roche, of the Aurelis cavalry. I don't want to fight, but I can't betray my comrades. Forgive me...
+81	I'm Roshea, of the Aurelis cavalry. I don't want to fight, but I can't betray my comrades. Forgive me...
 82	Lord Hardin...
 83	Kris, it seems we've made it over the pass. Pales should be close now.
 84	It's thanks to you. I'm always being helped by you.

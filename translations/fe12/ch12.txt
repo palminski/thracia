@@ -96,7 +96,7 @@
 96	I-I'm sorry...
 97	Forgive the sudden intrusion. I believe you are Prince Marth.
 98	And you are...?
-99	We are Belf, Roberto, and Raiden. We have come in haste, hoping to be allowed to join your ranks.
+99	We are Belf, Roberto, and Reiden. We have come in haste, hoping to be allowed to join your ranks.
 100	We are former Sable Knights of Grust. But for reasons of our own, we have left our homeland.
 101	We have cast aside our rank as knights, and now live day to day protecting the powerless people.
 102	Former Sable Knights of Grust...

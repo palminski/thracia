@@ -137,7 +137,7 @@
 137	I think I'll head back to Grust and work hard for my homeland.
 138	Hey, Marisha, what do you say, want to come along?
 139	Too bad for you. I'm going to go find my prince!
-140	Well then, let's go. Roberto, Raiden.
+140	Well then, let's go. Roberto, Reiden.
 141	Right. From here on too, we'll be knights who protect the weak.
 142	That's what we must do, in Lord Camus's place.
 143	Palla, Catria, Est. The battle is over. You've all done so well, all this time.
@@ -164,7 +164,7 @@
 164	Well, well. Looks like we're just in the way here.
 165	Sir Horace, where are you off to?
 166	I want to tell the people. That peace has come.
-167	Mishelan, I will not return as a general of Archanea.
+167	Macellan, I will not return as a general of Archanea.
 168	Right. Then let us aim to rebuild Archanea from among the common people.
 169	I will accompany you as well. For the sake of Archanea's people...
 170	It's finally over. Now we can help that child. I'm glad, Caesar.
@@ -184,7 +184,7 @@
 184	......It's over.
 185	Yeah. Now, everything...
 186	Lord Hardin, was this truly the right outcome...?
-187	No good, Roche. You can't go around hanging your head.
+187	No good, Roshea. You can't go around hanging your head.
 188	That's right. We have to keep fighting from here on too. To clear Lord Hardin's name.
 189	Now, a world without need for fighting will come. Merric, Arlen, I'm glad you both made it through safely.
 190	Teacher! The words you spoke... I feel like I understand them now. I need to apologize to Merric...
