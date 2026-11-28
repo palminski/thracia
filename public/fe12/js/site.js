@@ -15,6 +15,11 @@ function setupToggle(selector, cls, storageKey) {
 }
 setupToggle(".furi-toggle", "furi", "furigana");
 setupToggle(".en-toggle", "eng", "english");
+// FE12 only: Kris is a player-named, player-gendered avatar, and a chunk of
+// the script carries two voicings of the same line (a ".turn.branch-m" /
+// ".turn.branch-f" pair - see render_scene() in tools/build_fe12.py). This
+// toggle just picks which one CSS shows; no re-render needed.
+setupToggle(".kris-toggle", "kris-f", "krisFemale");
 
 // Keep --header-h in sync with the real header height, so the sidebar and
 // translation panel (which both start right below it) never have to guess

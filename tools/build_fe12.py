@@ -225,18 +225,37 @@ FEMALE_PROTAG = {"主人公", "クリス"}
 
 
 def render_scene(scene, portraits):
+    """Most "if the protagonist is female" cond notes in this script mark a
+    single swapped-out line: Kris's own (implicitly male) line, then the
+    note, then Kris's female-voiced version of that same line - both shown
+    one after another since the wiki transcribes every branch for
+    completeness, not just the one the reader's save file would hit. We tag
+    that pair with "branch-m"/"branch-f" turn classes so the client-side
+    gender toggle (see js/site.js) can show only one, instead of both lines
+    appearing permanently stacked.
+
+    Deliberately narrow in scope: only the two-sided Kris-voice swap is
+    tagged. A handful of messier spots elsewhere in the script (an NPC's
+    *own* reaction line also changing shape across the branch, or a
+    hairstyle-vanity joke with 3 variants that never actually involve Kris
+    as a speaker) are left exactly as before - both/all variants always
+    visible - rather than risk mis-pairing lines that don't line up 1:1.
+    """
     out, i, items = [], 0, scene["items"]
     sides, last_side = {}, "r"
-    female_branch = False   # set/cleared by "if the protagonist is female/male" cond notes
+    branch = None   # None | "f" - applies only to the very next turn, then consumed
     while i < len(items):
         it = items[i]
         if it["t"] == "note":
             fn = {"cond": en.cond}.get(it["kind"], en.direction)
             if it["kind"] == "cond":
                 if "女性" in it["text"]:
-                    female_branch = True
+                    prev = items[i - 1] if i > 0 else None
+                    if prev and prev["t"] == "box" and prev["speaker"] in FEMALE_PROTAG and out:
+                        out[-1] = out[-1].replace('<div class="turn ', '<div class="turn branch-m ', 1)
+                    branch = "f"
                 elif "男性" in it["text"]:
-                    female_branch = False
+                    branch = None
             out.append(f'<p class="note note-{it["kind"]}">{esc(tr(fn, it["text"]))}</p>')
             i += 1
             continue
@@ -255,14 +274,17 @@ def render_scene(scene, portraits):
             # the player-gendered avatar: show the female sprite for any
             # dialogue inside a "protagonist is female" branch (see the
             # cond-note handling above), the male one otherwise.
-            key = portrait_key(sp) + ("_f" if female_branch and sp in FEMALE_PROTAG else "")
+            is_female_turn = branch == "f" and sp in FEMALE_PROTAG
+            key = portrait_key(sp) + ("_f" if is_female_turn else "")
             portraits[key] = portraits.get(key, 0) + 1
+            branch_cls = " branch-f" if is_female_turn else ""
             out.append(
-                f'<div class="turn {side}" data-speaker="{esc(sp)}">'
+                f'<div class="turn {side}{branch_cls}" data-speaker="{esc(sp)}">'
                 f'<figure class="who"><img src="{esc(portrait_src(key))}" data-portrait="{esc(key)}" alt="" '
                 f'width="96" height="128" decoding="async">'
                 f'<figcaption lang="ja">{esc(sp)}</figcaption></figure>'
                 f'<div class="bubbles" lang="ja">{boxes}</div></div>')
+        branch = None   # one-shot: consumed (or discarded) by this turn either way, narration included
         i = j
     return "\n".join(out)
 
@@ -277,6 +299,7 @@ PAGE = """<!DOCTYPE HTML>
 <script>try {{
   if (localStorage.getItem("furigana") === "1") document.documentElement.classList.add("furi");
   if (localStorage.getItem("english") === "1") document.documentElement.classList.add("eng");
+  if (localStorage.getItem("krisFemale") === "1") document.documentElement.classList.add("kris-f");
 }} catch (e) {{}}</script>
 </head>
 <body>
@@ -308,7 +331,10 @@ TOGGLES = ('<button type="button" class="furi-toggle" aria-pressed="false" '
            'title="Show readings above kanji"><span class="knob"></span>Furigana</button>'
            '<button type="button" class="en-toggle" aria-pressed="false" '
            'title="Show the English translation instead of the Japanese text">'
-           '<span class="knob"></span>English</button>')
+           '<span class="knob"></span>English</button>'
+           '<button type="button" class="kris-toggle" aria-pressed="false" '
+           'title="Kris is a player-named, player-gendered avatar - switch which voice lines show">'
+           '<span class="knob"></span>Female Kris</button>')
 
 
 def nav(idx, pages):

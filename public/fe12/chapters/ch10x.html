@@ -8,6 +8,7 @@
 <script>try {
   if (localStorage.getItem("furigana") === "1") document.documentElement.classList.add("furi");
   if (localStorage.getItem("english") === "1") document.documentElement.classList.add("eng");
+  if (localStorage.getItem("krisFemale") === "1") document.documentElement.classList.add("kris-f");
 } catch (e) {}</script>
 </head>
 <body>
@@ -15,7 +16,7 @@
 <div class="bar">
 <a class="all-games" href="../../index.html">← All games</a>
 <a class="title-group" href="../index.html"><span class="site-title">Fire Emblem</span><span class="title-sep">-</span>New Mystery of the Emblem<span class="orig" lang="ja">新・紋章の謎</span></a>
-<nav class="tools"><button type="button" class="furi-toggle" aria-pressed="false" title="Show readings above kanji"><span class="knob"></span>Furigana</button><button type="button" class="en-toggle" aria-pressed="false" title="Show the English translation instead of the Japanese text"><span class="knob"></span>English</button></nav>
+<nav class="tools"><button type="button" class="furi-toggle" aria-pressed="false" title="Show readings above kanji"><span class="knob"></span>Furigana</button><button type="button" class="en-toggle" aria-pressed="false" title="Show the English translation instead of the Japanese text"><span class="knob"></span>English</button><button type="button" class="kris-toggle" aria-pressed="false" title="Kris is a player-named, player-gendered avatar - switch which voice lines show"><span class="knob"></span>Female Kris</button></nav>
 </div>
 </header>
 <div class="layout">

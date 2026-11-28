@@ -130,11 +130,28 @@ header.site .bar { align-items: start; min-height: 110px; }
   .all-games, nav.tools { margin-top: 10px; }
   .all-games { font-size: 0.75rem; letter-spacing: 0.02em; }
   nav.tools { flex-direction: column; align-items: flex-end; gap: 6px; }
-  .furi-toggle, .en-toggle { font-size: 0.68rem; padding: 3px 9px 3px 5px; gap: 6px; }
-  .furi-toggle .knob, .en-toggle .knob { width: 22px; height: 12px; }
-  .furi-toggle .knob::after, .en-toggle .knob::after { width: 8px; height: 8px; }
-  .furi .furi-toggle .knob::after, .eng .en-toggle .knob::after { transform: translateX(10px); }
+  .furi-toggle, .en-toggle, .kris-toggle { font-size: 0.68rem; padding: 3px 9px 3px 5px; gap: 6px; }
+  .furi-toggle .knob, .en-toggle .knob, .kris-toggle .knob { width: 22px; height: 12px; }
+  .furi-toggle .knob::after, .en-toggle .knob::after, .kris-toggle .knob::after { width: 8px; height: 8px; }
+  .furi .furi-toggle .knob::after, .eng .en-toggle .knob::after, .kris-f .kris-toggle .knob::after { transform: translateX(10px); }
 }
+
+/* Player-named protagonist (Kris): the script often carries both of his
+   voicings for a line back to back (see render_scene() in
+   tools/build_fe12.py, and the .kris-toggle wiring in js/site.js) - default
+   to the male line, flip to the female one when the toggle is on. Scoped
+   to this game only; Thracia/FE4/FE6's protagonists aren't player-gendered. */
+.turn.branch-f { display: none; }
+html.kris-f .turn.branch-f { display: flex; }
+html.kris-f .turn.branch-m { display: none; }
+/* same knob/pressed-state look as .furi-toggle/.en-toggle (defined in base.css) */
+.kris-toggle { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px 5px 7px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--muted); font-size: 0.78rem; cursor: pointer; }
+.kris-toggle:hover, .kris-toggle:focus-visible { border-color: var(--gold); }
+.kris-f .kris-toggle { color: var(--gold); border-color: var(--gold); }
+.kris-toggle .knob { width: 26px; height: 14px; border-radius: 7px; background: var(--line); position: relative; transition: background 0.15s; }
+.kris-toggle .knob::after { content: ""; position: absolute; top: 2px; left: 2px; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); transition: transform 0.15s, background 0.15s; }
+.kris-f .kris-toggle .knob { background: var(--knob-on); }
+.kris-f .kris-toggle .knob::after { transform: translateX(12px); background: var(--gold); }
 
 /* random character art in the bottom-left corner (js/art.js, images from
    img/art/) - same as the other games, empty img/art/ for now so it just

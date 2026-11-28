@@ -8,6 +8,7 @@
 <script>try {
   if (localStorage.getItem("furigana") === "1") document.documentElement.classList.add("furi");
   if (localStorage.getItem("english") === "1") document.documentElement.classList.add("eng");
+  if (localStorage.getItem("krisFemale") === "1") document.documentElement.classList.add("kris-f");
 } catch (e) {}</script>
 </head>
 <body>
@@ -15,7 +16,7 @@
 <div class="bar">
 <a class="all-games" href="../../index.html">← All games</a>
 <a class="title-group" href="../index.html"><span class="site-title">Fire Emblem</span><span class="title-sep">-</span>New Mystery of the Emblem<span class="orig" lang="ja">新・紋章の謎</span></a>
-<nav class="tools"><button type="button" class="furi-toggle" aria-pressed="false" title="Show readings above kanji"><span class="knob"></span>Furigana</button><button type="button" class="en-toggle" aria-pressed="false" title="Show the English translation instead of the Japanese text"><span class="knob"></span>English</button></nav>
+<nav class="tools"><button type="button" class="furi-toggle" aria-pressed="false" title="Show readings above kanji"><span class="knob"></span>Furigana</button><button type="button" class="en-toggle" aria-pressed="false" title="Show the English translation instead of the Japanese text"><span class="knob"></span>English</button><button type="button" class="kris-toggle" aria-pressed="false" title="Kris is a player-named, player-gendered avatar - switch which voice lines show"><span class="knob"></span>Female Kris</button></nav>
 </div>
 </header>
 <div class="layout">
@@ -76,9 +77,9 @@
 <div class="turn r" data-speaker="主人公"><figure class="who"><img src="../img/portraits/主人公.png" data-portrait="主人公" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">主人公</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="16" tabindex="0"><span class="jp"><span class="ln">それから、百まで生きると。</span></span><span class="box-en" lang="en">And then, that I&#x27;d live to be a hundred.</span></p></div></div>
 <div class="turn l" data-speaker="マルス"><figure class="who"><img src="../img/portraits/マルス.png" data-portrait="マルス" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">マルス</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="17" tabindex="0"><span class="jp"><span class="ln">百まで…それはすごい、長生きだね。</span></span><span class="box-en" lang="en">A hundred... that&#x27;s amazing, quite the long life.</span></p>
 <p class="box" data-n="18" tabindex="0"><span class="jp"><span class="ln">あ、そうか。そのおばあさんの占いが正しいなら…</span></span><span class="box-en" lang="en">Ah, I see. If that old woman&#x27;s fortune-telling is correct, then...</span></p></div></div>
-<div class="turn r" data-speaker="主人公"><figure class="who"><img src="../img/portraits/主人公.png" data-portrait="主人公" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">主人公</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="19" tabindex="0"><span class="jp"><span class="ln">はい、ここで負けるはずがないです。おれはまだ百歳になってないですから。ご安心ください、マルス様。</span></span><span class="box-en" lang="en">Yes, there&#x27;s no way I could lose here. I haven&#x27;t turned a hundred yet, after all. Please don&#x27;t worry, Lord Marth.</span></p></div></div>
+<div class="turn branch-m r" data-speaker="主人公"><figure class="who"><img src="../img/portraits/主人公.png" data-portrait="主人公" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">主人公</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="19" tabindex="0"><span class="jp"><span class="ln">はい、ここで負けるはずがないです。おれはまだ百歳になってないですから。ご安心ください、マルス様。</span></span><span class="box-en" lang="en">Yes, there&#x27;s no way I could lose here. I haven&#x27;t turned a hundred yet, after all. Please don&#x27;t worry, Lord Marth.</span></p></div></div>
 <p class="note note-cond">If the protagonist is female</p>
-<div class="turn l" data-speaker="主人公"><figure class="who"><img src="../img/portraits/主人公_f.png" data-portrait="主人公_f" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">主人公</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="20" tabindex="0"><span class="jp"><span class="ln">はい、ここで負けるはずがないです。私はまだ百歳になってないですから。安心してください、マルス様。</span></span><span class="box-en" lang="en">Yes, there&#x27;s no way I could lose here. I haven&#x27;t turned a hundred yet, after all. Please don&#x27;t worry, Lord Marth.</span></p></div></div>
+<div class="turn l branch-f" data-speaker="主人公"><figure class="who"><img src="../img/portraits/主人公_f.png" data-portrait="主人公_f" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">主人公</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="20" tabindex="0"><span class="jp"><span class="ln">はい、ここで負けるはずがないです。私はまだ百歳になってないですから。安心してください、マルス様。</span></span><span class="box-en" lang="en">Yes, there&#x27;s no way I could lose here. I haven&#x27;t turned a hundred yet, after all. Please don&#x27;t worry, Lord Marth.</span></p></div></div>
 <div class="turn r" data-speaker="マルス"><figure class="who"><img src="../img/portraits/マルス.png" data-portrait="マルス" alt="" width="96" height="128" decoding="async"><figcaption lang="ja">マルス</figcaption></figure><div class="bubbles" lang="ja"><p class="box" data-n="21" tabindex="0"><span class="jp"><span class="ln">はは、そうだね。気が楽になったよ。</span></span><span class="box-en" lang="en">Haha, that&#x27;s true. That puts me at ease.</span></p>
 <p class="box" data-n="22" tabindex="0"><span class="jp"><span class="ln">気づかってくれてありがとう、クリス。</span></span><span class="box-en" lang="en">Thank you for looking out for me, Chris.</span></p></div></div>
 </section>
