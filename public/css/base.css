@@ -127,6 +127,7 @@ h1 .num { display: block; color: var(--gold); font-size: 0.6em; letter-spacing: 
 .side-nav a { display: block; padding: 6px 2px; text-decoration: none; color: var(--muted); font-size: 0.88rem; }
 .side-nav a:hover, .side-nav a:focus-visible { color: var(--gold); }
 .side-nav li.current a { color: var(--gold); font-weight: 700; }
+.side-nav li.hidden-wip { display: none; }   /* see the matching note by .grammar-sub below */
 .side-extra {
   display: block; margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line);
   text-decoration: none; color: var(--text); font-size: 0.88rem; letter-spacing: 0.03em;
@@ -306,6 +307,11 @@ body.modal-open { overflow: hidden; }
 .gloss-list dd.none { color: var(--muted); font-style: italic; }
 .gloss-list.grammar .gw { font-size: 0.98rem; color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold); }
 .gloss-auto { margin: 14px 0 0; color: var(--muted); font-size: 0.75rem; font-style: italic; }
+
+/* Grammar notes are hidden site-wide for now (half-baked, revisiting later) -
+   data and the "Grammar" sidebar link stay intact, just not shown. Remove
+   this rule (and the matching one under .side-nav below) to bring it back. */
+.grammar-sub, .gloss-list.grammar { display: none; }
 
 .gloss-who { display: flex; align-items: center; gap: 12px; margin: 2px 0 12px; color: var(--gold); font-size: 0.95rem; }
 .gloss-who img { width: 48px; height: 64px; object-fit: cover; image-rendering: pixelated; border: 2px solid var(--paper-edge); border-radius: 3px; background: var(--portrait-bg); }

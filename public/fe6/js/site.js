@@ -136,7 +136,7 @@ document.querySelectorAll("details[data-acc]").forEach(function (d) {
       body.appendChild(list);
     }
     if (notes && notes[1].length) {
-      body.appendChild(el("h3", "gloss-sub", "Grammar"));
+      body.appendChild(el("h3", "gloss-sub grammar-sub", "Grammar"));
       var gl = el("dl", "gloss-list grammar");
       notes[1].forEach(function (id) {
         var g = study.g[id];

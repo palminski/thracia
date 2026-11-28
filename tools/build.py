@@ -91,7 +91,7 @@ def sidebar(current_href, at_root):
     root_prefix = "" if at_root else "../"
     chapters = [(f"{chapter_prefix}{s}.html", _chapter_label(s)) for s in CHAPTER_SLUGS]
     bonus = [(f"{chapter_prefix}{s}.html", _chapter_label(s)) for s in BONUS_SLUGS]
-    bonus += [(f"{root_prefix}grammar.html", "Grammar"), (f"{root_prefix}vocab.html", "Vocabulary")]
+    bonus += [(f"{root_prefix}grammar.html", "Grammar", "hidden-wip"), (f"{root_prefix}vocab.html", "Vocabulary")]
     return render_sidebar(chapters, current_href, bonus=bonus)
 
 
