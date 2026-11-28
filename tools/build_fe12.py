@@ -243,7 +243,12 @@ def render_scene(scene, portraits):
     """
     out, i, items = [], 0, scene["items"]
     sides, last_side = {}, "r"
-    branch = None   # None | "f" - applies only to the very next turn, then consumed
+    branch = None       # None | "f" - applies only to the very next turn, then consumed
+    protag_side = None  # side used by the most recent Kris turn
+    force_side = None   # one-shot: the paired female turn must land on the same
+                         # side as the male turn it replaces, not whatever side
+                         # the normal same-speaker-twice-in-a-row alternation
+                         # would otherwise pick (which would flip it)
     while i < len(items):
         it = items[i]
         if it["t"] == "note":
@@ -253,6 +258,7 @@ def render_scene(scene, portraits):
                     prev = items[i - 1] if i > 0 else None
                     if prev and prev["t"] == "box" and prev["speaker"] in FEMALE_PROTAG and out:
                         out[-1] = out[-1].replace('<div class="turn ', '<div class="turn branch-m ', 1)
+                        force_side = protag_side
                     branch = "f"
                 elif "男性" in it["text"]:
                     branch = None
@@ -267,13 +273,21 @@ def render_scene(scene, portraits):
         if sp is None:
             out.append(f'<div class="turn narration" lang="ja"><div class="bubbles">{boxes}</div></div>')
         else:
-            side = sides.get(sp)
-            if side is None or side == last_side:
-                side = "l" if last_side == "r" else "r"
+            if force_side is not None and sp in FEMALE_PROTAG:
+                side = force_side
+            else:
+                side = sides.get(sp)
+                if side is None or side == last_side:
+                    side = "l" if last_side == "r" else "r"
             sides[sp] = last_side = side
+            if sp in FEMALE_PROTAG:
+                protag_side = side
             # the player-gendered avatar: show the female sprite for any
             # dialogue inside a "protagonist is female" branch (see the
-            # cond-note handling above), the male one otherwise.
+            # cond-note handling above), the male one otherwise. js/site.js
+            # additionally re-points *every* Kris portrait (branch or not)
+            # to match the gender toggle at runtime - this build-time choice
+            # only matters as the no-JS/initial-paint default.
             is_female_turn = branch == "f" and sp in FEMALE_PROTAG
             key = portrait_key(sp) + ("_f" if is_female_turn else "")
             portraits[key] = portraits.get(key, 0) + 1
@@ -284,7 +298,8 @@ def render_scene(scene, portraits):
                 f'width="96" height="128" decoding="async">'
                 f'<figcaption lang="ja">{esc(sp)}</figcaption></figure>'
                 f'<div class="bubbles" lang="ja">{boxes}</div></div>')
-        branch = None   # one-shot: consumed (or discarded) by this turn either way, narration included
+        branch = None        # one-shot: consumed (or discarded) by this turn either way, narration included
+        force_side = None
         i = j
     return "\n".join(out)
 

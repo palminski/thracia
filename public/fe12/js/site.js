@@ -20,6 +20,28 @@ setupToggle(".en-toggle", "eng", "english");
 // ".turn.branch-f" pair - see render_scene() in tools/build_fe12.py). This
 // toggle just picks which one CSS shows; no re-render needed.
 setupToggle(".kris-toggle", "kris-f", "krisFemale");
+// Most of Kris's lines are gender-neutral text with no branch pair at all
+// (the swap above only covers the ~90 spots where the wording itself
+// differs), but the portrait should still follow the toggle everywhere Kris
+// appears, not just inside a recognized branch. Re-point every Kris
+// <img data-portrait> on the page to match, on load and on every toggle.
+(function () {
+  var KRIS = ["主人公", "クリス"];
+  function syncKrisPortraits() {
+    var female = document.documentElement.classList.contains("kris-f");
+    document.querySelectorAll("img[data-portrait]").forEach(function (img) {
+      var base = img.dataset.portrait.replace(/_f$/, "");
+      if (KRIS.indexOf(base) === -1) return;
+      var want = female ? base + "_f" : base;
+      if (img.dataset.portrait === want) return;
+      img.dataset.portrait = want;
+      img.src = "../img/portraits/" + want + ".png";
+    });
+  }
+  var btn = document.querySelector(".kris-toggle");
+  if (btn) btn.addEventListener("click", syncKrisPortraits);
+  syncKrisPortraits();
+})();
 
 // Keep --header-h in sync with the real header height, so the sidebar and
 // translation panel (which both start right below it) never have to guess
