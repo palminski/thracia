@@ -72,63 +72,63 @@
 72	Hmph, Raydrik, do you take me lightly!?
 73	Armored corps! Sortie at once!
 74	Let us teach them just how fearsome our corps is!!
-75	What, Hannibal has come out? This is bad...
-76	It can't be helped. Pull back. All troops, retreat to Munster!
-77	Lord Leif!! You were safe!
-78	Finn. I made you worry.
-79	No, knowing you, Lord Leif, I believed you would surely be safe, but to think I would see you again so soon...
-80	This is all thanks to the Magi Squad.
-81	The Magi Squad? ...They are called the Magi Squad?
-82	There seem to be knights and mercenaries among them. Who on earth are they?
-83	They are Munster's rebel army. They said they would help me until the day the city is liberated.
-84	That is good news indeed. By the way, Lord Leif, I don't see Eyvel...
-85	Eyvel is in Munster... She was turned to stone by a priest of Loptr.
-86	There's nothing we can do right now...
-87	!... How could such a thing... Lord Leif... forgive me...
-88	There's nothing for you to apologize for, Finn. Besides, Eyvel... I will get her back, I swear!
-89	Listen, Finn. We will get Eyvel back with our own hands!
-90	So don't die, Finn! Until the day we return to Munster, you absolutely must not die!
-91	Yes, sir. I swear on this Brave Lance, I will never again leave your side, Lord Leif!!
-92	Mm... By the way, Finn, what happened to everyone else?
-93	They are being held in Meath Castle.
-94	I considered a rescue, but I thought I should see you first, Prince, and left things as they were.
-95	I see. So either way, we're meant to go to Meath...
-96	Finn, let's join up with everyone in Meath, and after that go to Tahra!
-97	That city must be nostalgic for you too, Finn.
-98	Yes, Lord Leif!
-99	Father!?
-100	Nanna... I'm glad you're safe. Are you all right? You're not hurt anywhere?
-101	Yes. Eyvel protected me...
-102	I see... Good.
-103	If something were to happen to you, what could I ever say to apologize to her...
-104	Father...
-105	Hm? What is it? Is something wrong?
-106	No... I'm sorry. It's nothing...
-107	Heh... What a strange girl. Anyway, fall back to the rear.
-108	We need your support with staves, but it is still too early for you to fight.
-109	Yes, Father...
-110	Oh, you're...
-111	The sister... It's been a while.
-112	Why are you doing something like this? You're not a bad person...
-113	This is my job. It has nothing to do with you, Sister. Now, step aside.
-114	No. I won't move.
-115	...Are you saying you'd throw away your life for that boy, Sister?
-116	Yes. If you wish it!
-117	......
-118	Prince Leif is irreplaceable to Thracia.
-119	If my life can be exchanged for his, I'll gladly give it.
-120	Hmph... What a foolish thing for a woman to say... Fine... do as you like.
-121	What!? Then you'll help the prince?
-122	Yeah... It's started to seem kind of stupid.
-123	But Sister, let me tell you one thing.
-124	Don't speak lightly of death in front of me. I can't stand people who rush to their deaths!
-125	I'm sorry... I'll be careful.
-126	Sister, may I ask you one thing? What is your wish?
-127	What would it take for you to laugh brightly?
-128	My wish is for all people to be happy. If everyone smiles, I can smile too.
-129	I see... I was a fool to ask.
-130	Well, fine. I'm Shiva of Savan. Your name?
-131	Safy. Safy of Tahra.
+75	Lord Leif!! You were safe!
+76	Finn. I made you worry.
+77	No, knowing you, Lord Leif, I believed you would surely be safe, but to think I would see you again so soon...
+78	This is all thanks to the Magi Squad.
+79	The Magi Squad? ...They are called the Magi Squad?
+80	There seem to be knights and mercenaries among them. Who on earth are they?
+81	They are Munster's rebel army. They said they would help me until the day the city is liberated.
+82	That is good news indeed. By the way, Lord Leif, I don't see Eyvel...
+83	Eyvel is in Munster... She was turned to stone by a priest of Loptr.
+84	There's nothing we can do right now...
+85	!... How could such a thing... Lord Leif... forgive me...
+86	There's nothing for you to apologize for, Finn. Besides, Eyvel... I will get her back, I swear!
+87	Listen, Finn. We will get Eyvel back with our own hands!
+88	So don't die, Finn! Until the day we return to Munster, you absolutely must not die!
+89	Yes, sir. I swear on this Brave Lance, I will never again leave your side, Lord Leif!!
+90	Mm... By the way, Finn, what happened to everyone else?
+91	They are being held in Meath Castle.
+92	I considered a rescue, but I thought I should see you first, Prince, and left things as they were.
+93	I see. So either way, we're meant to go to Meath...
+94	Finn, let's join up with everyone in Meath, and after that go to Tahra!
+95	That city must be nostalgic for you too, Finn.
+96	Yes, Lord Leif!
+97	Father!?
+98	Nanna... I'm glad you're safe. Are you all right? You're not hurt anywhere?
+99	Yes. Eyvel protected me...
+100	I see... Good.
+101	If something were to happen to you, what could I ever say to apologize to her...
+102	Father...
+103	Hm? What is it? Is something wrong?
+104	No... I'm sorry. It's nothing...
+105	Heh... What a strange girl. Anyway, fall back to the rear.
+106	We need your support with staves, but it is still too early for you to fight.
+107	Yes, Father...
+108	Oh, you're...
+109	The sister... It's been a while.
+110	Why are you doing something like this? You're not a bad person...
+111	This is my job. It has nothing to do with you, Sister. Now, step aside.
+112	No. I won't move.
+113	...Are you saying you'd throw away your life for that boy, Sister?
+114	Yes. If you wish it!
+115	......
+116	Prince Leif is irreplaceable to Thracia.
+117	If my life can be exchanged for his, I'll gladly give it.
+118	Hmph... What a foolish thing for a woman to say... Fine... do as you like.
+119	What!? Then you'll help the prince?
+120	Yeah... It's started to seem kind of stupid.
+121	But Sister, let me tell you one thing.
+122	Don't speak lightly of death in front of me. I can't stand people who rush to their deaths!
+123	I'm sorry... I'll be careful.
+124	Sister, may I ask you one thing? What is your wish?
+125	What would it take for you to laugh brightly?
+126	My wish is for all people to be happy. If everyone smiles, I can smile too.
+127	I see... I was a fool to ask.
+128	Well, fine. I'm Shiva of Savan. Your name?
+129	Safy. Safy of Tahra.
+130	What, Hannibal has come out? This is bad...
+131	It can't be helped. Pull back. All troops, retreat to Munster!
 132	I hear you're going to Tahra? Then take this antidote with you.
 133	When you've been poisoned, rub this medicine on the wound and the poison's gone in an instant.
 134	Rumor has it that among the thieves who hold sway in the west, there are some who use poisoned weapons.
