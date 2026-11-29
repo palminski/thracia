@@ -98,8 +98,8 @@ file name	times used
 オーシンの親父さん.png	5
 ロナン.png	5
 ザイル.png	5
-アイゼナウ.png	5
 赤ウォルフ.png	5
+アイゼナウ.png	5
 リスト.png	5
 セリス.png	5
 ザオム.png	5

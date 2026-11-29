@@ -26,48 +26,48 @@
 26	I have many friends there too. August! I want to save Tahra!
 27	...Understood. Let us discuss that matter again later.
 28	For now, please think only of escaping!
-29	The rebels are mainly infantry, so they cannot get very far.
-30	Eisenau, lead the cavalry and annihilate them in one stroke.
-31	Dispose of every one of them before they get near Meath Castle.
-32	Yes. ...However, Thracia is our ally.
-33	Will the rebels really flee into Meath Castle?
-34	...The Empire and Thracia may be allied, but they are by no means on good terms.
-35	If anything, one might say they are on bad terms.
-36	If there is anyone among that lot with even a little foresight,
-37	he will surely think to make use of this situation.
-38	I see.
-39	If I am worrying over nothing, so much the better. In any case, hurry.
-40	However, Hannibal's armored corps is stationed at Meath Castle.
-41	Whatever you do, you must not fight them. Understood!?
-42	Yes, sir!
-43	It's noisy. What's going on...
-44	Seems there was a commotion in Munster.
-45	Word is the ringleader is some youngster called Leif, a survivor of the Leonster royal family.
-46	Kill him or capture him, and there's a fat bounty... A tasty bit of prey for the first time in a while.
-47	Hmm...
-48	Welcome back, General Hannibal.
-49	It seems there are people held in the cells. Did something happen while I was away?
-50	Sir. There were suspicious persons in our territory, so we apprehended them.
-51	Most likely bandits who came from around the eastern frontier...
-52	Hmm... What do they themselves say?
-53	They say foolish things like "we're just villagers,"
-54	but judging from their brazenness, they must be considerable villains.
-55	However... there was one who appeared to be a knight, and we let that man get away.
-56	We currently have men split up searching for him.
-57	Mm, understood. I will hear what they have to say later.
-58	More to the point, things seem noisy around Munster.
-59	That Raydrik may be plotting something. Do not relax your vigilance!
-60	Sir, understood!
-61	I wonder if Lord Leif is safe... I must hurry and go to him...
-62	I must be going now. Sister, please go back to the town.
-63	Sir Finn, am I a burden after all?
-64	No, not at all. Your help is reassuring, but I am not confident I can protect you, Sister.
-65	When I left Tahra, I swore to Heim, the god of war,
-66	that for the sake of the hero who will protect Tahra, I would not shrink even from being called to God.
-67	Sir Finn, there is no need to concern yourself over me. If I can be of use, please take me with you.
-68	Very well. If you go so far as to say that, Sister...
-69	Then let us go. We must find the prince before the sun sets.
-70	I wonder if Lord Leif is safe...
+29	It's noisy. What's going on...
+30	Seems there was a commotion in Munster.
+31	Word is the ringleader is some youngster called Leif, a survivor of the Leonster royal family.
+32	Kill him or capture him, and there's a fat bounty... A tasty bit of prey for the first time in a while.
+33	Hmm...
+34	Welcome back, General Hannibal.
+35	It seems there are people held in the cells. Did something happen while I was away?
+36	Sir. There were suspicious persons in our territory, so we apprehended them.
+37	Most likely bandits who came from around the eastern frontier...
+38	Hmm... What do they themselves say?
+39	They say foolish things like "we're just villagers,"
+40	but judging from their brazenness, they must be considerable villains.
+41	However... there was one who appeared to be a knight, and we let that man get away.
+42	We currently have men split up searching for him.
+43	Mm, understood. I will hear what they have to say later.
+44	More to the point, things seem noisy around Munster.
+45	That Raydrik may be plotting something. Do not relax your vigilance!
+46	Sir, understood!
+47	I wonder if Lord Leif is safe... I must hurry and go to him...
+48	I must be going now. Sister, please go back to the town.
+49	Sir Finn, am I a burden after all?
+50	No, not at all. Your help is reassuring, but I am not confident I can protect you, Sister.
+51	When I left Tahra, I swore to Heim, the god of war,
+52	that for the sake of the hero who will protect Tahra, I would not shrink even from being called to God.
+53	Sir Finn, there is no need to concern yourself over me. If I can be of use, please take me with you.
+54	Very well. If you go so far as to say that, Sister...
+55	Then let us go. We must find the prince before the sun sets.
+56	I wonder if Lord Leif is safe...
+57	The rebels are mainly infantry, so they cannot get very far.
+58	Eisenau, lead the cavalry and annihilate them in one stroke.
+59	Dispose of every one of them before they get near Meath Castle.
+60	Yes. ...However, Thracia is our ally.
+61	Will the rebels really flee into Meath Castle?
+62	...The Empire and Thracia may be allied, but they are by no means on good terms.
+63	If anything, one might say they are on bad terms.
+64	If there is anyone among that lot with even a little foresight,
+65	he will surely think to make use of this situation.
+66	I see.
+67	If I am worrying over nothing, so much the better. In any case, hurry.
+68	However, Hannibal's armored corps is stationed at Meath Castle.
+69	Whatever you do, you must not fight them. Understood!?
+70	Yes, sir!
 71	What, the Munster army is closing in on this castle?
 72	Hmph, Raydrik, do you take me lightly!?
 73	Armored corps! Sortie at once!
