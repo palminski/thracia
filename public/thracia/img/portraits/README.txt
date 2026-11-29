@@ -61,9 +61,9 @@ file name	times used
 イシュタル.png	15
 コノモール.png	15
 ゼーベイア.png	15
+ハンニバル.png	14
 アリオーン.png	14
 店の親父.png	14
-ハンニバル.png	13
 ルーメイ.png	12
 ラルゴ.png	12
 ドボルザーク.png	12
