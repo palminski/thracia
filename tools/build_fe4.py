@@ -215,6 +215,14 @@ PAGE = """<!DOCTYPE HTML>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} | Genealogy of the Holy War Script</title>
 <link rel="stylesheet" href="{rel}css/style.css">
+<link rel="icon" type="image/png" href="{rel}../img/favicon.ico">
+<link rel="manifest" href="{rel}../manifest.webmanifest">
+<link rel="apple-touch-icon" href="{rel}../img/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Njörun">
+<meta name="theme-color" content="#050302">
 <script>try {{
   if (localStorage.getItem("furigana") === "1") document.documentElement.classList.add("furi");
   if (localStorage.getItem("english") === "1") document.documentElement.classList.add("eng");
@@ -223,7 +231,7 @@ PAGE = """<!DOCTYPE HTML>
 <body>
 <header class="site">
 <div class="bar">
-<a class="all-games" href="{rel}../index.html">← All games</a>
+<a class="all-games" href="{rel}../index.html">← Return to root</a>
 <a class="title-group logo" href="{rel}index.html"><img src="{rel}img/logo.png" alt="Fire Emblem: Genealogy of the Holy War (聖戦の系譜)" width="800" height="342"></a>
 <nav class="tools">{tools}</nav>
 </div>

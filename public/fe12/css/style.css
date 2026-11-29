@@ -50,12 +50,14 @@
   --ref-text: #c7d6e4;
 }
 
-/* ---------- pixel borders + splotchy fill after the game's own dark blue ----------
-   Procedurally generated for now (tools/make_fe12_borders.py) - no hand-drawn
-   frame.png yet, unlike FE4/FE6. Same layout as those games' style.css
-   (keep them in step) so swapping in a hand-drawn frame later is a drop-in. */
+/* ---------- pixel borders + splotchy fill after the DS battle windows ----------
+   The translation panel uses the hand-drawn img/new-border.png; the header,
+   footer and column-side strips are cut from it by tools/make_fe12_borders.py
+   (2x game pixels), so they all match. Same layout as the other games'
+   style.css (keep them in step). */
 :root {
-  --frame: 14px;
+  --frame: 6px;            /* header/footer edge: the frame's 3-px top/bottom band at 2x */
+  --side: 4px;             /* column sides: the frame's 2-px side line at 2x */
   --tex: 192px;
   --page-bg: #020408;
   --page-bg-top: #0c1826;
@@ -83,8 +85,8 @@ body::before {
 @media (min-width: 840px) {
   body {
     background:
-      url("../img/border/edge-left.png") calc(50% - 411px) 0 / var(--frame) 2px repeat-y,
-      url("../img/border/edge-right.png") calc(50% + 411px) 0 / var(--frame) 2px repeat-y,
+      url("../img/border/edge-left.png") calc(50% - 406px) 0 / var(--side) 2px repeat-y,
+      url("../img/border/edge-right.png") calc(50% + 406px) 0 / var(--side) 2px repeat-y,
       var(--page-bg) linear-gradient(180deg, var(--page-bg-top), var(--page-bg)) fixed;
     image-rendering: pixelated;
   }
@@ -92,14 +94,18 @@ body::before {
 }
 
 .gloss {
-  border: var(--frame) solid transparent; border-radius: 0;
+  /* new-border.png is hand-drawn at 1px per game pixel (29x29), shown at 2x.
+     Slices (top right bottom left): 17 13 11 11 - the top ornaments are
+     taller than the bottom ones, and the strip that repeats is row 17
+     (down the sides) and columns 11-15 (along the top and bottom). */
+  border-style: solid; border-color: transparent; border-width: 34px 26px 22px 22px; border-radius: 0;
   background: var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
-  border-image: url("../img/border/frame.png") 8 / 16px / 2px repeat;
+  border-image: url("../img/new-border.png") 17 13 11 11 / 34px 26px 22px 22px repeat;
   image-rendering: pixelated;
 }
 .gloss > * { image-rendering: auto; }
 @media (min-width: 1300px) {
-  .gloss { border-radius: 0; left: calc(50% + 418px + 20px); width: min(340px, calc(50vw - 418px - 44px)); }
+  .gloss { border-radius: 0; left: calc(50% + 410px + 20px); width: min(360px, calc(50vw - 410px - 44px)); }
 }
 
 /* chapter sidebar: hidden for now, matching the other games - the markup is
@@ -118,15 +124,17 @@ footer.site {
 footer.site > * { image-rendering: auto; }
 footer.site p { max-width: 760px; margin: 0.3em auto; text-align: center; }
 
-/* header: no hand-drawn logo yet, so the text title (base.css's
-   .title-group) stays - just give it room to match the other games'
-   banner-style header height. */
-header.site .bar { align-items: start; min-height: 110px; }
-.title-group { margin-top: 30px; }
+/* header: the game logo (img/Logo.png) in place of the text title */
+.title-group.logo { display: block; line-height: 0; padding: 14px 0 10px; }
+.title-group.logo img { display: block; height: 110px; width: auto; }
+/* back link + toggles sit in the top corners rather than level with the logo */
+header.site .bar { align-items: start; }
 .all-games, nav.tools { margin-top: 16px; }
 @media (max-width: 640px) {
-  header.site .bar { gap: 8px; padding-inline: 12px; min-height: 80px; }
-  .title-group { margin-top: 20px; font-size: 1.05rem; }
+  /* phones: same three columns, smaller links, toggles stacked */
+  header.site .bar { gap: 8px; padding-inline: 12px; }
+  .title-group.logo { padding: 10px 0 8px; }
+  .title-group.logo img { height: 80px; }
   .all-games, nav.tools { margin-top: 10px; }
   .all-games { font-size: 0.75rem; letter-spacing: 0.02em; }
   nav.tools { flex-direction: column; align-items: flex-end; gap: 6px; }
@@ -165,8 +173,13 @@ html.kris-f .turn.branch-m { display: none; }
   .corner-art {
     display: block; position: sticky; bottom: 0;
     width: auto; height: auto; max-height: min(55vh, 460px);
-    max-width: min(300px, calc(50vw - 418px - 16px));
+    max-width: min(300px, calc(50vw - 410px - 16px));
     object-fit: contain; object-position: left bottom;
     opacity: 0.55;
   }
 }
+
+/* portraits: gold frame to match the panel/column edges (new-border.png's
+   gold and dark brown); dialogue boxes keep the blue --paper-edge */
+.who img, .gloss-who img { border-color: #b88858; }
+.who img { outline-color: #402818; }

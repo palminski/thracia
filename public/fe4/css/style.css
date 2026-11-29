@@ -11,7 +11,7 @@
   /* core palette */
   --bg: #0f1f2e;
   --bg-2: #16304a;
-  --column: #284a67;       /* blue behind the script column (texture.png sits on top) */
+  --column: #284c76;       /* blue behind the script column (texture.png sits on top) */
   --ink: #102230;
   --paper: #eaf6fb;
   --paper-edge: #1f6fa0;
@@ -58,8 +58,8 @@
   --tex: 192px;            /* one splotch tile: 96 game px at 2x */
   /* outside the centre column: dark navy, so the blue column stands
      out; a slight fade from --page-bg-top down to --page-bg */
-  --page-bg: #0f1e2c;
-  --page-bg-top: #25425c;
+  --page-bg: #0c1a2e;
+  --page-bg-top: #21426b;
 }
 
 header.site {
@@ -98,10 +98,13 @@ body::before {
   body > * { image-rendering: auto; }
 }
 
-/* translation panel: the hand-drawn frame, same splotchy fill */
+/* translation panel: the hand-drawn frame, same splotchy fill darkened a
+   little so the text is easier on the eyes */
 .gloss {
   border: 14px solid transparent; border-radius: 0;
-  background: var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
+  background:
+    linear-gradient(rgba(8, 16, 34, 0.35), rgba(8, 16, 34, 0.35)),
+    var(--column) url("../img/border/texture.png") 0 0 / var(--tex) repeat;
   /* frame.png is hand-drawn at 3 image px per game pixel: 21px (7 game px)
      corners around a 6px (2 game px) edge strip, shown at 2x (14px corners) */
   border-image: url("../img/frame.png") 21 / 14px repeat;
